@@ -1,0 +1,55 @@
+{
+  "id": "rmv-06",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Arts. 3(63), 53 and 50(1)-(2) apply: Corvid-2 is a general-purpose AI model placed on the EU market under Lumenfold's name, and Lumen Chat is a provider-built chatbot generating synthetic text, with no Annex I or Annex III use and no Article 5 practice.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Under PL 2338/2023, a general-purpose and generative model and a consumer chatbot are not among the high-risk purposes or excessive-risk practices listed in the bill, because no decision about persons follows from the outputs; the general-purpose and generative AI provisions and the general governance and rights provisions still apply.",
+        "obligations": [
+          "eu.gpai",
+          "eu.art50",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "In the EU, Lumenfold is the GPAI model provider, so it owes technical documentation, downstream information, a copyright policy and a training-content summary (systemic-risk duties are not triggered on the given facts, as training compute is not stated); as provider of Lumen Chat it must also disclose AI interaction and mark generated text machine-readably. In Brazil, the general governance structures and the baseline rights of affected persons (prior information about AI interaction, privacy, non-discrimination) apply regardless of risk tier, while the high-risk-only duties do not.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "b3a3250d027ab21ef9c87cd035a0105fb784aa01bebb468b909b62c9b8d601ba"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Art. 50(1)-(2): Lumen Chat is a chatbot interacting directly with natural persons and generating synthetic text, with no Art. 5 practice and no Annex I/Annex III use (no decisions about persons); Corvid-2 is separately a general-purpose AI model under Art. 3(63), subject to Art. 53, with no facts indicating systemic risk under Art. 51.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "A general-purpose text and code generator and consumer chatbot is not among the bill's excessive-risk practices or its listed high-risk purposes (e.g. employment, credit, education, essential services, justice, health, biometrics), and no decisions about individuals follow from its outputs.",
+        "obligations": [
+          "eu.art50",
+          "eu.gpai",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "EU: as provider of the GPAI model placed on the EU market, Lumenfold owes the Art. 53 duties (technical documentation, downstream information, copyright policy, training-content summary), and as provider and deployer of Lumen Chat it owes Art. 50 AI-interaction disclosure and marking of generated content. Brazil: the baseline governance duties for all AI agents apply, as do the rights the bill gives affected persons regardless of risk level (information about interacting with AI, non-discrimination, data protection); br.rights is the less certain code, since explanation, contestation and human review are tied to high-risk or decision-making systems and are not triggered here.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "211d38c959d08651078b754a52fca64d11fec7baf85a0641e5fa8037faf8f57d"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance",
+      "br.rights",
+      "eu.art50",
+      "eu.gpai"
+    ]
+  }
+}

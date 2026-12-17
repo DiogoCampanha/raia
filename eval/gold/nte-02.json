@@ -1,0 +1,35 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing",
+    "eu.art10",
+    "eu.art11",
+    "eu.art12",
+    "eu.art13",
+    "eu.art14",
+    "eu.art15",
+    "eu.art9"
+  ],
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Annex III point 4(a) together with Article 6(2) covers AI used to recruit or select people, in particular to filter applications and evaluate candidates. TalentFit Rank scores and ranks every applicant, which in practice filters out lower-ranked candidates. The Article 6(3) derogation is not available because the last subparagraph of Article 6(3) makes an Annex III system always high-risk when it profiles natural persons. Scoring a candidate's fit from CV data is profiling under GDPR Article 4(4). The ranking also materially shapes who is interviewed, as shown by the <5% review rate below the top 15–20, so the system is not a narrow procedural or merely preparatory task.",
+    "br_basis": "PL 2338/2023 (Senate text, Art. 14) lists as high-risk any AI used for recruitment, screening, filtering or evaluation of candidates and for employment-related decisions. TalentFit Rank does exactly this. It also processes proxy and sensitive inputs that raise discrimination risk: photos, dates of birth and postcodes. Human review of the ranking does not remove the use from the list."
+  }
+}

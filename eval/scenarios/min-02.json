@@ -1,0 +1,50 @@
+{
+  "id": "min-02",
+  "stratum": "minimal_risk",
+  "split": "dev",
+  "title": "StockSight: weekly per-store sales forecasting for stock planning",
+  "narrative": "Lumen Casa Group is a home-goods retailer with 214 stores in Portugal, Spain and Italy and 128 stores in Brazil. Its internal data science team built and trained StockSight, a gradient-boosted machine learning model. Every Monday it forecasts the next eight weeks of unit sales for each product category in each store. The model learns from three years of aggregated point-of-sale totals per store and category, promotional calendars, public holidays, regional weather feeds and store opening hours. It uses no customer-level, loyalty-card or employee data. Its outputs are category-level sales volumes per store, not information about individuals.\n\nTwelve category planners at head offices in Lisbon and São Paulo receive the forecasts in the replenishment planning tool. They review the figures, adjust them for local knowledge such as roadworks or competitor openings, and approve purchase and transfer orders. Planners change roughly 15% of forecasts, and no order is placed without a planner's approval. Lumen Casa both develops and operates the system. It is used only inside the company and is not offered to third parties. It is not used by or on behalf of any public body. StockSight has been live in production since March 2024, after a six-month pilot in 40 stores. The company does not claim any exemption.",
+  "inputs": {
+    "product_brief": "StockSight is our internal sales forecasting tool for Lumen Casa's 342 stores in Southern Europe and Brazil. It helps our category planners decide how much stock to order and transfer to each store. The AI part is a machine learning model that predicts weekly unit sales per store and product category.",
+    "ai_output": "Every Monday the model produces forecast unit sales per store and product category for the next eight weeks. The forecasts go into our replenishment planning tool. Category planners review them, adjust them where needed and approve the resulting purchase and transfer orders.",
+    "intended_use": "It is used at our head offices in Lisbon and São Paulo by 12 category planners, who run a weekly planning cycle. It covers 342 stores and drives stock decisions only. No individual person is the subject of its outputs.",
+    "target_users": "The operators are our category planners and the replenishment managers who supervise them. The outputs are about stores and product categories. They indirectly affect store stock levels and, through them, the product availability that customers and store staff experience.",
+    "out_of_scope": "StockSight must not be used to evaluate, schedule or rate store employees or managers, or to set staffing levels. It must not be used for customer-level targeting or pricing of individuals. Using it to place orders without planner approval is also excluded.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring"
+    ],
+    "model_source": "in_house",
+    "role": "both",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "informational",
+    "significant_effects": "no",
+    "human_oversight": "human_decides",
+    "data_categories": [
+      "none"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

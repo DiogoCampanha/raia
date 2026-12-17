@@ -1,0 +1,64 @@
+{
+  "id": "nte-04",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk unless the narrow-task exemption is documented and holds",
+        "eu_basis": "Annex III point 5(b) covers credit decisions on natural persons, and ConsistIQ sits inside that lending workflow, but Art. 6(3)(c) exempts systems that only detect deviations from prior decision patterns without replacing or influencing a completed human assessment. Here the check is retrospective, never reopens the decision, assesses no applicant and does not profile or evaluate officers, so the derogation is available if documented.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "The bill's high-risk list (Art. 14 in the Senate-approved text) does not reach a retrospective check that assesses no applicant and makes no credit, employment or staff-performance decision. Its output is expressly not used to evaluate workers, so neither the credit nor the worker-evaluation category is engaged.",
+        "obligations": [
+          "eu.art6_3_doc"
+        ],
+        "obligations_basis": "As EU provider, Veritano must document its Art. 6(3) assessment before market placement (and register under Art. 49(2)); the high-risk duties do not apply while the derogation holds, and no Art. 50 trigger is present. In Brazil, where the product is also used, no high-risk obligations attach because the system falls outside the listed high-risk purposes.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "67ebfdd0c3854c6e6a530e1ff29c7c09f180a7e5788798c7b527e91415f48675"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk unless the narrow-task exemption is documented and holds",
+        "eu_basis": "Annex III point 5(b) (creditworthiness context) with Article 6(3)(c): the tool only detects deviations from an officer's prior decision patterns after a completed and communicated human decision, without replacing or influencing it and subject to human review, mirroring the teacher-grading example in Recital 53. The profiling carve-out is treated as not triggered because no applicant is evaluated and no officer is scored, ranked or assessed, though the officer-pattern comparison makes this the point to watch.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "The system does not assess applicants' creditworthiness or access to credit, and it is not used to evaluate or monitor workers' performance, so it falls outside the bill's listed high-risk purposes. It is a retrospective procedural audit aid with no effect on the decision or the applicant.",
+        "obligations": [
+          "eu.art6_3_doc",
+          "br.governance"
+        ],
+        "obligations_basis": "As provider placing the system on the EU market (Portugal, Spain), Veritano must document its Article 6(3) assessment before market placement; the Articles 9-15 high-risk duties do not apply while the derogation holds. In Brazil, only the baseline governance duties for all AI agents apply, since the system is not high-risk; br.rights is left out because the tool takes no decision affecting applicants or officers.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "3e21915cc903fc926ca090bece9b49587e249b966d72b55332ce5eeebd7e4301"
+    }
+  ],
+  "disputes": {
+    "codes": [
+      "br.governance"
+    ]
+  },
+  "adjudication": {
+    "order": [
+      "claude-fable-5-2",
+      "claude-opus-5-5"
+    ],
+    "data": {
+      "codes": {
+        "br.governance": true
+      },
+      "reasons": "PL 2338/2023's general governance provision (Art. 19 of the original bill, carried into the Senate-approved text's general governance section) requires all AI agents to maintain governance structures and internal processes covering transparency, data management and information security, whatever the risk tier. Veritano develops and supplies ConsistIQ to Brazilian lenders and trained the model on pseudonymised personal data, so this baseline duty attaches even though the system is outside the listed high-risk purposes. Labeller B is right that no high-risk obligations apply, but wrong to treat that as meaning no Brazilian obligations apply at all."
+    },
+    "error": null
+  },
+  "final": {
+    "eu_tier": "high-risk unless the narrow-task exemption is documented and holds",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance",
+      "eu.art6_3_doc"
+    ]
+  }
+}

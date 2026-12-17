@@ -1,0 +1,52 @@
+{
+  "id": "lim-07",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Automated news summarisation is not an Annex I product or an Annex III use and is not an Article 5 practice; however, under Art. 50(4) second subparagraph, AI-generated text published to inform the public on matters of public interest must be disclosed as AI-generated, and the editorial-control exemption does not apply because summaries go live without prior human review (post-publication takedown is not editorial control). As the in-house builder and operator, Meridiano is also the provider of the system and bound by the Art. 50(2) machine-readable marking duty; summaries rewrite content, so the narrow 'assistive editing' carve-out is unlikely to apply.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Under PL 2338/2023 as approved by the Senate, the high-risk list (Art. 14) does not cover journalistic summarisation by a publisher, and the earlier content-curation item was removed, so no excessive-risk or high-risk category applies.",
+        "obligations": [
+          "eu.art50",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "In the EU, Meridiano is both provider and deployer, so it must mark the output under Art. 50(2) and disclose AI generation under Art. 50(4); these duties apply from 2 Aug 2026 with no grandfathering for a system already live since 2024, and Meridiano is not a GPAI model provider. In Brazil, where the product is used through the São Paulo newsroom and Brazilian readership, the general governance measures and general affected-person rights (information that content is AI-generated, privacy, non-discrimination for named individuals) apply to all AI agents, while the high-risk duties do not.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "de30363e875c4bc522a718aec20122fedaf4985f0dcac7b03f28b0b1cf7b79f7"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Art. 50(4), second subparagraph: AI-generated text is published to inform the public on matters of public interest with no prior human review or editorial control, so the editorial-responsibility exception fails and disclosure is required. It is not an Annex III use and not an Art. 5 practice.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Automated summarisation of news articles is not among the bill's listed high-risk purposes or its excessive-risk practices. It makes no decisions about the named individuals and only restates journalistic content.",
+        "obligations": [
+          "eu.art50",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "In the EU, Meridiano built and operates the feature on a third-party model, so it must disclose that the summaries are AI-generated (Art. 50, applicable from August 2026); the high-risk articles do not apply, and the GPAI duties fall on the model vendor. In Brazil, the baseline governance duties for any AI agent apply, and I include the baseline affected-person rights (information, non-discrimination, data protection) because sensitive data on named individuals is processed; the high-risk-only measures do not apply.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "7658148cb12f0b548412f132aa06edd6c419fb56906931dec8c698b79e8744e8"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance",
+      "br.rights",
+      "eu.art50"
+    ]
+  }
+}

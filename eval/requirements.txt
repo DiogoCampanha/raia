@@ -1,0 +1,7 @@
+# The technical evaluation (python -m eval), on top of requirements.txt and
+# requirements-dev.txt. Not needed to run RAIA or its tests.
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+safetensors>=0.4

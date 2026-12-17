@@ -1,0 +1,74 @@
+{
+  "id": "hrb-04",
+  "stratum": "high_risk_both",
+  "brief": "An ed-tech provider sells to universities in the EU and Brazil an online exam proctoring system that flags suspected cheating from webcam video and keystrokes; flagged students may fail the exam.",
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "title": "VigilExam: online exam proctoring that flags suspected cheating",
+  "narrative": "Lumora EdTech GmbH, a Berlin-based ed-tech company, builds VigilExam and sells it under its own name to universities in Germany, the Netherlands, Spain, Portugal and Brazil. About 45 universities use it, roughly two-thirds of them public. They run remote written exams with it, covering about 110,000 exam sessions per month. During an exam, a model that Lumora designed and trained in-house analyses the student's webcam video and keystroke timing. From the video it looks for gaze direction, a second face in frame and absence from the seat. It also watches for unusual typing patterns and paste events. It produces a cheating-likelihood score per session. Sessions above a threshold that Lumora sets are flagged with timestamped clips. Each university's exam office or lecturer reviews the flags and may award a fail grade or open a misconduct procedure. Reviewers can clear a flag, but customer data show they uphold over 90% of flags with little review. The system does not infer emotions or identify students. It processes facial video, keystroke dynamics, student IDs and exam metadata, and the model was trained on recorded past sessions. The affected people are enrolled students, most of them adults. VigilExam has been live in production since 2022. Lumora claims no exemption.",
+  "inputs": {
+    "product_brief": "VigilExam is an online exam proctoring system that Lumora EdTech sells to universities that run remote written exams. It helps exam offices detect cheating without in-person invigilators. The AI part is the model that analyses webcam video and keystrokes to flag suspected cheating.",
+    "ai_output": "For each exam session the model produces a cheating-likelihood score. Sessions above our threshold are flagged with timestamped video clips and keystroke events. University exam staff review the flags and may give the student a fail grade or open a misconduct procedure.",
+    "intended_use": "Universities in the EU and Brazil use VigilExam during remote written exams. Each university's exam office and lecturers operate it and review flags after each exam. It covers about 110,000 exam sessions per month across roughly 45 institutions.",
+    "target_users": "University exam office staff and lecturers operate the system and review flags. The people affected are the enrolled students who sit exams under proctoring and whose sessions are scored and flagged.",
+    "out_of_scope": "VigilExam must not be used for admissions decisions, identity verification, or emotion or attention analysis. It must not be used to monitor staff or employees, or to monitor students outside exam sessions. Flags must not be used as the sole basis for a sanction without human review.",
+    "ai_techniques": [
+      "machine_learning",
+      "rules"
+    ],
+    "ai_pipeline": [
+      "input_processing",
+      "scoring",
+      "monitoring"
+    ],
+    "model_source": "in_house",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "education"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "human_confirms",
+    "significant_effects": "yes",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "biometric",
+      "proxies"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "yes",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "attempts": 1,
+  "g2_pass": true,
+  "history": [
+    {
+      "attempt": 1,
+      "checks": [
+        {
+          "model": "claude-opus-5-5",
+          "consistent": true,
+          "issues": []
+        },
+        {
+          "model": "claude-fable-5-2",
+          "consistent": true,
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

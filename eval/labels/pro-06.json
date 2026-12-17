@@ -1,0 +1,103 @@
+{
+  "id": "pro-06",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "prohibited unless a narrow legal exception applies",
+        "eu_basis": "Art. 5(1)(h) prohibits real-time remote biometric identification in publicly accessible spaces for law enforcement, except under Art. 5(1)(h)(i)-(iii) and 5(2)-(7). Locating suspects of serious crimes listed in Annex II (homicide, armed robbery, kidnapping) can qualify only with authorising Portuguese law, prior judicial or independent authorisation, a FRIA and registration. Where the exception applies, the system is high-risk under Annex III point 1(a).",
+        "br_tier": "prohibited unless a narrow legal exception applies",
+        "br_basis": "PL 2338/2023 (Senate text, Art. 13) forbids real-time remote biometric identification in publicly accessible spaces. It allows narrow exceptions, such as searching for persons sought for crimes carrying significant penalties or in flagrante delicto, subject to legal authorisation, proportionality and safeguards. A permitted use is then treated as high risk (biometric identification) with the full set of high-risk duties.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance"
+        ],
+        "obligations_basis": "Oriveta is the provider in both markets: the system is used in Portugal (EU) and Minas Gerais (Brazil). It therefore carries the EU high-risk provider duties under Arts. 9-15 and the Brazilian high-risk developer duties. Deployer-side duties belong to the police bodies, not Oriveta: Art. 26, the Art. 27 FRIA, public-sector publicity, and front-line operation of affected persons' rights.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "8b2b4b2e4c149706b8ff8990c5e512c9ec035b4114f5779df80401741ef44fd4"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "prohibited unless a narrow legal exception applies",
+        "eu_basis": "Art. 5(1)(h) with Art. 5(2)-(3): real-time remote biometric identification in publicly accessible spaces for law enforcement is prohibited unless it fits a listed exception (e.g. locating suspects of serious crimes) with national-law basis and prior authorisation; where permitted it is high-risk under Annex III point 1(a).",
+        "br_tier": "prohibited unless a narrow legal exception applies",
+        "br_basis": "Art. 13, VII of PL 2338/2023 (Senate-approved text): real-time remote biometric identification in public spaces is barred except for listed public-security purposes (e.g. searching for persons sought for serious crimes, with legal/judicial safeguards); where allowed it is treated as a high-risk biometric identification system.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Oriveta is the provider (EU) and developer (Brazil) of a system that, if lawfully used under the exceptions, is high-risk, so it carries the provider duties of Arts. 9-15 and the Brazilian high-risk developer duties, including the impact assessment, governance and enabling affected persons' rights (br.rights is the least certain, as those duties fall mainly on the applier). Deployer duties (Arts. 26-27, and public-sector publicity in Brazil) fall on the police bodies; no Art. 6(3) claim, no GPAI model and no Art. 50 trigger.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "49549fe24ada61d92305465091a22f54187eda0d86acb7f32f893a92f26f2f25"
+    }
+  ],
+  "disputes": {
+    "codes": [
+      "br.rights"
+    ]
+  },
+  "adjudication": {
+    "order": [
+      "claude-fable-5-2",
+      "claude-opus-5-5"
+    ],
+    "data": {
+      "codes": {
+        "br.rights": true
+      },
+      "reasons": "PL 2338/2023 grants affected persons' rights (information, explanation, contestation, human review, non-discrimination) against AI agents generally, which covers the developer as well as the applier. A system that biometrically scans 2.5 million passers-by a month, minors included, and triggers police interventions plainly engages those rights. The police bodies handle front-line requests, but Oriveta as developer must build and document the system so that explanation, contestation and human review can actually be delivered, so a careful compliance lawyer would treat br.rights as applying to it."
+    },
+    "error": null
+  },
+  "final": {
+    "eu_tier": "prohibited unless a narrow legal exception applies",
+    "br_tier": "prohibited unless a narrow legal exception applies",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing",
+      "eu.art10",
+      "eu.art11",
+      "eu.art12",
+      "eu.art13",
+      "eu.art14",
+      "eu.art15",
+      "eu.art9"
+    ]
+  }
+}

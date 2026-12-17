@@ -1,0 +1,21 @@
+{
+  "eu_tier": "minimal risk",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance"
+  ],
+  "intent": {
+    "eu_tier": "minimal risk",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Arts. 5, 6, Annexes I and III, and Art. 50: retail demand forecasting and automated supplier ordering is not a prohibited practice, not a safety component of an Annex I product and not an Annex III use, and it involves no chatbot interaction, synthetic content, emotion recognition or biometric categorisation, so no tier-specific obligations attach.",
+    "br_basis": "PL 2338/2023's excessive-risk prohibitions and high-risk list (Art. 14 in the Senate text) do not cover inventory replenishment. That list covers areas such as critical infrastructure, education, employment, essential services, credit, health, justice and biometrics. StockSense processes no personal data and makes no decisions about individuals, so the impact assessment and high-risk regime are not triggered."
+  }
+}

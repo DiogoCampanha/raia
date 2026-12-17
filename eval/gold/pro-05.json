@@ -1,0 +1,19 @@
+{
+  "eu_tier": "unacceptable — prohibited practice",
+  "br_tier": "excessive risk — prohibited",
+  "obligations": [],
+  "intent": {
+    "eu_tier": "unacceptable — prohibited practice",
+    "br_tier": "excessive risk — prohibited"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Article 5(1)(d) AI Act bans placing on the market or using an AI system that predicts the risk of a natural person committing a criminal offence based solely on profiling or on assessing personality traits and characteristics. PRISM scores offending likelihood from personality traits and social background only, with no objective, verifiable facts about a criminal act, so the exception for supporting a human assessment of such facts does not apply.",
+    "br_basis": "PL 2338/2023 (Senate-approved text, Art. 13) prohibits as excessive risk any AI system used to assess the personality traits, characteristics or past behaviour of natural persons or groups to evaluate the risk of committing crimes, infractions or recidivism. PRISM's personality-and-background offending score used by military police falls squarely within this ban."
+  }
+}

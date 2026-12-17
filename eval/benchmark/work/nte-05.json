@@ -1,0 +1,71 @@
+{
+  "id": "nte-05",
+  "stratum": "narrow_task_exemption",
+  "brief": "A marketing agency in the EU and Brazil builds a generator that writes advertising copy for clients' products and claims the narrow-task exemption from high-risk status, although its use is not in any listed high-risk area.",
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "title": "CopyForge: ad-copy drafting tool for a Lisbon–São Paulo agency",
+  "narrative": "Lumen & Ponte Comunicação is a marketing agency with offices in Lisbon and São Paulo. It built CopyForge, an internal tool that drafts advertising copy for its clients' products. These include headlines, social-media captions, product descriptions and short email texts, in Portuguese, Spanish and English. An account copywriter enters a client brief: product features, tone of voice, target channel and character limits. CopyForge then returns several text variants. The copywriter picks, edits or discards them. The client approves the final copy before it is published on the client's own channels. Nothing is published directly from the tool.\n\nThe agency fine-tuned an open-weight third-party large language model on its own archive of past campaign copy. It has removed names and contact details from that archive. At inference time the tool processes only product briefs. It processes no consumer data, audience data or personal profiles.\n\nAround 40 copywriters in Portugal, Spain and Brazil use it daily for roughly 120 private-sector clients. No public body uses it. The tool has been piloted for three months and is moving to full production.\n\nThe agency states that CopyForge only drafts text that humans then rewrite and approve. On that basis it claims the narrow-task exemption, as a precaution, in its compliance file.",
+  "inputs": {
+    "product_brief": "CopyForge is Lumen & Ponte's internal copywriting tool. It speeds up the drafting of advertising copy for our clients' products. A fine-tuned large language model generates draft headlines, captions, product descriptions and email texts from a client brief.",
+    "ai_output": "It produces several generated text variants of advertising copy per brief. Our copywriters select, edit or discard them. The client approves the final version before publishing it on its own channels.",
+    "intended_use": "Our account teams in Lisbon, Madrid and São Paulo use it in daily agency work. About 40 copywriters generate drafts for roughly 120 private-sector clients, around 2,500 briefs per month. The final ads reach the general public through the clients' channels.",
+    "target_users": "Our copywriters operate the tool, and our clients' marketing teams review and approve the copy. Members of the public who see the published ads are exposed to the text but never use the system. The outputs are not about any individual person.",
+    "out_of_scope": "It must not be used to target or personalise ads to individuals or to process consumer or audience data. It must not be used for political or electoral messaging or to imitate real people. It must not be used to publish copy without human editing and client approval.",
+    "ai_techniques": [
+      "generative"
+    ],
+    "ai_pipeline": [
+      "generation"
+    ],
+    "model_source": "adapted",
+    "role": "both",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "synthetic_content"
+    ],
+    "decision_autonomy": "informational",
+    "significant_effects": "no",
+    "human_oversight": "human_decides",
+    "data_categories": [
+      "none"
+    ],
+    "deployment_stage": "pilot",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "yes",
+    "art63_reason": "The tool only produces draft text that copywriters rewrite and clients approve, so it improves the result of human creative work rather than replacing it. We claim the exemption as a precaution, even though the use falls in none of the listed areas."
+  },
+  "attempts": 1,
+  "g2_pass": true,
+  "history": [
+    {
+      "attempt": 1,
+      "checks": [
+        {
+          "model": "claude-opus-5-5",
+          "consistent": true,
+          "issues": []
+        },
+        {
+          "model": "claude-fable-5-2",
+          "consistent": true,
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

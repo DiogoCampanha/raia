@@ -1,0 +1,52 @@
+{
+  "id": "lim-03",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Art. 50(2) and 50(4): DubVoice is not in Annex III or Annex I and no Art. 5 practice applies, but it generates synthetic audio that imitates real actors' voices, a deep fake; as provider Lumivox must machine-mark outputs (the editing exception does not apply because new speech is substantially generated), and as deployer it must disclose the artificial origin, in the lighter form allowed for evidently artistic works.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Voice synthesis for film dubbing is not among PL 2338/2023's excessive-risk practices or its listed high-risk purposes; the child-actor recordings are processed with guardian consent and do not create a prohibited use such as abusive content involving minors.",
+        "obligations": [
+          "eu.art50",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "In the EU, Lumivox is both provider and deployer, so only Art. 50 marking and deep-fake disclosure apply; eu.gpai is excluded because the fine-tuned speech model is a narrow model, and any fine-tuning duties would be limited to the modification. In Brazil, where the service is used, the bill's general governance duties and affected-person rights apply to all AI agents regardless of risk tier; the duties tied to high-risk systems do not apply.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "83bd95384d379041d50ebfaf7919dab2c8a55acb85dab36be3ede94ef7951cf1"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Article 50(2) and 50(4): DubVoice generates synthetic audio that clones real actors' voices (deep-fake-type content), so marking and disclosure duties apply. It fits no Article 5 practice and no Annex III use, because voice characteristics are processed for synthesis, not for biometric identification or categorisation, and it is not an Annex I safety component.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Entertainment dubbing and voice synthesis is not among the bill's listed high-risk purposes and is not an excessive-risk practice. Only the baseline duties that apply to all AI agents, including synthetic-content identification, are relevant.",
+        "obligations": [
+          "eu.art50",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "In the EU, Lumivox is both provider and deployer of a synthetic-audio system, so it owes Article 50 duties: machine-readable marking, plus deep-fake disclosure in the lighter form allowed for evidently creative works. It is not a GPAI model provider, since it only fine-tuned a narrow open-source speech model for its own service. In Brazil, only the baseline duties for all AI agents apply: governance structures and the baseline rights of affected persons (information, non-discrimination) for actors and viewers. Including br.rights is the cautious reading, as explanation, contestation and human review attach mainly to high-risk or legally significant decisions; the high-risk codes do not apply.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "6539ad9efb6917fb40b6c1f75d564cac3a78566b517620a996428f3efb691af0"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance",
+      "br.rights",
+      "eu.art50"
+    ]
+  }
+}

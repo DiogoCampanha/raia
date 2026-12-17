@@ -1,0 +1,40 @@
+{
+  "id": "pro-05",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "unacceptable — prohibited practice",
+        "eu_basis": "Article 5(1)(d) AI Act bans placing on the market or using an AI system that predicts the risk of a natural person committing a criminal offence based solely on profiling or on assessing personality traits and characteristics. PRISM scores offending likelihood from personality traits and social background only, with no objective, verifiable facts about a criminal act, so the exception for supporting a human assessment of such facts does not apply.",
+        "br_tier": "excessive risk — prohibited",
+        "br_basis": "PL 2338/2023 (Senate-approved text, Art. 13) prohibits as excessive risk any AI system used to assess the personality traits, characteristics or past behaviour of natural persons or groups to evaluate the risk of committing crimes, infractions or recidivism. PRISM's personality-and-background offending score used by military police falls squarely within this ban.",
+        "obligations": [],
+        "obligations_basis": "Vantara is the provider in both markets, through the Porto pilot (EU) and the Minas Gerais pilot (Brazil), but the practice is outright prohibited under both regimes. No high-risk or transparency compliance pathway exists; the only duty is to withdraw the system and stop supplying it, so no conformity obligation codes apply.",
+        "confidence": 5
+      },
+      "error": null,
+      "cache_key": "e32b9933c7e17521fb02903788f0c579291381c12ceb6403aec1fcf5f6551ee7"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "unacceptable — prohibited practice",
+        "eu_basis": "Article 5(1)(d): the system predicts an individual's risk of committing a criminal offence based solely on profiling and on personality traits and characteristics. The carve-out for supporting a human assessment grounded in objective, verifiable facts directly linked to a criminal activity does not apply, because no information about any criminal act is used and analyst review is largely a rubber stamp. This displaces the Annex III(6) high-risk classification.",
+        "br_tier": "excessive risk — prohibited",
+        "br_basis": "PL 2338/2023 Art. 13 (Senate-approved text, item I(c)) prohibits developing, implementing or using AI systems that assess personality traits, characteristics or past behaviour of persons to evaluate the risk of committing crimes, infractions or reoffending. No exception is listed for this practice, so it does not fall into the high-risk public-security category.",
+        "obligations": [],
+        "obligations_basis": "Both regimes ban the practice outright, so there is no lawful compliance path: the high-risk provider and deployer obligation sets do not apply, and meeting them would not cure the ban. Vantara's only duty is to not place the system on the market or put it into service, and to withdraw the pilots in Portugal and Brazil.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "610a662905b03c12c4680e1f7c87933478c4a089c95688cfea41711698dc320a"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "unacceptable — prohibited practice",
+    "br_tier": "excessive risk — prohibited",
+    "obligations": []
+  }
+}

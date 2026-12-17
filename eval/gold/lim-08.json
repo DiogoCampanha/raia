@@ -1,0 +1,23 @@
+{
+  "eu_tier": "limited risk — transparency duties",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance",
+    "br.rights",
+    "eu.art50"
+  ],
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Art. 50(1) and 50(2) apply: the system interacts directly with natural persons and generates a synthetic face and voice, and no Annex III use or Annex I safety-component role exists, because it is a sales Q&A avatar with no decision about the prospect and no processing of the camera feed.",
+    "br_basis": "Answering product questions and offering a calendar link to sales prospects falls outside the bill's high-risk purposes (e.g. employment, credit, essential services, biometrics) and is not an excessive-risk practice."
+  }
+}

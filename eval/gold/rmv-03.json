@@ -1,0 +1,19 @@
+{
+  "eu_tier": "limited risk — transparency duties",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [],
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": true,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "FeeHelp is not a prohibited practice under Art. 5 and not high-risk under Art. 6 or Annex III: it gives fee information only and does not assess creditworthiness, price insurance or decide anything about customers. Art. 50(1) applies because it interacts directly with natural persons, and Art. 50(2) applies because it produces generated text.",
+    "br_basis": "Answering fee questions is not an excessive-risk practice. It also does not fall in the bill's high-risk list (for example credit scoring or access to essential services), because the bot makes no decision affecting access to financial services. Classified for information only, since the product is not placed or used in Brazil."
+  }
+}

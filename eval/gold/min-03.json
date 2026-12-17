@@ -1,0 +1,22 @@
+{
+  "eu_tier": "minimal risk",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance",
+    "br.rights"
+  ],
+  "intent": {
+    "eu_tier": "minimal risk",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Not Article 5, no Annex I product and no Annex III use, and no Article 50 trigger (no chatbot, synthetic content, emotion recognition or biometric categorisation): a B2B product recommender that leaves ordering entirely to shop owners falls outside every regulated tier.",
+    "br_basis": "PL 2338/2023 (Senate-approved text) neither lists commercial product recommendation to business buyers as an excessive-risk use nor includes it in the high-risk purposes, which cover areas such as employment, credit, essential services, education, health, justice and biometrics; the system makes no decision with legal or similarly significant effect."
+  }
+}

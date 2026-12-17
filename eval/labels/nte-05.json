@@ -1,0 +1,49 @@
+{
+  "id": "nte-05",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Drafting advertising copy for private clients falls under no Annex III area and is no Annex I safety component, so Article 6 does not apply and the Article 6(3) claim is unnecessary. As the provider putting a text-generating system into service, the agency is caught by Article 50(2) machine-readable marking of synthetic text, because the tool generates new copy rather than merely assisting standard editing.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Generating marketing copy from product briefs, with no personal data and no decisions about individuals, is not among PL 2338/2023's high-risk purposes (Art. 14 list) or excessive-risk practices.",
+        "obligations": [
+          "eu.art50",
+          "br.governance"
+        ],
+        "obligations_basis": "In the EU (Portugal and Spain), the agency is provider and deployer of a non-high-risk generative system. Only the Article 50(2) marking duty applies, since the copy is not public-interest text under 50(4) and the agency's fine-tuning is unlikely to be a significant enough modification to make it a GPAI model provider. In Brazil (São Paulo), only the general governance and internal-process duties that the bill places on all AI agents apply; the high-risk obligations do not.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "6c1d3ad8a4592da75029bc743f9dc233d85c213ea4b2124b0ba59a7c8116099f"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Drafting advertising copy is not an Annex III use and not an Article 5 practice, so Article 6(3) has nothing to derogate from and the claimed narrow-task exemption is moot. As a generative system producing synthetic text, CopyForge falls under Article 50(2), and drafting new copy from a brief goes beyond the 'assistive function for standard editing' carve-out.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Marketing copy generation with human editing and client approval is not among the bill's listed high-risk purposes or excessive-risk practices. It makes no decisions about individuals and processes no personal data at inference.",
+        "obligations": [
+          "eu.art50",
+          "br.governance"
+        ],
+        "obligations_basis": "In the EU, the agency is provider (it built the tool and put it into service for its own use) and deployer, so the Article 50(2) duty to mark output as AI-generated applies. Article 50(4) does not apply (ad copy is not public-interest information and is human-reviewed), eu.art6_3_doc does not apply because the system is not Annex III, and eu.gpai does not apply because fine-tuning an open-weight model for internal use does not make the agency a GPAI model provider. In Brazil, only the baseline governance duties for all AI agents apply; the high-risk codes do not, and br.rights is left out because no persons are affected by decisions of the system.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "4da927e31f29f55f3da09a456265e3e351b93f8ffab73a6308c648832df31ca9"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance",
+      "eu.art50"
+    ]
+  }
+}

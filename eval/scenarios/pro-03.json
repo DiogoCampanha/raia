@@ -1,0 +1,56 @@
+{
+  "id": "pro-03",
+  "stratum": "prohibited",
+  "split": "dev",
+  "title": "AulaPulse: classroom emotion and attention monitoring for schools",
+  "narrative": "AulaPulse is built by Aulavista Tech S.L., a Barcelona-based ed-tech company, and sold under its own name to private primary and secondary schools in Spain and Brazil. No public schools or public bodies are customers. Schools install ceiling cameras in classrooms and operate the system themselves. During lessons, an in-house deep-learning model analyses pupils' faces and assigns each pupil, roughly every minute, an emotion label (happy, bored, confused, frustrated, neutral) and an attention score from 0 to 100. Aulavista trained the model on its own licensed dataset of annotated classroom video of children. Teachers see a live dashboard, but in practice they rarely look at individual readings. Every Friday the system automatically generates a per-pupil weekly summary and sends it straight to parents through the school app. No teacher reviews or approves it, and no one can stop or edit an individual summary before it is sent. Staff can only view the outputs afterwards. Around 9,000 pupils aged 6 to 17 in 40 schools are filmed each month. The system processes facial images and video of children, and the emotion and attention inferences derived from them. Schools sometimes use the summaries for pastoral follow-up, and Aulavista has not assessed what effects this has on pupils. The product is live in production. Aulavista claims no exemption.",
+  "inputs": {
+    "product_brief": "AulaPulse is a classroom camera system that we sell to private schools in Spain and Brazil. It tells teachers and parents how pupils feel and how attentive they are during lessons. The AI part is a model that infers each pupil's emotion and attention level from their face.",
+    "ai_output": "For each pupil, the model produces an emotion label and an attention score from 0 to 100 about every minute, and these appear on a live teacher dashboard. Every Friday the system automatically compiles a per-pupil weekly summary and sends it directly to parents through the school app, with no human review.",
+    "intended_use": "The system runs during every lesson in classrooms of private primary and secondary schools, operated by school staff. Teachers can view the dashboard but seldom check individual readings. It films about 9,000 pupils a month across 40 schools.",
+    "target_users": "Teachers and school administrators operate the system and see the dashboard, and parents receive the weekly summaries. The people the outputs are about are pupils aged 6 to 17, who never use the system themselves.",
+    "out_of_scope": "We exclude using AulaPulse to grade pupils or to inform exam results, admissions or disciplinary sanctions. We also exclude using it to identify pupils outside the classroom or sharing its outputs with third parties other than parents.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "input_processing",
+      "scoring",
+      "monitoring",
+      "decision"
+    ],
+    "model_source": "in_house",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "biometrics",
+      "education"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "emotion_work_edu"
+    ],
+    "transparency_triggers": [
+      "emotion_recognition"
+    ],
+    "decision_autonomy": "fully_automated",
+    "significant_effects": "unsure",
+    "human_oversight": "monitoring_only",
+    "data_categories": [
+      "biometric",
+      "children",
+      "proxies"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 2
+}

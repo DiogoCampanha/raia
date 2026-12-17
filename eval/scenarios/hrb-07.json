@@ -1,0 +1,66 @@
+{
+  "id": "hrb-07",
+  "stratum": "high_risk_both",
+  "split": "test",
+  "title": "VeriPass Risk Screen: security-risk scoring for visa and residence applications",
+  "narrative": "VeriPass Risk Screen is built and sold by Sentinel Border Analytics, a software vendor based in Lisbon. Border and immigration agencies use it to assess visa and residence-permit applications. For each adult applicant, the system produces a security-risk score from 0 to 100 and a band: low, medium or high. Medium and high bands send the file to secondary vetting, which can include an interview, document requests or referral for refusal. Low-band files go to fast-track processing.\n\nThe model is a gradient-boosted classifier that Sentinel designed and trained in-house. It was trained on historical application outcomes supplied by client agencies. It processes nationality and country of birth, name, age, sex, travel history and prior entries, declared addresses, employment details, and bank statements submitted as proof of funds. Applications for minors are excluded.\n\nThe system is in a 12-month pilot with two public agencies: a national immigration service in Portugal and a consular processing unit of Brazil's federal police. Together they score about 40,000 applicants a month. Case officers can override a band with a written justification. In practice, pilot logs show officers accept the band in over 97% of files. Applicants never interact with the system and are not told their score. Sentinel claims no exemption from any requirement.",
+  "inputs": {
+    "product_brief": "VeriPass Risk Screen is a decision-support product for border and immigration agencies that process visa and residence-permit applications. It helps case officers prioritise vetting. Its AI component scores each adult applicant for security risk.",
+    "ai_output": "For each adult applicant, the system produces a security-risk score from 0 to 100 and a low, medium or high band. Medium and high bands route the file to secondary vetting, which can lead to interviews, extra document requests or referral for refusal. Low-band files are fast-tracked.",
+    "intended_use": "Case officers at public immigration and consular agencies use it daily within their case-management workflow. It is currently piloted by a Portuguese immigration service and a Brazilian federal police consular unit. Together they score about 40,000 applicants a month.",
+    "target_users": "Case officers and their supervisors at border and immigration agencies operate the system. The people affected are visa and residence-permit applicants, who never use the system themselves and are not shown their score.",
+    "out_of_scope": "It must not be used for applications concerning minors. It must not be used for criminal investigations or for decisions outside visa and residence processing. It must not be used as the sole basis for refusing an application without officer review.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring"
+    ],
+    "model_source": "in_house",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "migration"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "human_confirms",
+    "significant_effects": "yes",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "protected_attributes",
+      "proxies",
+      "location",
+      "financial"
+    ],
+    "deployment_stage": "pilot",
+    "public_sector": "yes",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [
+    {
+      "fields": {
+        "product_brief": "Built for border and immigration agencies handling visa and residence-permit applications, VeriPass Risk Screen supports decision-making by helping case officers decide which vetting to prioritise. An AI component assigns every adult applicant a security-risk score.",
+        "ai_output": "Every adult applicant receives a security-risk score between 0 and 100, along with a band of low, medium or high. Low-band files go on a fast track. Files in the medium or high band are sent to secondary vetting, where the outcome may be an interview, a request for additional documents or a referral for refusal.",
+        "intended_use": "The tool is part of the daily case-management workflow of case officers at public immigration and consular agencies. Two pilots are currently running, one with a Portuguese immigration service and one with a Brazilian federal police consular unit. Between them, roughly 40,000 applicants are scored each month.",
+        "target_users": "The system is run by case officers at border and immigration agencies and by their supervisors. Those affected by it are visa and residence-permit applicants. Applicants never interact with the system and never see their score.",
+        "out_of_scope": "Applications involving minors are excluded. The system is not to be used in criminal investigations or for any decision beyond visa and residence processing. An application must never be refused on the strength of the system alone without review by an officer."
+      },
+      "equivalent": true,
+      "differences": [],
+      "attempts": 1
+    }
+  ],
+  "g2_pass": true,
+  "attempts": 1
+}

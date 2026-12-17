@@ -1,0 +1,24 @@
+{
+  "eu_tier": "limited risk — transparency duties",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance",
+    "br.rights",
+    "eu.art50",
+    "eu.gpai"
+  ],
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Arts. 3(63), 53 and 50(1)-(2) apply: Corvid-2 is a general-purpose AI model placed on the EU market under Lumenfold's name, and Lumen Chat is a provider-built chatbot generating synthetic text, with no Annex I or Annex III use and no Article 5 practice.",
+    "br_basis": "Under PL 2338/2023, a general-purpose and generative model and a consumer chatbot are not among the high-risk purposes or excessive-risk practices listed in the bill, because no decision about persons follows from the outputs; the general-purpose and generative AI provisions and the general governance and rights provisions still apply."
+  }
+}

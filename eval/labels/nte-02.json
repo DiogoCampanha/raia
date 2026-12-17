@@ -1,0 +1,88 @@
+{
+  "id": "nte-02",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Annex III point 4(a) together with Article 6(2) covers AI used to recruit or select people, in particular to filter applications and evaluate candidates. TalentFit Rank scores and ranks every applicant, which in practice filters out lower-ranked candidates. The Article 6(3) derogation is not available because the last subparagraph of Article 6(3) makes an Annex III system always high-risk when it profiles natural persons. Scoring a candidate's fit from CV data is profiling under GDPR Article 4(4). The ranking also materially shapes who is interviewed, as shown by the <5% review rate below the top 15–20, so the system is not a narrow procedural or merely preparatory task.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 (Senate text, Art. 14) lists as high-risk any AI used for recruitment, screening, filtering or evaluation of candidates and for employment-related decisions. TalentFit Rank does exactly this. It also processes proxy and sensitive inputs that raise discrimination risk: photos, dates of birth and postcodes. Human review of the ranking does not remove the use from the list.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Velora develops TalentFit Rank and places it on the EU and Brazilian markets under its own name, so it carries the provider/developer duties for a high-risk system in both regimes. Deployer duties fall on the client employers, not Velora: EU Article 26, and Article 27 is not triggered for private employers. The Article 6(3) documentation code does not apply because the derogation is unavailable. Brazil's public-sector publicity duty does not apply because no public bodies are customers.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "cd9480bd9c8caed49d1906c0c216e505909c24e711462e9aa7f7dbedce5b76d9"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Art. 6(2) and Annex III point 4(a): the system analyses, filters and ranks job applicants. The Art. 6(3) derogation claimed by Velora is not legally available, because scoring individual candidates is profiling of natural persons (Art. 6(3) final subparagraph), and the ranking in practice determines who is seen, so it is not a narrow or merely preparatory task.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 lists recruitment, screening, filtering and evaluation of candidates for employment among its high-risk purposes (Art. 14, employment item). Recruiter review does not remove the system from the list.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Velora is the provider/developer placing a high-risk system on the EU and Brazilian markets under its own name, so the EU provider requirements (Arts. 9-15) and Brazil's high-risk developer duties apply. Deployer duties (Arts. 26, 27) fall on client employers; eu.art6_3_doc is excluded because the derogation fails, eu.art50 because the system does not interact with candidates, and br.publicity because there are no public-sector customers.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "4b4479072f9898739f4f0e899212605e01d73de0b0a80a198416f9dbd9b265f6"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing",
+      "eu.art10",
+      "eu.art11",
+      "eu.art12",
+      "eu.art13",
+      "eu.art14",
+      "eu.art15",
+      "eu.art9"
+    ]
+  }
+}

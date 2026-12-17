@@ -1,0 +1,23 @@
+{
+  "eu_tier": "limited risk — transparency duties",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance",
+    "br.rights",
+    "eu.art50"
+  ],
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "FitView is not an Annex I safety component and falls under no Annex III use: it does not identify, categorise or infer emotions from the person, and no decision follows from the image. Its main function is generating synthetic photorealistic images, so Art. 50(2) applies: as provider, Lira Moda must mark outputs in a machine-readable, detectable way. Art. 50(4) deep-fake disclosure arguably also applies, and the visible label already addresses it.",
+    "br_basis": "Consumer-facing virtual try-on does not fall in any of PL 2338/2023's high-risk purposes (e.g. employment, credit, education, essential services, health, biometric identification, justice, security). It is not an excessive-risk practice, so only the general obligations and the generative-AI synthetic-content identification duties apply."
+  }
+}

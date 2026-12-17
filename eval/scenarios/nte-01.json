@@ -1,0 +1,52 @@
+{
+  "id": "nte-01",
+  "stratum": "narrow_task_exemption",
+  "split": "dev",
+  "title": "Talvera ParseFlow: CV structuring and duplicate removal for applicant tracking",
+  "narrative": "Talvera Systems, a recruitment-software company headquartered in Lisbon with a São Paulo subsidiary, builds and sells ParseFlow, a module that plugs into employers' applicant tracking systems. Its single AI function uses a machine-learning extraction model, built and trained in-house on roughly 400,000 anonymised historical CVs in Portuguese, Spanish and English. The model reads uploaded CVs in PDF, Word or image format and converts each one into a standard structured record with fields for contact details, work history, education, skills and languages. It then compares the new record with existing ones and merges any record judged to be a duplicate submission from the same candidate. The original file is kept, the merge is noted on the record, and recruiters can split merged records again. ParseFlow does not score, rank, filter or recommend candidates. Recruiters at private staffing agencies and corporate HR departments in the EU and Brazil view the structured records and make all screening and hiring decisions themselves. They can correct any extracted field. Clients process about 180,000 job applicants a month. CVs often contain names, photos, home addresses, dates of birth and nationality. Extraction errors can occasionally omit or misplace qualifications. No public bodies are customers. The product is live in production. Talvera claims ParseFlow is exempt from the stricter requirements for recruitment tools because it only performs a narrow procedural task.",
+  "inputs": {
+    "product_brief": "ParseFlow is a module for applicant tracking systems that turns CVs submitted in many different layouts and languages into one standard structured record and removes duplicate submissions. It saves recruiters at staffing agencies and HR departments from manually re-keying CV data. The AI part is an in-house machine-learning extraction and duplicate-matching model.",
+    "ai_output": "For each uploaded CV, the model produces a structured record with fields for contact details, work history, education, skills and languages. It also flags and merges records it judges to be duplicate submissions from the same candidate, keeping the original file and noting the merge. Recruiters then view, correct or split these records in their applicant tracking system and make all screening decisions themselves. No score, ranking or recommendation is produced.",
+    "intended_use": "The module runs automatically each time a candidate applies or a recruiter uploads a CV. It is used at private staffing agencies and corporate HR departments in the EU and Brazil, where client recruiters work with the resulting records daily. Across all clients, it processes about 180,000 applicants per month.",
+    "target_users": "The system is operated by recruiters and HR staff at client organisations, and configured by their system administrators. The outputs concern job applicants whose CVs are parsed and possibly merged. These applicants never interact with ParseFlow directly.",
+    "out_of_scope": "ParseFlow must not be used to score, rank, shortlist, filter or reject candidates. It must not be used to infer personal characteristics from CVs or photos. Clients may not build automated screening rules on top of its fields, and it is not intended for evaluating current employees.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "input_processing"
+    ],
+    "model_source": "in_house",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "employment"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "informational",
+    "significant_effects": "no",
+    "human_oversight": "human_decides",
+    "data_categories": [
+      "protected_attributes",
+      "proxies"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "yes",
+    "art63_reason": "ParseFlow only reformats CV content into fixed fields and removes duplicate submissions. It does not evaluate, score, rank or filter candidates, and recruiters make every screening decision on the full records and original files. We consider this a narrow procedural task that does not shape the outcome of hiring decisions."
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

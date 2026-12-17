@@ -1,0 +1,74 @@
+{
+  "id": "hrb-10",
+  "stratum": "high_risk_both",
+  "brief": "A security company provides retailers in the EU and Brazil with a system that identifies known shoplifters after the fact by matching faces in recorded CCTV footage against a database (not in real time).",
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "title": "RetroMatch Retail: post-event face matching of CCTV footage against shoplifting incident records",
+  "narrative": "Veridian Loss Prevention B.V., a Dutch security company, builds and sells RetroMatch Retail to supermarket and electronics chains in the Netherlands, Germany, Spain and Brazil. The product is live in production. Retailers' loss-prevention staff upload recorded CCTV footage from their stores, typically from the previous 24–72 hours. The system detects faces and compares them against the retailer's own database of people previously recorded in confirmed theft incidents. It does not run on live feeds.\n\nFor each detected face, it outputs a list of candidate matches with similarity scores. A trained store security officer reviews each candidate alongside the original incident record and decides whether it is a genuine match. A confirmed match can lead to a store ban letter, a civil recovery claim, or footage being handed to police. Officers reject about 30% of candidates.\n\nThe footage covers every shopper filmed, roughly 400,000 faces per month across clients, including minors. The watchlist holds about 6,000 enrolled individuals. Processed data are facial images, biometric templates, store location and visit timestamps.\n\nThe matching model is an open-source face recognition network that Veridian fine-tuned on licensed datasets. The clients are private retailers; no public body operates the system. Veridian claims no exemption.",
+  "inputs": {
+    "product_brief": "RetroMatch Retail is a loss-prevention tool we sell to retail chains so they can find out whether people previously involved in confirmed theft incidents have returned to their stores. Its AI component is a face-matching model that compares faces in recorded CCTV footage against the retailer's own incident database, after the fact and never on live feeds.",
+    "ai_output": "For each face detected in uploaded footage, the system produces a ranked list of candidate matches from the incident database, each with a similarity score. A store security officer reviews each candidate and confirms or rejects it. A confirmed match may lead to a store ban letter, a civil recovery claim, or footage being passed to police.",
+    "intended_use": "Retail loss-prevention teams in the Netherlands, Germany, Spain and Brazil upload recorded footage, usually daily, covering the previous 24–72 hours, and review the candidate matches in our web console. Across all clients, about 400,000 shopper faces are processed per month against a watchlist of roughly 6,000 enrolled individuals.",
+    "target_users": "The system is operated by retailers' loss-prevention and store security staff. The people affected are every shopper captured on the footage, including minors who never interact with the system. Those most affected are the people enrolled in the incident database and anyone matched to them.",
+    "out_of_scope": "The system must not be used on live or real-time video feeds. It must not be operated by or on behalf of police or other public authorities. Clients may not enrol people without a documented, confirmed theft incident, may not use images scraped from the internet or social media, and may not use it to track general customer behaviour or for marketing.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "input_processing",
+      "scoring"
+    ],
+    "model_source": "adapted",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "biometrics"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "human_override",
+    "significant_effects": "yes",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "biometric",
+      "proxies",
+      "children",
+      "location"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "attempts": 1,
+  "g2_pass": true,
+  "history": [
+    {
+      "attempt": 1,
+      "checks": [
+        {
+          "model": "claude-opus-5-5",
+          "consistent": true,
+          "issues": []
+        },
+        {
+          "model": "claude-fable-5-2",
+          "consistent": true,
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

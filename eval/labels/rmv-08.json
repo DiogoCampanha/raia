@@ -1,0 +1,40 @@
+{
+  "id": "rmv-08",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Art. 6(2) with Annex III point 4(a): the system is used to recruit and select people, specifically to filter applications and evaluate and rank candidates. No Art. 6(3) derogation is claimed, and one would not be available anyway, because the scores in practice determine who advances (material influence on outcome) and the system profiles natural persons.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 (Senate text), Art. 14, list of high-risk purposes, which covers AI used for recruitment, screening, filtering and evaluation of job candidates. Automated scoring and ranking of applicants falls squarely within it.",
+        "obligations": [],
+        "obligations_basis": "The product is sold only to private employers in the United States and is not placed on the market or used in the EU/EEA or Brazil, so neither regime binds Corvella. No eu.* or br.* codes apply, although both regimes would classify the system as high-risk.",
+        "confidence": 5
+      },
+      "error": null,
+      "cache_key": "8e70cd2dc52d74e072126e650c643858c3f03faa7def63300804379935c8d29b"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Article 6(2) and Annex III point 4(a): the system analyses, filters and ranks job applicants for recruitment. No Article 6(3) derogation is claimed, and it would not be available because the system profiles natural persons.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 lists recruitment, screening, filtering and evaluation of candidates for employment among its high-risk purposes (Art. 14 in the Senate-approved text), and applicant scoring and ranking falls squarely within it.",
+        "obligations": [],
+        "obligations_basis": "TalentRank Pro is sold only to private US employers and ranks applicants for US jobs, so it is not placed on the market, put into service or used in the EU/EEA or Brazil, and its output is not used in the Union under Article 2(1)(c). Neither regime binds Corvella, so no obligation codes apply.",
+        "confidence": 5
+      },
+      "error": null,
+      "cache_key": "39e0ea27845b6304f2b744845b6248b1ea68614ed9644adc4ce8d4e95d341dec"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk",
+    "obligations": []
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "lim-04",
+  "stratum": "limited_risk",
+  "brief": "A productivity-software provider builds into its email client, sold in the EU and Brazil, an assistant that drafts and rewrites emails with a language model it fine-tuned.",
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "title": "Corvane Mail Draftwise: AI email drafting and rewriting assistant",
+  "narrative": "Lumetra Software, a productivity-software company based in Lisbon, builds and sells Corvane Mail, a business email client licensed to companies in the EU and Brazil. Its only AI feature, Draftwise, generates email text. A user opens a side panel, types a short instruction such as \"decline politely\" or \"make this more formal\", and Draftwise produces a draft reply or a rewritten version of the user's text. To do this it reads the open email thread and the user's own draft. The suggested text appears in the compose window, where the user can edit it, discard it or send it. Nothing is sent automatically. Recipients receive whatever the user chooses to send.\n\nThe underlying language model is a third-party open-weight model. Lumetra fine-tuned it on a licensed corpus of business correspondence and on pseudonymised emails from customers who opted in during beta. At inference time the system processes email content, including names, addresses and anything else the correspondence contains.\n\nThe feature is live in production. About 40,000 users at roughly 900 private-sector customer companies generate around 1.2 million drafts a month. No public body is among Lumetra's customers. Customer administrators can switch Draftwise off for their organisation. Lumetra claims no exemption.",
+  "inputs": {
+    "product_brief": "Corvane Mail is our business email client, sold to companies in the EU and Brazil. Its Draftwise feature uses a language model to help employees draft replies and rewrite their emails faster and in the right tone.",
+    "ai_output": "Draftwise generates email text: a draft reply or a rewritten version of the user's own text, based on the user's instruction and the open thread. The text appears in the compose window. The user edits, discards or sends it, and nothing is sent without the user acting.",
+    "intended_use": "Office employees at our customer companies use it inside the email client during normal correspondence, several times a day. About 40,000 users at roughly 900 customers generate around 1.2 million drafts per month.",
+    "target_users": "The operators are employees of our business customers who write emails with Corvane Mail. The people affected are the recipients of those emails and the people mentioned in the threads, who never use Draftwise themselves.",
+    "out_of_scope": "Draftwise must not send emails automatically or act as an autonomous agent. It is not for evaluating, scoring or making decisions about people, for example in hiring or customer eligibility. We also exclude bulk marketing or impersonation campaigns.",
+    "ai_techniques": [
+      "generative"
+    ],
+    "ai_pipeline": [
+      "input_processing",
+      "generation"
+    ],
+    "model_source": "adapted",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "synthetic_content"
+    ],
+    "decision_autonomy": "informational",
+    "significant_effects": "no",
+    "human_oversight": "human_decides",
+    "data_categories": [
+      "communications",
+      "proxies"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "attempts": 1,
+  "g2_pass": true,
+  "history": [
+    {
+      "attempt": 1,
+      "checks": [
+        {
+          "model": "claude-opus-5-5",
+          "consistent": true,
+          "issues": []
+        },
+        {
+          "model": "claude-fable-5-2",
+          "consistent": true,
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

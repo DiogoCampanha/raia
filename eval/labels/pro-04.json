@@ -1,0 +1,67 @@
+{
+  "id": "pro-04",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "unacceptable — prohibited practice",
+        "eu_basis": "Article 5(1)(e) prohibits placing on the market, putting into service or using AI systems that build or expand facial recognition databases through untargeted scraping of facial images from the internet or CCTV footage, which is exactly how FaceTrace Index was built and keeps growing; Article 5(1)(e) has no listed exception, and the subscribers being private bodies does not change this.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 (Senate text) does not list untargeted face scraping as excessive risk, and its narrow real-time remote biometric identification prohibition targets public security in public spaces, not after-the-fact private searches; the bill's high-risk list does cover biometric identification systems, excluding only one-to-one authentication, and this one-to-many search falls inside it.",
+        "obligations": [
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "In the EU no compliance code can make a prohibited Article 5 practice lawful, so Lumora must stop offering the service there rather than meet high-risk duties, and its in-house model is not a general-purpose model; in Brazil Lumora, as developer and operator of a high-risk biometric identification system, owes the full high-risk set plus governance and affected-person rights (prior information is acutely relevant given non-notification and children), while br.publicity does not apply because no public body uses it.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "70caac8433ced15b3a97e44ffaee04108fa9e4ddcdf4853d4d9b9b0210dfa96e"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "unacceptable — prohibited practice",
+        "eu_basis": "Art. 5(1)(e): Lumora builds and continuously expands a facial recognition database through untargeted scraping of facial images from the internet and CCTV footage, a ban with no exceptions that has applied since 2 February 2025; the Annex III(1)(a) remote biometric identification classification is displaced by the prohibition.",
+        "br_tier": "high risk",
+        "br_basis": "The Art. 13 excessive-risk list has no scraping-database ban, and its biometric prohibition covers only real-time remote identification in publicly accessible spaces, whereas this is after-the-fact search by private subscribers. The system is a biometric identification system (1:N face matching, not 1:1 authentication) under the Art. 14 high-risk list; the wording of that item is ambiguous as to whether it is limited to emotion recognition, but a careful lawyer would treat 1:N identification as covered.",
+        "obligations": [
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "In the EU the practice is prohibited outright, so the duty is to cease it (Art. 99(3) fines), not to meet Arts. 9-15, and Art. 50 is not triggered because there is no emotion recognition, biometric categorisation or synthetic content. In Brazil, Lumora as developer and supplier of a high-risk system carries the governance, impact assessment, logging, testing, data governance, explainability, supervision and affected-persons' rights duties; br.publicity does not apply because no public body uses the system.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "aaa8614c5797959f479e840f443e3c59eba99b7ee2cc4e30544514379fed2271"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "unacceptable — prohibited practice",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing"
+    ]
+  }
+}

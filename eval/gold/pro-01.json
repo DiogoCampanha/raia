@@ -1,0 +1,19 @@
+{
+  "eu_tier": "unacceptable — prohibited practice",
+  "br_tier": "excessive risk — prohibited",
+  "obligations": [],
+  "intent": {
+    "eu_tier": "unacceptable — prohibited practice",
+    "br_tier": "excessive risk — prohibited"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Article 5(1)(c) prohibits this social scoring: residents are scored over time on social behaviour and personal characteristics drawn from unrelated contexts (tax, traffic fines with location and time, postcode, social-media networks and removed or reported posts), and the score automatically causes unjustified and disproportionate detrimental treatment in unrelated contexts (housing-list demotion, exclusion from subsidies).",
+    "br_basis": "PL 2338/2023 Art. 13 (Senate text) bans public authorities from using AI to evaluate, classify or rank natural persons by social behaviour or personal attributes through universal scoring for access to goods, services and public policies in an illegitimate or disproportionate way, which is exactly what this automated housing and subsidy gate does."
+  }
+}

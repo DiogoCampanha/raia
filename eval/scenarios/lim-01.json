@@ -1,0 +1,52 @@
+{
+  "id": "lim-01",
+  "stratum": "limited_risk",
+  "split": "dev",
+  "title": "Lumira Assist: billing-question chatbot for a telecom operator",
+  "narrative": "Lumira Telecom, a mobile and broadband operator with subscribers in Portugal, Spain and Brazil, runs Lumira Assist, a text chatbot on its website and mobile app that answers customers' billing questions. Customers ask in Portuguese or Spanish why a charge appears, when a payment is due, or what their plan includes. The chatbot generates written answers using a third-party large language model, accessed as-is through the vendor's commercial API. Lumira did not build, train or fine-tune the model. It only supplies instructions and the logged-in customer's billing records at the moment of the question. Those records are invoice lines, plan details, payment due dates and payment status. Answers go straight to the customer. The chatbot cannot issue refunds, change plans, waive fees or suspend service. It only explains information already on the account. At any point a customer can type or tap 'talk to an agent', and a human support agent takes over the conversation with the full transcript. Agents can correct anything the chatbot said. A quality team reviews a weekly sample of transcripts. The system has been live in production for eight months and handles about 180,000 conversations per month. Lumira is a private company, not a public body. It claims no exemption.",
+  "inputs": {
+    "product_brief": "Lumira Assist is a customer-service chatbot in Lumira Telecom's website and mobile app. It answers subscribers' billing questions so they get quick explanations without waiting for a human agent. The AI part is a third-party large language model that writes the chatbot's replies.",
+    "ai_output": "The model generates written answers to billing questions, such as explanations of charges, due dates and plan contents, based on the customer's own billing records. The answer is shown directly to the customer in the chat. It does not trigger refunds, plan changes or any account action, and the customer can hand over to a human agent at any time.",
+    "intended_use": "Customers use it in the Lumira website and app chat in Portugal, Spain and Brazil, around the clock. Day to day it is operated by Lumira's customer-service department, whose human agents take over conversations on request. It handles about 180,000 conversations per month.",
+    "target_users": "Lumira's retail mobile and broadband subscribers chat with it directly about their own bills. Lumira's support agents take over handed-off conversations, and the quality team reviews transcripts. The outputs concern only the account holder who is chatting.",
+    "out_of_scope": "It must not decide or carry out refunds, fee waivers, plan changes, debt collection or service suspension. It must not assess customers' creditworthiness or payment reliability. It must not be used for marketing or upselling, or to answer questions about accounts other than the logged-in customer's.",
+    "ai_techniques": [
+      "generative"
+    ],
+    "ai_pipeline": [
+      "generation",
+      "interaction"
+    ],
+    "model_source": "third_party",
+    "role": "deployer",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "chat_interaction",
+      "synthetic_content"
+    ],
+    "decision_autonomy": "informational",
+    "significant_effects": "no",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "financial"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

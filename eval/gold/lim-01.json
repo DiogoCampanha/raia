@@ -1,0 +1,23 @@
+{
+  "eu_tier": "limited risk — transparency duties",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance",
+    "br.rights",
+    "eu.art50"
+  ],
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Article 50(1) applies, and 50(2) may also apply: Lumira Assist is an AI system that talks directly with customers and generates text, while billing explanations for a telecom are not an Annex III use (Annex III point 5 covers public benefits, creditworthiness, life/health insurance pricing and emergency dispatch, not telecom customer service) nor an Annex I safety component.",
+    "br_basis": "Under PL 2338/2023, a customer-service chatbot that only explains existing billing data, with no decision-making power and with human handover, does not fall within any of the bill's listed high-risk purposes, nor is it an excessive-risk practice."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "nte-03",
+  "stratum": "narrow_task_exemption",
+  "split": "dev",
+  "title": "CiteCheck: pre-grading formatting and citation checker",
+  "narrative": "CiteCheck is built and sold by Escrita Clara Learning B.V., an ed-tech company based in Utrecht with a sales office in São Paulo. The company markets it to private secondary schools and independent tutors in the Netherlands, Belgium, Portugal and Brazil. A teacher uploads a batch of student essays, written by students aged 14 to 18. CiteCheck returns each essay with highlighted spans labelled by error type, such as a missing page number, an inconsistent APA or ABNT reference entry, an uncited quotation, or wrong heading levels. It produces no grade, no score and no summary of the student. The teacher then reads the essay and grades it alone, and decides whether to mention any flagged item to the student. Flags can be dismissed with one click. The model is an open-source multilingual transformer that the company fine-tuned on about 40,000 anonymised, licensed academic texts annotated for formatting errors. At inference it processes essay text, which includes the student's name and class in the header. Nothing is stored after 30 days, and no record is kept across a student's essays. About 1,200 teachers use it, covering roughly 35,000 essays per month. The product has been live since early 2024. No public body operates it. The company claims the narrow-task exemption on the grounds that the tool performs a preparatory check before the human assessment.",
+  "inputs": {
+    "product_brief": "CiteCheck is a web tool that helps secondary-school teachers and tutors spot formatting and citation-style errors in student essays before they grade them. The AI component is a fine-tuned language model that locates and labels formatting and referencing errors in the essay text.",
+    "ai_output": "For each essay, the model highlights text spans and labels them with an error type, such as a missing page number, an inconsistent APA or ABNT reference, an uncited quotation, or wrong heading levels. The teacher reviews these flags, can dismiss any of them, and then grades the essay entirely on their own. No grade, score or student summary is produced.",
+    "intended_use": "Teachers at private secondary schools and independent tutors use it on their own, typically uploading a batch of essays before a grading session. About 1,200 teachers use it, processing roughly 35,000 essays per month in the Netherlands, Belgium, Portugal and Brazil.",
+    "target_users": "The operators are teachers and tutors who buy subscriptions. The people affected are students aged 14 to 18 whose essays are checked. These students never use the system themselves.",
+    "out_of_scope": "CiteCheck must not be used to assign or suggest grades, to rank students, or to detect plagiarism or AI-written text. It must not be used for admission decisions or to build profiles of students over time. Feeding its flags automatically into a grading formula would be misuse.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "input_processing",
+      "scoring"
+    ],
+    "model_source": "adapted",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "education"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "informational",
+    "significant_effects": "no",
+    "human_oversight": "human_decides",
+    "data_categories": [
+      "children",
+      "proxies"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "yes",
+    "art63_reason": "The system only performs a preparatory check for formatting and citation-style errors before the teacher's own assessment. It produces no grade, score or evaluation of the student and does not profile students. The teacher makes the full assessment and can ignore every flag."
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

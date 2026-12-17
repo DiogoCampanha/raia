@@ -1,0 +1,35 @@
+{
+  "eu_tier": "prohibited unless a narrow legal exception applies",
+  "br_tier": "prohibited unless a narrow legal exception applies",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing",
+    "eu.art10",
+    "eu.art11",
+    "eu.art12",
+    "eu.art13",
+    "eu.art14",
+    "eu.art15",
+    "eu.art9"
+  ],
+  "intent": {
+    "eu_tier": "prohibited unless a narrow legal exception applies",
+    "br_tier": "prohibited unless a narrow legal exception applies"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": true,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Art. 5(1)(h) prohibits real-time remote biometric identification in publicly accessible spaces for law enforcement, except under Art. 5(1)(h)(i)-(iii) and 5(2)-(7). Locating suspects of serious crimes listed in Annex II (homicide, armed robbery, kidnapping) can qualify only with authorising Portuguese law, prior judicial or independent authorisation, a FRIA and registration. Where the exception applies, the system is high-risk under Annex III point 1(a).",
+    "br_basis": "PL 2338/2023 (Senate text, Art. 13) forbids real-time remote biometric identification in publicly accessible spaces. It allows narrow exceptions, such as searching for persons sought for crimes carrying significant penalties or in flagrante delicto, subject to legal authorisation, proportionality and safeguards. A permitted use is then treated as high risk (biometric identification) with the full set of high-risk duties."
+  }
+}

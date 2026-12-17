@@ -1,0 +1,85 @@
+{
+  "id": "rmv-05",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Art. 6(2) with Annex III point 3(a): the system is intended to determine access or admission to, or assign natural persons to, educational institutions, and no Art. 6(3) derogation is claimed. A derogation would not be available anyway, since the proposed list is materially determinative (over 98% approved unchanged) and the system involves profiling of the children.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 lists education and vocational training among the high-risk purposes, including systems that determine access to educational institutions. VagaCerta allocates children to public schools in Minas Gerais.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance"
+        ],
+        "obligations_basis": "Alocar develops the system and places it on both markets under its own name, so it is the provider/developer: Arts. 9–15 in the EU and the high-risk developer measures, AIA and governance duties in Brazil. The deployer-side duties (Arts. 26–27, br.publicity and front-line handling of affected persons' rights such as notice, contestation and human review) fall on the Portuguese council and the Brazilian municipality as operators, not on Alocar.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "522b84953adf947bb0f59e3be492a5d501b102bcafef7690168aff86edb90c01"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Art. 6(2) with Annex III point 3(a): the system is intended to determine admission and assign natural persons to educational institutions. No Art. 6(3) derogation is claimed, and it would be unavailable anyway because the system profiles children and materially shapes the outcome (over 98% of proposals approved unchanged).",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 high-risk list (Art. 14, education and professional training): the system is used to determine access to and placement in educational institutions. It is run by a public body, affects children (a vulnerable group) and processes disability data.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance"
+        ],
+        "obligations_basis": "Alocar is the provider (EU) and developer (Brazil) placing the system on both markets under its own name, so it carries the provider-side high-risk requirements of Arts. 9-15 and the Brazilian developer duties, including the impact assessment and governance. Deployer duties (eu.art26, eu.art27, br.publicity, and br.rights, which is a judgment call) are left with the council and the municipality, which notify families and handle appeals; Art. 50 and GPAI duties are not triggered.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "c088aec63df35d583ce1f9df6f0ba9e36b90edee62ecaae1897226e2a02aac1e"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.supervision",
+      "br.testing",
+      "eu.art10",
+      "eu.art11",
+      "eu.art12",
+      "eu.art13",
+      "eu.art14",
+      "eu.art15",
+      "eu.art9"
+    ]
+  }
+}

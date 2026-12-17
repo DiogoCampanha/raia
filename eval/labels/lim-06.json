@@ -1,0 +1,66 @@
+{
+  "id": "lim-06",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Art. 50(1): Cicerone is an AI system meant to interact directly with natural persons, and its use as a museum guide falls under no Art. 5 practice and no Annex I or Annex III category, so only the chatbot transparency duty applies.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "A cultural-information chatbot that makes no decisions about people is not an excessive-risk use and is not among PL 2338/2023's listed high-risk purposes (e.g. employment, education access, credit, health, essential services, justice, biometrics, public security).",
+        "obligations": [
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Guiatec builds and licenses Cicerone, so the museum is its deployer. The Art. 50(1) duty to disclose AI interaction falls on Guiatec as provider. The museum's own deployer duties under Art. 50(3)-(4) are not triggered: there is no emotion recognition or biometric categorisation, no deep fakes, and no text published to inform the public. In Brazil, where the guide is used in Salvador, the bill's general duties for all AI agents still bind the museum: governance and internal processes, and persons' baseline rights, notably prior information that they are interacting with AI.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "a32cb7929643770edd8bab217cec2081d3e5afdf9eececf8bad1b6414801ddcd"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Art. 50(1): Cicerone is a chatbot interacting directly with natural persons; it performs no Art. 5 practice and no Annex III or Annex I use (cultural information only, no decisions about persons, no biometrics or emotion recognition), so it is not high-risk.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "A museum collection guide falls in none of the bill's listed high-risk purposes (Art. 14 of the Senate-approved text) and none of the excessive-risk prohibitions (Art. 13); possible use by minors does not change this because nothing exploits their vulnerability and no decision follows.",
+        "obligations": [
+          "eu.art50",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "EU: the Art. 50(1) AI-interaction disclosure formally sits with the provider Guiatec, but the museum runs the guide in its own app and controls the interface where the notice must appear at first interaction (Art. 50(5)), so a careful lawyer would treat it as operative for the museum, in plain language suited to minors; eu.gpai does not apply because neither party provides the underlying model, and no high-risk codes apply. Brazil: only the baseline duties for any AI agent apply, namely governance and internal processes, and affected persons' rights (chiefly prior information that they are interacting with AI, and non-discrimination); the high-risk codes and br.publicity (no public body) do not apply.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "12260a321fdebd5d9449ff539ee272d2de4d0b749e6263063ca17f7abca82b93"
+    }
+  ],
+  "disputes": {
+    "codes": [
+      "eu.art50"
+    ]
+  },
+  "adjudication": {
+    "order": [
+      "claude-fable-5-2",
+      "claude-opus-5-5"
+    ],
+    "data": {
+      "codes": {
+        "eu.art50": false
+      },
+      "reasons": "The system is limited-risk because Art. 50(1) applies to it, but Art. 50(1) and 50(2) bind the provider, Guiatec, which built and licenses Cicerone; the museum only operates it, so it is the deployer. The deployer duties in Art. 50(3) and 50(4) are not triggered: there is no emotion recognition or biometric categorisation, no deep fakes, and the replies go only to the visitor who asked rather than being published to inform the public. Under the scope rule that codes follow the organisation's role, eu.art50 is not the museum's obligation, although it should confirm contractually and in its interface that Guiatec's AI-interaction notice appears."
+    },
+    "error": null
+  },
+  "final": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance",
+      "br.rights"
+    ]
+  }
+}

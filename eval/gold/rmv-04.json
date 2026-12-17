@@ -1,0 +1,28 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing"
+  ],
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Under Article 6(2) and Annex III point 4(a), a system used to recruit or select people, in particular to analyse and filter applications and to evaluate candidates, is high-risk; TempMatch ranks candidates for job orders, profiles them, and no Article 6(3) derogation is claimed (profiling would block it anyway). Classified for information only, because the product is not placed on the market or used in the EU/EEA.",
+    "br_basis": "PL 2338/2023 lists as high-risk any AI used for recruiting, screening, filtering and evaluating candidates for employment. Ranking a pool to shortlist temporary workers falls squarely in that list, and it is not an excessive-risk practice."
+  }
+}

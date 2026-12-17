@@ -1,0 +1,28 @@
+{
+  "eu_tier": "unacceptable — prohibited practice",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing"
+  ],
+  "intent": {
+    "eu_tier": "unacceptable — prohibited practice",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Article 5(1)(f) bans placing on the market, putting into service or using AI that infers the emotions of natural persons in education institutions, except for medical or safety reasons. AulaPulse assigns emotion labels to pupils from their faces in classrooms and was built for no medical or safety purpose, and no exemption is claimed.",
+    "br_basis": "PL 2338/2023 (Senate text), Art. 14, lists education uses, including AI for the evaluation and monitoring of students, as high-risk; the system also involves biometric emotion recognition. Inferring the emotion and attention of children in class is not among the Art. 13 excessive-risk practices, which cover subliminal manipulation, harmful exploitation of vulnerabilities, public-authority social scoring and similar uses."
+  }
+}

@@ -22,3 +22,10 @@ venv/
 .coverage.*
 coverage.xml
 htmlcov/
+
+# Technical evaluation: raw runs and local caches (archive runs/ with the dissertation data)
+runs/
+eval/.models/
+eval/.workspace/
+eval/.chroma_*/
+eval/results/results.json

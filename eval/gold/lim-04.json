@@ -1,0 +1,23 @@
+{
+  "eu_tier": "limited risk — transparency duties",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance",
+    "br.rights",
+    "eu.art50"
+  ],
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Draftwise is in no Annex III area, is not an Annex I safety component and performs no Article 5 practice; as a system that generates new text from short instructions (beyond standard editing assistance), its provider must ensure Article 50(2) machine-readable marking of synthetic output.",
+    "br_basis": "Drafting business email text matches none of PL 2338/2023's excessive-risk practices or listed high-risk purposes (e.g. employment, credit, essential services, biometrics, justice), so only the bill's general provisions apply."
+  }
+}

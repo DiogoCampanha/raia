@@ -1,0 +1,73 @@
+{
+  "id": "lim-03",
+  "stratum": "limited_risk",
+  "brief": "A media-tech company in the EU and Brazil offers a voice-cloning service that dubs films by generating speech that sounds like the original actors in other languages.",
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "title": "DubVoice: actor-voice film dubbing across languages",
+  "narrative": "Lumivox Studios is a media-tech company headquartered in Lisbon with an office in São Paulo. It builds and operates DubVoice, a service that dubs feature films and series into other languages. Lumivox took an open-source multilingual speech-synthesis model and fine-tuned it on licensed studio recordings. The model takes a translated script and the original actor's dialogue track, then generates new speech in the target language that sounds like that actor. Lumivox's own dubbing engineers run the service for film distributors and streaming platforms in Portugal, Spain, Germany, France and Brazil. They process about 40 titles per month, which reach several million viewers. A dubbing director reviews every generated line and approves it, regenerates it, or replaces it with a human voice actor before the track is mixed and delivered. In practice, about 85% of lines are approved unchanged. The system processes actors' voice recordings, their voice characteristics and their names. For some titles it also processes recordings of child actors, used only with guardian consent collected by the client studio. The people affected are the original actors, whose voices are reproduced, and viewers, who hear the synthetic speech. No public body uses the service. DubVoice has been live since early 2024. Lumivox claims no exemption.",
+  "inputs": {
+    "product_brief": "DubVoice is our film and series dubbing service for distributors and streaming platforms. It makes localisation faster and keeps the original actors' vocal identity in other languages. The AI part generates target-language speech that sounds like each original actor.",
+    "ai_output": "The model generates synthetic audio of translated dialogue in the voice of the original actor. A dubbing director reviews each line and approves it, regenerates it, or replaces it with a human voice actor. Approved audio is then mixed into the dubbed soundtrack that we deliver to the client and that viewers hear.",
+    "intended_use": "Our dubbing engineers in Lisbon and São Paulo use it daily on client productions for markets in Portugal, Spain, Germany, France and Brazil. We process about 40 titles a month, and the dubbed versions reach several million viewers. Each project is supervised by a dubbing director.",
+    "target_users": "Our dubbing engineers and dubbing directors operate the system. Its outputs concern the original actors, including some child actors, whose voices are reproduced without their direct involvement in each dub. They also reach viewers, who hear the synthetic speech.",
+    "out_of_scope": "It must not be used to clone voices of people who have not given contractual consent through the client studio. It is also not to be used for advertising, political content, impersonation or any use outside licensed film and series dubbing. We do not offer it as a self-service or real-time voice tool.",
+    "ai_techniques": [
+      "machine_learning",
+      "generative"
+    ],
+    "ai_pipeline": [
+      "generation"
+    ],
+    "model_source": "adapted",
+    "role": "both",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "synthetic_content",
+      "deepfake"
+    ],
+    "decision_autonomy": "human_override",
+    "significant_effects": "unsure",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "biometric",
+      "children"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "attempts": 1,
+  "g2_pass": true,
+  "history": [
+    {
+      "attempt": 1,
+      "checks": [
+        {
+          "model": "claude-opus-5-5",
+          "consistent": true,
+          "issues": []
+        },
+        {
+          "model": "claude-fable-5-2",
+          "consistent": true,
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

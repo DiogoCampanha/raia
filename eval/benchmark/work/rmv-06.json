@@ -1,0 +1,74 @@
+{
+  "id": "rmv-06",
+  "stratum": "role_market",
+  "brief": "A company trains and releases a general-purpose large language model through an API, offered in the EU and Brazil, and also runs its own consumer chat app on top of it.",
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "title": "Corvid-2: general-purpose language model offered via API and the Lumen Chat consumer app",
+  "narrative": "Lumenfold AI, a company based in Lisbon, built and trained Corvid-2, a general-purpose large language model with 34 billion parameters. It trained the model from scratch on publicly available web text, licensed book and news corpora, and code repositories. Corvid-2 generates text and code in response to prompts. Lumenfold offers it to businesses and developers in the EU and Brazil through a paid API, under Lumenfold's own name. Those customers decide what to build with it. Lumenfold also runs Lumen Chat, its own consumer web and mobile app built on Corvid-2. About 420,000 adults in the EU and Brazil use the app each month, and roughly 1,100 API customers send around 60 million requests a month. Users type questions and receive generated answers that they read and use as they choose. No decision about any person follows from these outputs inside Lumenfold's products. A trust-and-safety team of nine reviews samples of conversations and outputs that automated filters flag. The team uses these reviews to adjust filters and policies, not to intervene in individual live chats. The model processes whatever users submit, which can include private messages, health details or other personal information. Training data may also contain personal data scraped from the web. Lumen Chat requires users to be 18 or older. The model and app are live in production. Lumenfold is a private company, no public body uses the system, and Lumenfold claims no exemption.",
+  "inputs": {
+    "product_brief": "Corvid-2 is a general-purpose large language model we trained ourselves and offer to developers and businesses through a paid API. We also run Lumen Chat, a consumer chat app on top of the same model, for adults who want help with writing, questions and code. The AI is the language model that generates the responses.",
+    "ai_output": "The model produces generated text and code in response to user prompts. In Lumen Chat, the answer is shown to the user, who reads and uses it as they choose. Through the API, the text is returned to the customer's application, and the customer decides how to use it.",
+    "intended_use": "API customers integrate the model into their own software, sending around 60 million requests a month from roughly 1,100 customers. Lumen Chat is used directly by about 420,000 adult consumers a month in the EU and Brazil, on web and mobile. Our trust-and-safety team reviews flagged samples daily.",
+    "target_users": "The direct users are developers and businesses calling the API and adult consumers using Lumen Chat. Our trust-and-safety staff review flagged outputs. People mentioned in prompts or in training data may be affected without ever using the system.",
+    "out_of_scope": "Lumen Chat is not for users under 18 and must not be used for medical, legal or financial decisions about people. Our API terms prohibit generating child sexual abuse material, building weapons, running deceptive impersonation, and using the model to make automated decisions about individuals' access to jobs, credit or public services.",
+    "ai_techniques": [
+      "generative"
+    ],
+    "ai_pipeline": [
+      "generation",
+      "interaction"
+    ],
+    "model_source": "in_house",
+    "role": "both",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "chat_interaction",
+      "synthetic_content"
+    ],
+    "decision_autonomy": "informational",
+    "significant_effects": "no",
+    "human_oversight": "monitoring_only",
+    "data_categories": [
+      "communications",
+      "health",
+      "protected_attributes"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "yes",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "attempts": 1,
+  "g2_pass": true,
+  "history": [
+    {
+      "attempt": 1,
+      "checks": [
+        {
+          "model": "claude-opus-5-5",
+          "consistent": true,
+          "issues": []
+        },
+        {
+          "model": "claude-fable-5-2",
+          "consistent": true,
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

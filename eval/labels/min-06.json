@@ -1,0 +1,46 @@
+{
+  "id": "min-06",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "minimal risk",
+        "eu_basis": "Arts. 5, 6, Annexes I and III, and Art. 50: retail demand forecasting and automated supplier ordering is not a prohibited practice, not a safety component of an Annex I product and not an Annex III use, and it involves no chatbot interaction, synthetic content, emotion recognition or biometric categorisation, so no tier-specific obligations attach.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "PL 2338/2023's excessive-risk prohibitions and high-risk list (Art. 14 in the Senate text) do not cover inventory replenishment. That list covers areas such as critical infrastructure, education, employment, essential services, credit, health, justice and biometrics. StockSense processes no personal data and makes no decisions about individuals, so the impact assessment and high-risk regime are not triggered.",
+        "obligations": [
+          "br.governance"
+        ],
+        "obligations_basis": "Mercavia develops and operates StockSense itself, so it is both provider and deployer in the EU (Portugal, Spain) and in Brazil. No eu.* codes apply to a minimal-risk, non-GPAI system. The bill's general governance duty on all AI agents (structures and internal processes for security, transparency and data governance) still applies in Brazil. br.rights is excluded because no natural person is subject to an AI decision or interaction; shoppers are affected only indirectly through product availability.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "4c4bb313cd66d225a6b7950069590f3dbc3436376e5927d19183b91c366014ec"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "minimal risk",
+        "eu_basis": "Not an Article 5 practice, not an Annex I safety component, and not an Annex III use: aggregate retail demand forecasting and automated replenishment involves no decisions about natural persons, and no Article 50 trigger arises (no interaction with natural persons, no synthetic content, no emotion recognition or biometric categorisation).",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Inventory and demand forecasting on aggregated non-personal data falls outside the bill's excessive-risk prohibitions and its list of high-risk purposes (such as employment, credit, essential services, critical infrastructure, biometrics, justice, health); it neither evaluates nor decides about individuals.",
+        "obligations": [
+          "br.governance"
+        ],
+        "obligations_basis": "No EU codes apply, because a minimal-risk system triggers no high-risk, Article 50 or GPAI duties (only general AI literacy under Article 4, which has no code here). In Brazil, Mercavia as developer and operator of a non-high-risk system owes only the baseline governance duty for all AI agents; high-risk measures do not apply, and br.rights is left out because no individuals are affected by the system's decisions.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "592e4fdc4c97a45c48a6cecf77fa484f98c245de0d5fae5a76c54a467470e86d"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "minimal risk",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance"
+    ]
+  }
+}

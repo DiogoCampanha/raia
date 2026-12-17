@@ -1,0 +1,28 @@
+{
+  "eu_tier": "unacceptable — prohibited practice",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing"
+  ],
+  "intent": {
+    "eu_tier": "unacceptable — prohibited practice",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Article 5(1)(f) prohibits placing on the market, putting into service or using AI systems that infer the emotions of natural persons in the workplace, except for medical or safety reasons. MoodMetric infers the stress and frustration of employees (call-centre agents) from voice and face for performance rating, with no medical or safety purpose. Without Article 5 it would be high-risk under Annex III point 4(b), but the prohibition takes precedence.",
+    "br_basis": "PL 2338/2023 (Senate text) lists as high-risk any AI used in employment for evaluating performance and behaviour and for decisions on contract termination, promotion or remuneration. Emotion-recognition biometric systems are also listed. Workplace emotion recognition is not among the excessive-risk prohibitions, so the system is high risk rather than prohibited."
+  }
+}

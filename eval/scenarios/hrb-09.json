@@ -1,0 +1,52 @@
+{
+  "id": "hrb-09",
+  "stratum": "high_risk_both",
+  "split": "test",
+  "title": "ProbaScore: evidence reliability scoring for criminal investigations",
+  "narrative": "ProbaScore is built by Kestrel Forensic Analytics, a software company headquartered in Lisbon, and sold under its own name to police forces in the European Union and Brazil. Investigators upload items gathered in a criminal case: witness statements, seized documents, and extracts from seized phones such as message threads and location logs. Kestrel's own machine-learning model, trained in-house on annotated historical case files licensed from two partner forces, assigns each item a reliability score from 0 to 100. It also flags factors such as internal inconsistencies, chain-of-custody gaps and lack of corroboration. Investigators and supervising officers use the scores to decide which evidence to prioritise, re-verify or include in case files forwarded to prosecutors. An officer can reject or adjust any score, and there is a field to record the reason. In practice, low-scored items are often set aside without further checks. The system processes names, private communications, location data and statement content about suspects, victims and witnesses. It is in a paid pilot with a regional police unit in the Netherlands and the São Paulo State Civil Police, covering roughly 1,500 evidence items per month. Kestrel claims no exemption.",
+  "inputs": {
+    "product_brief": "ProbaScore is an evidence-assessment tool we sell to police forces so investigators can triage large volumes of case evidence. Its AI component is a machine-learning model that scores the reliability of individual evidence items such as statements, documents and phone extracts.",
+    "ai_output": "For each evidence item, the model produces a reliability score from 0 to 100 and flags factors such as inconsistencies, chain-of-custody gaps or missing corroboration. Investigators use the score to decide which items to prioritise, re-verify, or include in the case file sent to prosecutors.",
+    "intended_use": "Police investigators and supervising officers use it daily within criminal investigation units, uploading evidence as cases progress. It is currently piloted by a Dutch regional police unit and the São Paulo State Civil Police, covering about 1,500 evidence items per month that relate to several hundred suspects, victims and witnesses.",
+    "target_users": "Investigating officers and their supervisors operate the system. The people affected are suspects, victims and witnesses whose statements, communications and data are scored, and who never use the system themselves.",
+    "out_of_scope": "It must not be used to assess the credibility or character of a person, to predict whether someone will offend, or to determine guilt. It is not intended for courts, for prosecutors' charging decisions, or for any use outside criminal investigations.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring"
+    ],
+    "model_source": "in_house",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "law_enforcement"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "human_override",
+    "significant_effects": "yes",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "communications",
+      "location",
+      "proxies"
+    ],
+    "deployment_stage": "pilot",
+    "public_sector": "yes",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

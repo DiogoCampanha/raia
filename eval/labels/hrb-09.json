@@ -1,0 +1,88 @@
+{
+  "id": "hrb-09",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Annex III point 6(c) with Art. 6(2): the system is intended for use by law enforcement authorities to evaluate the reliability of evidence during criminal investigation or prosecution, and Kestrel claims no Art. 6(3) derogation, which in any case would not fit because the scores materially influence what evidence reaches prosecutors.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 (Senate text) high-risk list, criminal investigation and public security: AI used by competent authorities to assess the reliability or credibility of evidence in the investigation or prosecution of offences falls squarely within this purpose.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Kestrel develops the system and places it on the market under its own name, so it is the provider and developer of a high-risk system in both markets (Netherlands pilot = EU, São Paulo pilot = Brazil). It therefore bears the provider duties under Arts. 9–15 and the Brazilian developer duties. The deployer duties (Arts. 26–27) and the public-sector publicity duty fall on the police forces, not on Kestrel.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "d6d613349e83ee6bc1b0451285643eec7b6b1191c10ef61bb7e3eed51cfd81ea"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Article 6(2) with Annex III point 6(c): an AI system intended for use by law enforcement authorities to evaluate the reliability of evidence in the investigation or prosecution of criminal offences. No Article 6(3) derogation is claimed, and it would not plausibly be available because the scores materially influence which evidence is used.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 high-risk list (Art. 14, criminal investigation and public security): use by competent authorities to assess the credibility of evidence in the investigation or repression of criminal offences. It is not an excessive-risk practice under Art. 13.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Kestrel is the provider (EU) and developer (Brazil) of a high-risk system placed on both markets, so the provider requirements in Articles 9-15 and the Brazilian high-risk governance measures, impact assessment, general governance and affected-persons' rights duties apply. The deployer duties (eu.art26, eu.art27) and public-sector publicity (br.publicity) fall on the police forces; eu.art50 and eu.gpai are not triggered; including br.rights for a developer is a judgment call, since those rights are exercised mainly against the police forces.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "5a340953b0dccc6fa83ba75aa9ee440a67e14f6aa11954a8c262d4912f48ee92"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing",
+      "eu.art10",
+      "eu.art11",
+      "eu.art12",
+      "eu.art13",
+      "eu.art14",
+      "eu.art15",
+      "eu.art9"
+    ]
+  }
+}

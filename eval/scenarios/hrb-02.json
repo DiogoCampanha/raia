@@ -1,0 +1,52 @@
+{
+  "id": "hrb-02",
+  "stratum": "high_risk_both",
+  "split": "test",
+  "title": "PickPace Workforce Optimizer: warehouse task allocation and productivity flagging at Rotaflux Logistics",
+  "narrative": "Rotaflux Logistics, a third-party logistics company, operates PickPace Workforce Optimizer in four warehouses: two near Campinas, Brazil, and two in Venlo and Tilburg, the Netherlands. PickPace is built and sold by ShiftMind Analytics GmbH. Rotaflux licenses it as a hosted service and uses the vendor's machine-learning model unchanged.\n\nThe model takes handheld-scanner events, pick and pack timestamps, zone positions inside the warehouse, shift rosters and tenure. It continuously assigns the next pick, pack or replenishment task to each worker's scanner, with no person approving each assignment. It also computes a weekly productivity score for each worker. Anyone below a configurable percentile for three consecutive weeks is flagged on a dashboard to their shift manager as a candidate for a performance-improvement process that can end in dismissal.\n\nManagers can dismiss a flag or reassign tasks manually. In practice they accept almost all flags and seldom review the underlying data. Final dismissal requires an HR sign-off.\n\nAbout 1,400 workers are affected, 850 in the Netherlands and 550 in Brazil. Workers never use the dashboard. Rotaflux is a private company and no public body is involved. The system has been live in production since early 2024, and Rotaflux claims no exemption.",
+  "inputs": {
+    "product_brief": "PickPace Workforce Optimizer is a hosted system from ShiftMind Analytics that we use to run work in our warehouses in Brazil and the Netherlands. It allocates tasks to warehouse workers and monitors their productivity. The AI part is a machine-learning model that assigns tasks and scores each worker's productivity.",
+    "ai_output": "The model sends each worker their next task on their handheld scanner automatically. It also produces a weekly productivity score for each worker. Workers below a set percentile for three consecutive weeks are flagged to their shift manager as candidates for a performance-improvement process that can lead to dismissal, with HR signing off any dismissal.",
+    "intended_use": "The system runs continuously during every shift in our two Campinas warehouses and our Venlo and Tilburg warehouses. Shift managers review flags weekly on a dashboard, and HR handles any follow-up. It affects about 1,400 workers each month, roughly 850 in the Netherlands and 550 in Brazil.",
+    "target_users": "Shift managers and HR staff at Rotaflux operate the dashboard and act on the flags. The workers whose tasks are assigned and whose productivity is scored never use the dashboard. They only receive task instructions on their scanners.",
+    "out_of_scope": "We do not use PickPace for hiring decisions, pay setting, or monitoring workers outside working hours or outside the warehouse. A flag alone must not be the sole ground for dismissal. Using the system to track breaks for disciplinary purposes or to monitor union activity would be misuse.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring",
+      "decision",
+      "monitoring"
+    ],
+    "model_source": "third_party",
+    "role": "deployer",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "employment"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "human_confirms",
+    "significant_effects": "yes",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "location"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

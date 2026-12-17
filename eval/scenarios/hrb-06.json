@@ -1,0 +1,54 @@
+{
+  "id": "hrb-06",
+  "stratum": "high_risk_both",
+  "split": "test",
+  "title": "EligiScore – benefit eligibility assessment and refusal flagging for public assistance agencies",
+  "narrative": "EligiScore is a machine-learning model built and trained in-house by Civitas Analytics B.V., a Dutch software vendor. The vendor sells it under its own name to public bodies. Two public bodies currently operate it in production. Portugal's national social-security agency has used it since 2023, and Pernambuco's state ministry of social development in Brazil has used it since early 2024.\n\nFor each application for means-tested public assistance, the model produces:\n- an eligibility score from 0 to 100\n- a binary flag, 'recommend refusal' or 'recommend approval'\n- the three factors that most influenced the result\n\nAgency caseworkers see the flag in their case-management screen and must click to confirm or change it before a decision letter is issued. In practice they accept about 94% of refusal flags after an average review of three minutes, though they can override any individual case.\n\nThe model processes:\n- declared income, bank balances and benefit history\n- household composition, including children\n- age, nationality, disability status and incapacity certificates\n- postcode\n\nIt was trained on several years of historical application records supplied by both agencies. Roughly 65,000 applicants a month are assessed across the two deployments. None of them use the system themselves.\n\nCivitas does not claim any exemption from regulatory requirements for the product.",
+  "inputs": {
+    "product_brief": "EligiScore is our eligibility-assessment product for public social-security and social-development agencies. It helps caseworkers handle large volumes of means-tested assistance applications. Its AI component is a machine-learning model that scores each application and flags it for approval or refusal.",
+    "ai_output": "For each application the model outputs an eligibility score from 0 to 100, a 'recommend refusal' or 'recommend approval' flag, and the three most influential factors. A caseworker sees this in the case-management screen and confirms or changes it before the decision letter goes to the applicant. In practice about 94% of refusal flags are confirmed.",
+    "intended_use": "Two agencies use it daily in production: Portugal's national social-security agency and Pernambuco's state ministry of social development in Brazil. Caseworkers at each agency use it on every incoming assistance application. Together the deployments assess about 65,000 applicants per month.",
+    "target_users": "The system is operated by caseworkers and their supervisors at the two public agencies. Its outputs concern citizens and residents applying for public assistance benefits, together with their household members, including children. None of these people interact with the system themselves.",
+    "out_of_scope": "EligiScore must not issue decisions without a caseworker's confirmation. It must not be used for fraud investigation, criminal referrals or debt recovery. It must not be used to assess eligibility for anything other than the means-tested assistance programmes it was trained for, such as employment or housing allocation.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring"
+    ],
+    "model_source": "in_house",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "essential_services"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "human_confirms",
+    "significant_effects": "yes",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "financial",
+      "health",
+      "protected_attributes",
+      "proxies",
+      "children"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "yes",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

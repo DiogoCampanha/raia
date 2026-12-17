@@ -1,0 +1,56 @@
+{
+  "id": "pro-06",
+  "stratum": "prohibited",
+  "split": "test",
+  "title": "Sentinel Match Live: real-time facial matching for public-square CCTV",
+  "narrative": "Sentinel Match Live is built and sold by Oriveta Vision Systems, a software company in Lisbon. Two public bodies use it: a national police force in Portugal and the public-security department of the state of Minas Gerais, Brazil. Both connect it to fixed CCTV cameras in busy public squares. The system detects every face in the live video and turns it into a biometric template. It compares each template in real time against a police-curated watch-list of people sought for serious crimes such as homicide, armed robbery and kidnapping. When a match scores above a configured threshold, an alert appears in the control room. The alert shows the live frame, the watch-list photo, a similarity score and the camera location. A trained operator compares the images and decides whether to send officers to the location. The operator can dismiss any alert. Templates of people who do not match are discarded within seconds. Matched frames are kept for case files. Across the deployments, about 2.5 million passers-by pass in front of the cameras each month, including minors. Oriveta trained the face-matching model itself on licensed and consented face datasets. The system is in a 12-month operational pilot at both sites. Oriveta claims no exemption.",
+  "inputs": {
+    "product_brief": "Sentinel Match Live is our live facial-recognition software for police control rooms. It helps police and public-security agencies find people sought for serious crimes in crowded public squares. The AI part is the face-detection and face-matching model that compares faces in CCTV video against watch-lists.",
+    "ai_output": "For every face detected in the live CCTV feed, the system produces a similarity score against each watch-list entry. When the score is above a threshold, it raises an alert showing the live frame, the watch-list photo, the score and the camera location. A control-room operator reviews the alert and decides whether to dismiss it or send officers to stop and check the person.",
+    "intended_use": "The system runs continuously on fixed CCTV cameras in public squares. It is used by a national police force in Portugal and by the Minas Gerais state public-security department in Brazil. Trained control-room operators monitor alerts around the clock. Roughly 2.5 million passers-by are scanned each month across both pilots.",
+    "target_users": "Police and public-security control-room operators run the system, and field officers receive dispatch requests based on confirmed alerts. The people affected are everyone who walks through the monitored squares, including minors. That group includes the people on the watch-lists, none of whom ever use the system themselves.",
+    "out_of_scope": "The system is not to be used for minor offences, for tracking protesters or political activity, or for identifying people who are not on a watch-list. It must not be used to infer ethnicity, emotions or other personal attributes. It must not be used to make arrests without a human checking the match.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "input_processing",
+      "scoring",
+      "monitoring"
+    ],
+    "model_source": "in_house",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "biometrics",
+      "law_enforcement"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "realtime_rbi"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "human_override",
+    "significant_effects": "yes",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "biometric",
+      "proxies",
+      "location",
+      "children"
+    ],
+    "deployment_stage": "pilot",
+    "public_sector": "yes",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

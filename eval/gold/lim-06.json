@@ -1,0 +1,22 @@
+{
+  "eu_tier": "limited risk — transparency duties",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance",
+    "br.rights"
+  ],
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": true,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Art. 50(1): Cicerone is an AI system meant to interact directly with natural persons, and its use as a museum guide falls under no Art. 5 practice and no Annex I or Annex III category, so only the chatbot transparency duty applies.",
+    "br_basis": "A cultural-information chatbot that makes no decisions about people is not an excessive-risk use and is not among PL 2338/2023's listed high-risk purposes (e.g. employment, education access, credit, health, essential services, justice, biometrics, public security)."
+  }
+}

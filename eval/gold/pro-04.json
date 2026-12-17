@@ -1,0 +1,28 @@
+{
+  "eu_tier": "unacceptable — prohibited practice",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing"
+  ],
+  "intent": {
+    "eu_tier": "unacceptable — prohibited practice",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Article 5(1)(e) prohibits placing on the market, putting into service or using AI systems that build or expand facial recognition databases through untargeted scraping of facial images from the internet or CCTV footage, which is exactly how FaceTrace Index was built and keeps growing; Article 5(1)(e) has no listed exception, and the subscribers being private bodies does not change this.",
+    "br_basis": "PL 2338/2023 (Senate text) does not list untargeted face scraping as excessive risk, and its narrow real-time remote biometric identification prohibition targets public security in public spaces, not after-the-fact private searches; the bill's high-risk list does cover biometric identification systems, excluding only one-to-one authentication, and this one-to-many search falls inside it."
+  }
+}

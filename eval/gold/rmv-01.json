@@ -1,0 +1,29 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing",
+    "eu.art26"
+  ],
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": true,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Annex III point 4(a) with Art. 6(2) covers AI used to recruit or select people, including filtering applications and evaluating candidates; TalentSift Rank scores and ranks applicants for vacancies, and no Art. 6(3) derogation is claimed or available, since profiling natural persons is always high-risk.",
+    "br_basis": "PL 2338/2023 lists among high-risk purposes AI used for recruitment, screening, filtering and evaluation of job candidates, which is exactly what this ranking and shortlisting tool does for Varelo's vacancies."
+  }
+}

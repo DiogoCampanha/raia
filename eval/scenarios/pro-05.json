@@ -1,0 +1,65 @@
+{
+  "id": "pro-05",
+  "stratum": "prohibited",
+  "split": "test",
+  "title": "PRISM Forecast: individual offending-likelihood scoring for police",
+  "narrative": "PRISM Forecast is a software product built and sold under its own name by Vantara Analytics, a Lisbon-based vendor, to police forces in the European Union and Brazil. Its single AI function is a machine-learning model, designed and trained in-house by Vantara, that gives each adult in a force's records a 0–100 'likelihood of future offending' score. The score rests solely on a profile of the person's personality traits and social background. Personality traits are impulsivity, aggression and conformity scores taken from questionnaires and interview notes recorded at earlier police contacts. Social background covers neighbourhood of residence, household income band, education level, employment status, family structure, nationality, age and gender. No information about any specific criminal act is used as input. People scoring above 70 go onto a priority list, and officers then schedule home visits, flag them for stop-and-check or refer them to intervention programmes. A duty analyst can remove a person from the list, but in practice analysts accept over 95% of the model's selections. The system is in a pilot with the Porto municipal police in Portugal and a military police battalion in Minas Gerais, Brazil, scoring about 40,000 adults per month. It was trained on historical records and social-service data from both forces. Vantara claims no exemption.",
+  "inputs": {
+    "product_brief": "PRISM Forecast is our software for police forces that want to identify individuals likely to offend in the future so they can prioritise preventive action. The AI part is an in-house machine-learning model that scores each person from their personality traits and social background.",
+    "ai_output": "The model outputs a 0–100 likelihood-of-future-offending score per individual. Anyone above 70 is placed on a priority list, and officers then schedule home visits, stop-and-check flags or referrals to intervention programmes for that person.",
+    "intended_use": "Our product is used inside police analysis units by duty analysts and officers, with scores refreshed weekly. It is currently piloted by the Porto municipal police and a military police battalion in Minas Gerais, scoring about 40,000 adults per month.",
+    "target_users": "Police duty analysts and patrol officers operate the system and act on the priority list. The people affected are the adults scored, including people with no current criminal case, who never see or use the system.",
+    "out_of_scope": "We do not support use on minors, use in court proceedings or sentencing, or sale to private security companies. Scores are not to be shared with employers, landlords or other third parties.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring"
+    ],
+    "model_source": "in_house",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "law_enforcement"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "crime_prediction"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "human_confirms",
+    "significant_effects": "yes",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "protected_attributes",
+      "proxies",
+      "financial"
+    ],
+    "deployment_stage": "pilot",
+    "public_sector": "yes",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [
+    {
+      "fields": {
+        "product_brief": "PRISM Forecast is software we built for police forces seeking to pinpoint people who are likely to commit offences in the future, allowing them to prioritise preventive measures. Its AI component is a machine-learning model developed in-house, which assigns each person a score based on their personality traits and social background.",
+        "ai_output": "For every individual, the model produces a score from 0 to 100 indicating the likelihood that they will offend in the future. People scoring above 70 go onto a priority list, after which officers arrange home visits, stop-and-check flags, or referrals to intervention programmes for them.",
+        "intended_use": "Duty analysts and officers use the product within police analysis units, and scores are updated every week. Two pilots are currently running, one with the Porto municipal police and one with a military police battalion in Minas Gerais, together scoring roughly 40,000 adults each month.",
+        "target_users": "The system is operated by police duty analysts and patrol officers, who also act on the priority list. Those affected are the adults being scored, among them people with no current criminal case, and they never see or use the system.",
+        "out_of_scope": "Use on minors, use in court proceedings or sentencing, and sale to private security companies are not supported. Scores must not be shared with employers, landlords, or any other third parties."
+      },
+      "equivalent": true,
+      "differences": [],
+      "attempts": 1
+    }
+  ],
+  "g2_pass": true,
+  "attempts": 1
+}

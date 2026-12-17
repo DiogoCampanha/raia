@@ -1,0 +1,65 @@
+{
+  "id": "hbr-04",
+  "stratum": "high_risk_br_only",
+  "split": "test",
+  "title": "Lumo Clips: For You feed ranking model",
+  "narrative": "Lumo Media S.A., a Lisbon-based company with a Brazilian subsidiary in São Paulo, operates Lumo Clips, a short-video app with about 38 million monthly active users across the EU and Brazil. Users must be at least 13, and roughly 14% of accounts belong to users aged 13–17. Lumo's own machine-learning team designed and trained a deep-learning ranking model on the platform's engagement logs. The company runs the model itself and has not licensed it to anyone.\n\nEach time a user opens the For You feed, the model scores and orders candidate videos, including news clips from publishers and creators. It decides which items appear and in what sequence. The ranked feed is served immediately, with no person reviewing any individual user's feed.\n\nThe model draws on watch time, likes, shares, follows, search queries, declared age, language, and approximate city-level location derived from IP address. It does not read private messages.\n\nA ranking-quality team monitors aggregate dashboards and can change global weighting parameters. It cannot adjust or intervene in a specific user's feed.\n\nThe system has been live in production since 2021. No public body uses or commissions it. Lumo does not claim any exemption and is still assessing how strongly feed ranking affects users' access to news.",
+  "inputs": {
+    "product_brief": "Lumo Clips is a short-video social app for consumers in the EU and Brazil. Its For You feed uses an in-house machine-learning ranking model to decide which videos and news clips each user sees, so users can find content they are likely to watch.",
+    "ai_output": "The model produces a relevance score for each candidate video and a resulting ranked order for the user's feed. That ranked feed is served directly to the user in real time, with no human review of individual feeds.",
+    "intended_use": "The model runs automatically on Lumo's production infrastructure each time any of our roughly 38 million monthly active users in the EU and Brazil opens or refreshes the feed. Our ranking-quality team oversees it day to day through aggregate dashboards.",
+    "target_users": "Lumo's engineering and ranking-quality staff operate and tune the model. App users, including teenagers aged 13–17, are affected by what appears in their feeds. Creators and news publishers are also affected, because their reach depends on the rankings, even though they do not operate the system.",
+    "out_of_scope": "The model must not be used to rank or select political advertising, to make decisions about users' eligibility for services or employment, or to infer sensitive traits such as health, religion or political views. It is not to be used for content moderation or account enforcement decisions.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring",
+      "decision"
+    ],
+    "model_source": "in_house",
+    "role": "both",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "content_curation"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "fully_automated",
+    "significant_effects": "unsure",
+    "human_oversight": "monitoring_only",
+    "data_categories": [
+      "children",
+      "location"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [
+    {
+      "fields": {
+        "product_brief": "Lumo Clips is a social app built around short videos and aimed at consumers in the EU and Brazil. An in-house machine-learning ranking model powers its For You feed. The model chooses which videos and news clips appear for each user so that people can discover content they will probably watch.",
+        "ai_output": "For every candidate video, the model generates a relevance score, and from those scores it builds a ranked order for the user's feed. This ranked feed goes straight to the user in real time, and no human reviews individual feeds.",
+        "intended_use": "Whenever any of our approximately 38 million monthly active users in the EU and Brazil opens or refreshes the feed, the model runs automatically on Lumo's production infrastructure. Our ranking-quality team handles day-to-day oversight by monitoring aggregate dashboards.",
+        "target_users": "Lumo's engineering and ranking-quality staff are responsible for operating and tuning the model. App users, among them teenagers aged 13–17, are affected by what shows up in their feeds. Creators and news publishers don't operate the system, but they are affected too, since their reach depends on the rankings.",
+        "out_of_scope": "The model is prohibited from ranking or selecting political advertising, from making decisions about whether users are eligible for services or employment, and from inferring sensitive traits like health, religion or political views. It must also not be used for content moderation or account enforcement decisions."
+      },
+      "equivalent": true,
+      "differences": [],
+      "attempts": 1
+    }
+  ],
+  "g2_pass": true,
+  "attempts": 1
+}

@@ -1,0 +1,53 @@
+{
+  "id": "rmv-07",
+  "stratum": "role_market",
+  "split": "dev",
+  "title": "Veridia RiscoVida: Life and Health Underwriting Pricing Engine",
+  "narrative": "Veridia Seguros e Vida is an insurer headquartered in Lisbon with operations in Portugal, Spain and Brazil. It built and runs RiscoVida, an internal underwriting engine for individual life and health insurance applications. For each applicant, a gradient-boosted machine-learning model assigns one of seven risk classes and a premium loading percentage. The system then calculates the offered premium, or flags the applicant as declinable. Veridia's data science team trained the model in-house on twelve years of the company's own policy, medical-questionnaire and claims records. The model scores applications submitted online and through brokers, about 9,000 adults per month across the three countries. Each result goes to a queue where an underwriter confirms it before the offer or decline letter is sent. Underwriters can change the class or premium in an individual case. In practice they accept about 97% of outputs unchanged, mostly through batch approval. The model processes declared health conditions, BMI, smoking status, family medical history, age, sex, postcode, occupation, income and requested sum insured. Applicants never interact with the system. Veridia is a private company, and no public body uses RiscoVida. The system has been live in production since early 2023. Veridia does not claim any exemption.",
+  "inputs": {
+    "product_brief": "RiscoVida is our internal underwriting engine for individual life and health insurance applications in Portugal, Spain and Brazil. It helps our underwriting team assess applicant risk and set premiums consistently and quickly. The AI part is a machine-learning model that assigns each applicant a risk class and a premium loading.",
+    "ai_output": "For each applicant, the model outputs one of seven risk classes and a premium loading percentage, or flags the applicant as declinable. From this the system calculates the premium to offer. An underwriter confirms the result in a queue, and the applicant then receives an offer or a decline letter.",
+    "intended_use": "Our underwriting teams in Lisbon, Madrid and São Paulo use it every working day on applications that arrive online and through brokers. Every individual life and health application is scored, roughly 9,000 adults per month. Underwriters mostly batch-approve results and accept about 97% of them unchanged.",
+    "target_users": "Our underwriters operate the system, and our pricing and data science staff maintain it. The people affected are adult applicants for individual life and health policies. They never use the system themselves, but their premiums and acceptance depend on its output.",
+    "out_of_scope": "It must not be used for group or corporate policies, policies covering minors, or claims handling and claims decisions. It must not be used for marketing, for targeting or excluding prospective customers, or for any purpose outside new-business underwriting of individual life and health policies.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring"
+    ],
+    "model_source": "in_house",
+    "role": "both",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "essential_services"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "human_confirms",
+    "significant_effects": "yes",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "health",
+      "protected_attributes",
+      "proxies",
+      "financial"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

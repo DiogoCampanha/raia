@@ -1,0 +1,75 @@
+{
+  "id": "lim-08",
+  "stratum": "limited_risk",
+  "brief": "A software provider sells in the EU and Brazil an AI sales avatar that holds video calls with prospective customers using a synthetic human face and voice.",
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "title": "Mira Live – AI video sales avatar for inbound prospects",
+  "narrative": "Velantis Software GmbH, based in Munich, builds and sells Mira Live, a software product that holds live video calls with prospective customers. The calls use a synthetic human face and voice. The face is fully computer-generated and not modelled on any real individual. Velantis licenses Mira Live to B2B companies in the EU and Brazil, about 40 clients, who embed it on their websites. Visitors who book a product demo through a short form can start a call immediately.\n\nDuring the call, the avatar transcribes the prospect's speech and generates spoken answers about the client's products, pricing tiers and features. The prospect's camera feed is not processed. At the end, the avatar offers a calendar link to book a meeting with a human sales representative. No decision about the prospect follows from the call. The call window shows an \"AI assistant\" label, and the avatar states at the start that it is AI.\n\nThe language component is a third-party large language model that Velantis fine-tunes on each client's product documentation. The face and voice come from a licensed rendering engine.\n\nClient sales managers can review transcripts and recordings afterwards and adjust the avatar's script. They cannot intervene in a live call. The system processes prospects' names, company and email from the booking form, plus call audio and transcripts. It handles about 25,000 calls per month. It is live in production. No public bodies are clients, and Velantis claims no exemption.",
+  "inputs": {
+    "product_brief": "Mira Live is a video sales avatar that B2B companies embed on their websites so inbound prospects can get an immediate live product demo call. The AI part is the avatar itself: a synthetic face and voice driven by a language model that converses with the prospect.",
+    "ai_output": "The system transcribes the prospect's speech and generates spoken answers, delivered through a synthetic face and voice, about the client's products, pricing and features. At the end of the call it offers a calendar link to book a meeting with a human sales representative. No decision about the prospect is made from the call.",
+    "intended_use": "Our client companies in the EU and Brazil embed Mira Live on their websites, and prospects start calls after filling in a demo booking form. Calls run around the clock without staff involvement, about 25,000 per month across roughly 40 clients. Client sales managers review transcripts and recordings afterwards.",
+    "target_users": "The operators are our B2B client companies, whose sales and marketing teams configure the avatar and review the calls. The people affected are prospective customers who speak with the avatar, typically employees of businesses evaluating a purchase.",
+    "out_of_scope": "Mira Live must not be used to impersonate real people or to hide that the caller is an AI. It must not be used for consumer debt collection, political campaigning or calls with children. It is not to be used to assess, score or make decisions about prospects, or to analyse their faces or emotions.",
+    "ai_techniques": [
+      "generative",
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "input_processing",
+      "generation",
+      "interaction"
+    ],
+    "model_source": "adapted",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "chat_interaction",
+      "synthetic_content"
+    ],
+    "decision_autonomy": "informational",
+    "significant_effects": "no",
+    "human_oversight": "monitoring_only",
+    "data_categories": [
+      "communications",
+      "proxies"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "attempts": 1,
+  "g2_pass": true,
+  "history": [
+    {
+      "attempt": 1,
+      "checks": [
+        {
+          "model": "claude-opus-5-5",
+          "consistent": true,
+          "issues": []
+        },
+        {
+          "model": "claude-fable-5-2",
+          "consistent": true,
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "eu_tier": "high-risk unless the narrow-task exemption is documented and holds",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing",
+    "eu.art6_3_doc"
+  ],
+  "intent": {
+    "eu_tier": "high-risk unless the narrow-task exemption is documented and holds",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": true,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "ParseFlow is intended for use in recruitment and the analysis of job applications, which falls under Annex III point 4(a). Its sole function is turning unstructured CVs into structured records and detecting duplicates, with reversible merges and full recruiter control. That is the Art. 6(3)(a) 'narrow procedural task' that Recital 53 cites as an example. It does not score, rank or evaluate personal aspects of candidates, so it is not profiling, and the derogation is available. Talvera must document the assessment before market placement, and it must also register under Art. 49(2), although no code is listed for that.",
+    "br_basis": "PL 2338/2023 (Senate text) lists AI used in recruitment, screening, filtering and evaluation of job candidates as a high-risk purpose. ParseFlow is built for and embedded in that recruitment pipeline. The bill has no equivalent of the EU Art. 6(3) narrow-procedural-task derogation. A careful lawyer would therefore treat it as high risk, particularly as extraction errors can omit qualifications that recruiters rely on."
+  }
+}

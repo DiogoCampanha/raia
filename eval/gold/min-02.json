@@ -1,0 +1,21 @@
+{
+  "eu_tier": "minimal risk",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance"
+  ],
+  "intent": {
+    "eu_tier": "minimal risk",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Arts. 5, 6, 50 and Annexes I and III: an internal store-and-category sales forecasting model is not a prohibited practice, not a safety component of an Annex I product and not an Annex III use, since it processes no personal, biometric, employment or creditworthiness data. It generates no content and does not interact with natural persons, so Art. 50 does not apply.",
+    "br_basis": "PL 2338/2023 excessive-risk and high-risk lists: aggregated retail demand forecasting fits none of the excessive-risk prohibitions or listed high-risk purposes (e.g. employment, credit, essential services, education, health, public security, biometrics), and it makes no decisions about natural persons."
+  }
+}

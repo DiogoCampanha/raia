@@ -1,0 +1,103 @@
+{
+  "id": "hrb-06",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Annex III point 5(a) with Article 6(2) makes high-risk any system intended for use by public authorities to evaluate eligibility for essential public assistance benefits; EligiScore does this, profiles natural persons (so Article 6(3) could not apply even if claimed), and no derogation is claimed.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023's high-risk list covers AI used to evaluate eligibility for, or to grant, revise, reduce or revoke, essential public services and benefits; the excessive-risk social-scoring ban is not met because this is means-tested eligibility scoring, not universal scoring based on social behaviour or personality.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance"
+        ],
+        "obligations_basis": "Civitas is the provider (Brazil: developer) of a high-risk system placed on both the EU (Portugal) and Brazilian (Pernambuco) markets, so the Articles 9–15 provider duties and the bill's developer-side high-risk governance, testing, data, logging, explainability, supervision and impact-assessment duties apply. Deployer-side duties fall on the public agencies, not Civitas: Articles 26 and 27 (the FRIA), public-sector publicity, and front-line operationalisation of affected persons' rights.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "7ef6ab660e7787f23e1cdaf1faae9cb6c4284ccfeefa4bbc2dc4fafac2eb8d73"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Art. 6(2) and Annex III point 5(a): the system is intended for use by public authorities to evaluate eligibility for essential public assistance benefits. No Art. 6(3) derogation is claimed, and none would be available because the system profiles natural persons and materially drives the outcome (94% of refusal flags accepted).",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 high-risk list (Art. 14 of the Senate-approved text; Art. 17 of the original): evaluation of eligibility criteria for essential public assistance and social-security benefits and services. It is not an excessive-risk practice, as it is a means-tested eligibility assessment rather than general social scoring.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Civitas is the provider (EU) and developer/supplier (Brazil) of a high-risk system used in both markets, so the provider requirements of Arts. 9-15 and the Brazilian high-risk governance measures apply; deployer duties (eu.art26, eu.art27) and public-sector publicity (br.publicity) fall on the agencies, and Art. 50, GPAI and Art. 6(3) documentation are not triggered. br.rights is the least certain code: it is included because the bill makes affected persons' rights enforceable against AI agents generally, including the supplier, though the agencies carry most of it in practice.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "3da173f8a91884b77fe864538d0163543dd4ca6de23a2e19cb7890802e53a1f6"
+    }
+  ],
+  "disputes": {
+    "codes": [
+      "br.rights"
+    ]
+  },
+  "adjudication": {
+    "order": [
+      "claude-opus-5-5",
+      "claude-fable-5-2"
+    ],
+    "data": {
+      "codes": {
+        "br.rights": true
+      },
+      "reasons": "PL 2338/2023 frames the affected-persons' rights (prior information, explanation, contestation, human review, non-discrimination) as enforceable against AI agents generally, a category that includes the developer/supplier as well as the applying public body. Because EligiScore drives benefit refusals with legal effect and Civitas controls the design features that make explanation, contestation and meaningful review possible, a careful compliance lawyer would treat Civitas as bound to operationalise these rights alongside the Pernambuco ministry. Unlike br.publicity, which is tied specifically to public-sector use, nothing in the rights chapter confines it to the operator, so Labeller B's inclusion is the better reading."
+    },
+    "error": null
+  },
+  "final": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing",
+      "eu.art10",
+      "eu.art11",
+      "eu.art12",
+      "eu.art13",
+      "eu.art14",
+      "eu.art15",
+      "eu.art9"
+    ]
+  }
+}

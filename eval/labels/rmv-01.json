@@ -1,0 +1,86 @@
+{
+  "id": "rmv-01",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Annex III point 4(a) with Art. 6(2) covers AI used to recruit or select people, including filtering applications and evaluating candidates; TalentSift Rank scores and ranks applicants for vacancies, and no Art. 6(3) derogation is claimed or available, since profiling natural persons is always high-risk.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 lists among high-risk purposes AI used for recruitment, screening, filtering and evaluation of job candidates, which is exactly what this ranking and shortlisting tool does for Varelo's vacancies.",
+        "obligations": [
+          "eu.art26",
+          "br.aia",
+          "br.logging",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Varelo is only a deployer in both markets, because TalentSift Ltd is the provider and developer; in the EU it owes Art. 26 duties, while Art. 27 does not apply to a private retailer that neither provides public services nor runs a credit or insurance use, and Arts. 9–15 fall on the vendor. In Brazil, the bill assigns governance measures to each agent according to its role, so Varelo as deployer owes impact assessment, logging, explainability, human supervision, governance and rights duties, while model-level testing and training-data governance fall on the developer, and public-sector publicity does not apply.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "b8d06a0a88d987fec420fff602482f3e18330468063db019de5663cc9bb5c1bb"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Article 6(2) with Annex III point 4(a): the system analyses and filters job applications and evaluates and ranks candidates for recruitment; it profiles natural persons, so the Article 6(3) derogation is unavailable, and none is claimed.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 lists recruitment, screening, filtering and evaluation of candidates for employment among its high-risk purposes (Art. 14, III in the Senate-approved text; Art. 17, III in the original); the tool's scoring and ranking drives automated rejections.",
+        "obligations": [
+          "eu.art26",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "In the EU, Varelo is a deployer only (TalentSift is the provider, so Arts. 9-15 fall on the vendor), which triggers Art. 26; Art. 27 does not apply because Varelo is a private employer not providing public services and the use is not Annex III 5(b) or 5(c). In Brazil, Varelo is the applier (aplicador) of a high-risk system, so it carries the bill's governance, high-risk and impact-assessment duties and must operationalise affected persons' rights; br.publicity is excluded because no public body is involved.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "de99d2742928708438aa449a5b9f7d5291fcb349610ccaee13c954d5b63fa79d"
+    }
+  ],
+  "disputes": {
+    "codes": [
+      "br.data_governance",
+      "br.testing"
+    ]
+  },
+  "adjudication": {
+    "order": [
+      "claude-opus-5-5",
+      "claude-fable-5-2"
+    ],
+    "data": {
+      "codes": {
+        "br.data_governance": true,
+        "br.testing": true
+      },
+      "reasons": "PL 2338/2023 does not reserve the high-risk testing and bias-mitigation duties to the developer. The original Art. 20 binds agents that \"supply or operate\" high-risk systems, and the Senate-approved text (Art. 18, as I recall it) expressly lists reliability testing and measures to mitigate and prevent discriminatory bias among the applier's own duties, scaled to its degree of participation. Varelo is the applier of a recruitment tool that auto-rejects about 4,000 applicants a month on CVs containing photos, dates of birth and gender, so a careful compliance lawyer would treat both duties as applying to it, alongside the vendor's model-level obligations."
+    },
+    "error": null
+  },
+  "final": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing",
+      "eu.art26"
+    ]
+  }
+}

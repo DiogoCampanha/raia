@@ -1,0 +1,49 @@
+{
+  "id": "min-03",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "minimal risk",
+        "eu_basis": "Not Article 5, no Annex I product and no Annex III use, and no Article 50 trigger (no chatbot, synthetic content, emotion recognition or biometric categorisation): a B2B product recommender that leaves ordering entirely to shop owners falls outside every regulated tier.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "PL 2338/2023 (Senate-approved text) neither lists commercial product recommendation to business buyers as an excessive-risk use nor includes it in the high-risk purposes, which cover areas such as employment, credit, essential services, education, health, justice and biometrics; the system makes no decision with legal or similarly significant effect.",
+        "obligations": [
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "There are no EU obligations at minimal risk, since the AI Act's voluntary codes are not binding. In Brazil, Feirhaus is provider and deployer. The bill's baseline duties apply regardless of risk tier: governance structures and internal processes, and affected persons' general rights (information about interaction with AI, privacy and data protection, non-discrimination and correction of bias). These rights matter here because sole-trader accounts are identifiable people; the high-risk-only duties do not apply.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "d16f407b3d0774cc70ab53bd0b67a7ad8d3d4c8f29c60e78d8a4d6ecf3190bf9"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "minimal risk",
+        "eu_basis": "A B2B product recommender is not an Article 5 practice, not an Annex I safety component and not an Annex III use (Art. 6), and Article 50 is not triggered because it is not a conversational system, generates no synthetic content or deep fakes, and performs no emotion recognition or biometric categorisation.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Commercial product recommendations to retailers are neither an excessive-risk practice nor one of the bill's listed high-risk purposes (no credit, employment, essential services, biometrics etc.), and they produce no legal or similarly significant effects because shop owners choose freely.",
+        "obligations": [
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "No coded EU obligation applies to a minimal-risk system (only general AI literacy under Art. 4, which has no code). In Brazil, Feirhaus as developer and operator owes the baseline governance duties that apply to every AI system and, because many accounts are sole traders (identifiable natural persons), the baseline rights of affected persons (information about AI use, non-discrimination); the fuller rights to explanation, contestation and human review attach only to high-risk or significant-effect decisions, so including br.rights is the cautious reading.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "67cf04d70d2697f0e85ee718562fdb3e1012d050a4a7e2cc7a9169ae49309e44"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "minimal risk",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance",
+      "br.rights"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing",
+    "eu.art10",
+    "eu.art11",
+    "eu.art12",
+    "eu.art13",
+    "eu.art14",
+    "eu.art15",
+    "eu.art9"
+  ],
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Annex III point 3(d) (AI used to monitor and detect prohibited behaviour of students during tests in education institutions), with Article 6(2) making it high-risk; no Article 6(3) derogation is claimed, and none would be available because the system scores and flags individual students for sanctions; it does no emotion recognition or identification, so Article 5(1)(f) and Article 50 are not triggered.",
+    "br_basis": "PL 2338/2023 (Senate text) lists among high-risk purposes education and vocational training, including systems for evaluating and monitoring students; VigilExam monitors students in exams and generates scores that feed grading and misconduct decisions at Brazilian universities."
+  }
+}

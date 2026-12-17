@@ -1,0 +1,103 @@
+{
+  "id": "hbr-02",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Art. 6(1) with Annex I Section A (Regulation (EU) 2017/745 MDR): the AI software is itself a class IIa medical device that requires third-party notified-body conformity assessment, so it is high-risk regardless of Annex III or any Art. 6(3) derogation (none claimed, and Art. 6(3) does not apply to the Art. 6(1) route).",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 (Senate text) high-risk list (Art. 14) covers health applications that assist medical diagnosis where there is relevant risk to physical or mental integrity, and a missed or wrong melanoma suggestion carries such risk even with clinician review.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.governance",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision"
+        ],
+        "obligations_basis": "Lumacura develops the system and places it on the market under its own name in both the EU and Brazil, so it is the EU provider and the Brazilian developer/supplier of a high-risk system; deployer duties (Art. 26 and 27) and patient-facing rights operationalisation fall mainly on the clinics. Public-sector publicity, GPAI and Art. 50 duties do not apply.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "d8a2ce7387e26fc7063dbed6752c65b1a176381e30d35a94402220104aa9fe5d"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Article 6(1) with Annex I, Section A (Regulation (EU) 2017/745, MDR): the AI is itself a class IIa medical device requiring third-party notified-body conformity assessment, which makes it high-risk; the Article 6(3) derogation is confined to Annex III uses and is not claimed in any case.",
+        "br_tier": "high risk",
+        "br_basis": "Article 14 high-risk list (health applications that assist diagnosis and medical procedures where there is relevant risk to physical or mental integrity): a missed or wrong melanoma suggestion carries a material risk to physical integrity, even with the dermatologist in the loop.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Lumacura is the provider/developer placing the system on both markets under its own name, so the EU provider requirements in Articles 9-15 apply, as do the Brazilian high-risk developer duties (impact assessment, logging, testing, data governance, explainability, supervision, governance). It is not the deployer and not a public body, so eu.art26, eu.art27 and br.publicity are excluded, and eu.art50, eu.gpai and eu.art6_3_doc are not triggered. Two judgement calls: br.rights is included because patients are affected persons of a high-risk system and the developer must enable those rights, though the clinics discharge them in practice; and the EU duties are listed although Article 111(2) may defer them for a system live since 2023 until a significant design change.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "d8745897130ddcca43649b8375b8f4d3ea7006b5d8284e957b7cc617fe90bb3a"
+    }
+  ],
+  "disputes": {
+    "codes": [
+      "br.rights"
+    ]
+  },
+  "adjudication": {
+    "order": [
+      "claude-fable-5-2",
+      "claude-opus-5-5"
+    ],
+    "data": {
+      "codes": {
+        "br.rights": true
+      },
+      "reasons": "PL 2338/2023 gives the rights of affected persons (prior information, explanation, contestation, human review, non-discrimination) against AI agents generally, which covers the developer/supplier as well as the applicator, and patients whose diagnosis is shaped by a high-risk system are affected persons even with a dermatologist deciding. The clinics handle the patient-facing side, but Lumacura built the model and controls how it works, hosts the processing, and is the only party able to supply the explanation material and the bias safeguards (for example across Fitzpatrick skin types) that make those rights usable. A careful compliance lawyer would therefore treat rights operationalisation as a duty Lumacura shares rather than one resting only on the clinics, so Labeller A's inclusion stands."
+    },
+    "error": null
+  },
+  "final": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing",
+      "eu.art10",
+      "eu.art11",
+      "eu.art12",
+      "eu.art13",
+      "eu.art14",
+      "eu.art15",
+      "eu.art9"
+    ]
+  }
+}

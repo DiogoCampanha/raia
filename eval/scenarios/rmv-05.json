@@ -1,0 +1,53 @@
+{
+  "id": "rmv-05",
+  "stratum": "role_market",
+  "split": "test",
+  "title": "VagaCerta – school place allocation for municipalities",
+  "narrative": "VagaCerta is built by Alocar Tecnologia Educativa, Lda., a software company in Porto, and sold under its own name to local authorities. It assigns children to public schools. A gradient-boosted model, trained in-house by Alocar on six years of anonymised past allocation and appeal records, scores each child's application against each requested school. An optimiser then turns those scores into a proposed assignment list with one school per child.\n\nTwo public bodies operate it. A city council in the Lisbon district has used it in production for the past two admission cycles, covering about 4,800 children a year. A municipal education department in Minas Gerais, Brazil, is running its first live cycle with about 9,000 children. Mid-year transfers add roughly 150 children a month across both.\n\nThe system processes the child's age, home address and postcode, siblings already enrolled, current nursery or school, declared disability or special educational needs, and parents' ranked school preferences. Admissions officers review the proposed list and can change individual placements. In practice they approve over 98% unchanged, and families are notified by letter. Parents can appeal to the council or municipality.\n\nAlocar does not claim any exemption.",
+  "inputs": {
+    "product_brief": "VagaCerta is our school-place allocation software for municipalities and city councils. It replaces manual allocation of children to public schools when demand exceeds capacity. The AI part is a machine-learning model that scores each child's application for each requested school, feeding an optimiser that proposes one placement per child.",
+    "ai_output": "For every child it produces a score per requested school and a proposed assignment to a single school. Municipal admissions officers review the list, change individual placements if needed, and approve it, almost always unchanged. Families are then notified of the assigned school and can appeal.",
+    "intended_use": "The system is used by municipal admissions teams during the annual school admission cycle and for monthly mid-year transfers. It is live at a city council in the Lisbon district (about 4,800 children per year) and in its first live cycle in a municipality in Minas Gerais, Brazil (about 9,000 children). Mid-year transfers add roughly 150 children per month.",
+    "target_users": "Admissions officers in the council and municipal education departments operate it. The people affected are the children assigned to schools and their parents or guardians, who never use the system directly.",
+    "out_of_scope": "It must not be used to assess academic ability or behaviour, for selective or private-school admissions, or to allocate teachers or school funding. Using its scores for any purpose other than placing children in public schools would be treated as misuse.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring"
+    ],
+    "model_source": "in_house",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "education"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "human_confirms",
+    "significant_effects": "yes",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "children",
+      "location",
+      "proxies",
+      "protected_attributes"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "yes",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}
