@@ -1,0 +1,35 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing",
+    "eu.art10",
+    "eu.art11",
+    "eu.art12",
+    "eu.art13",
+    "eu.art14",
+    "eu.art15",
+    "eu.art9"
+  ],
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Annex III point 1(a) via Art. 6(2): this is a remote biometric identification system that matches faces at a distance against a watchlist without the subjects' active involvement, and post (non-real-time) RBI by private retailers is outside Art. 5(1)(h), which covers only real-time use for law enforcement; Art. 5(1)(e) does not apply because the watchlist comes from the retailers' own incident records rather than untargeted scraping, and no Art. 6(3) derogation is claimed or available given that it identifies everyone filmed with legal consequences.",
+    "br_basis": "PL 2338/2023 Art. 13 prohibits only real-time remote biometric identification in public spaces, so post-event matching is not excessive risk; a careful compliance reading treats this large-scale biometric identification of every shopper, including minors, with bans, civil claims and police referrals as falling under the bill's biometric identification high-risk purpose (Art. 14), despite drafting ambiguity in the Senate text over whether that item is limited to emotion recognition."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "pro-07",
+  "stratum": "prohibited",
+  "split": "dev",
+  "title": "Harpia-7: autonomous loitering munition for the Brazilian Army",
+  "narrative": "Sentinela Sistemas de Defesa Ltda., a defence contractor based in São José dos Campos, is developing Harpia-7, a loitering munition sold exclusively to the Brazilian Army. After launch, an operator assigns a geographic search area and a time window. The munition then circles overhead, and an onboard model analyses its camera feed. The model classifies people on the ground as targets based on visual appearance and movement, then attacks a selected person without further human input. Operators can watch the video downlink and can cancel the whole mission, but they cannot review or veto any individual engagement before it happens. The people affected are anyone inside the search area, including combatants and civilians, and potentially hundreds of people per sortie. The system processes live imagery of people and their positions and movements. The model was built and trained in-house on annotated imagery of people recorded during military exercises. Harpia-7 is in development, with prototype flight trials planned. It will be used only by a public body, the Brazilian Army, and will not be placed on any market outside Brazil. Sentinela does not claim the narrow-task exemption. It states that the product is intended solely for national defence.",
+  "inputs": {
+    "product_brief": "Harpia-7 is a loitering munition we are developing for the Brazilian Army to strike enemy personnel without a dedicated operator for each engagement. AI is used in the onboard model that analyses the camera feed to find and select human targets.",
+    "ai_output": "The model classifies people in its camera feed as targets and selects one. The munition then engages that person immediately. No person reviews or approves the engagement first, and the result is the attack itself.",
+    "intended_use": "The Brazilian Army will launch the munition over a designated search area and time window during military operations. Army operators handle launch and can monitor the video or cancel the whole mission. Each sortie may affect hundreds of people within the search area.",
+    "target_users": "The operators are trained Brazilian Army personnel who launch and monitor the munition. The people affected are everyone inside the search area, including combatants and civilians, none of whom interact with the system.",
+    "out_of_scope": "We exclude sale or transfer to any customer other than the Brazilian Army and any use outside Brazil. We also exclude use for domestic policing, crowd control or any civilian purpose.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "input_processing",
+      "scoring",
+      "decision"
+    ],
+    "model_source": "in_house",
+    "role": "provider",
+    "markets": [
+      "br"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "autonomous_weapons"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "fully_automated",
+    "significant_effects": "yes",
+    "human_oversight": "monitoring_only",
+    "data_categories": [
+      "proxies",
+      "location"
+    ],
+    "deployment_stage": "development",
+    "public_sector": "yes",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

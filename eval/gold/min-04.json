@@ -1,0 +1,19 @@
+{
+  "eu_tier": "minimal risk",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [],
+  "intent": {
+    "eu_tier": "minimal risk",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Art. 3(1) and the Commission's AI-system definition guidelines: InvoiceRouter applies fixed thresholds and keyword lists written solely by humans, with no inference or learning, so it is likely not an 'AI system' at all; even if it were, invoice routing falls under no Art. 5 practice, no Annex I or Annex III use, and no Art. 50 duty.",
+    "br_basis": "PL 2338/2023 defines an AI system, like the EU, as one that infers outputs from inputs with some autonomy, which deterministic human-authored routing rules do not do; in any case, internal accounts-payable routing is not among the bill's listed high-risk or excessive-risk purposes."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing",
+    "eu.art10",
+    "eu.art11",
+    "eu.art12",
+    "eu.art13",
+    "eu.art14",
+    "eu.art15",
+    "eu.art9"
+  ],
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": true,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Annex III point 5(a) with Article 6(2) makes high-risk any system intended for use by public authorities to evaluate eligibility for essential public assistance benefits; EligiScore does this, profiles natural persons (so Article 6(3) could not apply even if claimed), and no derogation is claimed.",
+    "br_basis": "PL 2338/2023's high-risk list covers AI used to evaluate eligibility for, or to grant, revise, reduce or revoke, essential public services and benefits; the excessive-risk social-scoring ban is not met because this is means-tested eligibility scoring, not universal scoring based on social behaviour or personality."
+  }
+}

@@ -369,6 +369,8 @@ retried once with up to `RAIA_LLM_MAX_TOKENS_CEILING`.
 │   ├── consistency_check.py   # run-to-run agreement of records (use a real model)
 │   ├── browser_check.py       # the page stays still, in headless Chromium (Playwright)
 │   └── guide_screenshots.py   # re-takes the Guide's screenshots (Playwright)
+├── eval/                      # the technical evaluation: protocol, frozen benchmark, harness, results
+│                              #   (python -m eval; see eval/README.md and eval/RESULTS.md)
 ├── .github/workflows/ci.yml   # tests on Python 3.10 and 3.12 with PostgreSQL 16, coverage, dependency audit
 ├── .streamlit/                # theme (config.toml) and the hosted secrets template
 ├── .devcontainer/             # a ready Codespaces / dev container (Python 3.12)
@@ -506,6 +508,21 @@ loop, approval, provenance, sidecars, the open-issues register, restart
 recovery, the export bundle, and the deterministic unit checks. It asserts the
 two invariants directly: nothing persists without a human approval, and a
 fabricated citation is detected, removed and recorded.
+
+### Technical evaluation
+
+`eval/` holds an automated evaluation of RAIA's outputs in which every review is made by a
+language model other than the one under test, with two reviewers per judged quantity and hidden
+controls whose answers are known by construction. The protocol (`eval/PROTOCOL.md`) was fixed
+before the runs; the benchmark of 48 scenarios is frozen by hash (`eval/MANIFEST.sha256`).
+`eval/RESULTS.md` gives the findings and `eval/results/RESULTS_TABLES.md` every number with its
+interval. The fault-injection experiment needs no key:
+
+```bash
+pip install -r eval/requirements.txt
+python -m eval e4                                  # guardrail fault injection, offline
+python -m eval score && python -m eval report      # from stored runs (runs/, not versioned)
+```
 
 ## Roadmap (next developments)
 

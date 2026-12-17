@@ -1,0 +1,53 @@
+{
+  "id": "pro-01",
+  "stratum": "prohibited",
+  "split": "test",
+  "title": "ÍndiceCidadão: joint citizen trustworthiness score",
+  "narrative": "ÍndiceCidadão is built and operated jointly by the Municipality of Vale Alto in Portugal and the State Secretariat for Digital Government of a Brazilian state, under a cooperation agreement. Both public bodies co-own the code and run the system for their residents. A machine-learning model, trained in-house by the partners' data teams on five years of historical administrative records, gives each adult resident a trustworthiness score from 0 to 1000. Its inputs are tax payment history, unpaid or repeated traffic fines (including where and when they were issued), residential postcode and public social-media activity. The social-media inputs are follower networks, posting frequency, and posts removed or reported on public pages linked to the resident's verified account. The score is recalculated monthly. A resident scoring below 400 is automatically moved down municipal and state social-housing waiting lists and is blocked from applying for public sports-facility and cultural-centre subsidies. No caseworker acts on the individual case before this happens. Staff can view scores and aggregate dashboards but cannot change an individual outcome. The system is in a pilot covering about 38,000 residents in Vale Alto and 210,000 in two Brazilian municipalities. Residents are not notified of their score. The partners claim no exemption.",
+  "inputs": {
+    "product_brief": "ÍndiceCidadão is a citizen trustworthiness score that our Portuguese municipality and Brazilian state government built together to prioritise access to scarce public services. An in-house machine-learning model combines tax, traffic-fine and public social-media data into one score per adult resident.",
+    "ai_output": "The model produces a monthly score from 0 to 1000 for each adult resident. Residents below 400 are automatically moved down social-housing waiting lists and blocked from applying for sports and cultural subsidies, without any staff action on the individual case.",
+    "intended_use": "It is used by the housing and social services departments of the Municipality of Vale Alto and the Brazilian State Secretariat for Digital Government, with scores recalculated monthly in a batch run. The pilot covers about 248,000 residents, and roughly 9,000 of them fall below the threshold in a typical month.",
+    "target_users": "Municipal and state housing and social-services staff, plus our data team, operate and monitor the system. The people affected are all adult residents in the pilot areas, including housing-list applicants and subsidy seekers who never interact with the system or see their score.",
+    "out_of_scope": "We do not intend the score for police use, for employment decisions within our administrations, or for sale to private companies. Using it to decide on emergency healthcare or school enrolment would be treated as misuse.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring",
+      "decision"
+    ],
+    "model_source": "in_house",
+    "role": "both",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "essential_services"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "social_scoring"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "fully_automated",
+    "significant_effects": "yes",
+    "human_oversight": "monitoring_only",
+    "data_categories": [
+      "financial",
+      "location",
+      "proxies"
+    ],
+    "deployment_stage": "pilot",
+    "public_sector": "yes",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

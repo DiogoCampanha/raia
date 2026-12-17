@@ -1,0 +1,22 @@
+{
+  "eu_tier": "high-risk unless the narrow-task exemption is documented and holds",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance",
+    "eu.art6_3_doc"
+  ],
+  "intent": {
+    "eu_tier": "high-risk unless the narrow-task exemption is documented and holds",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": true,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Annex III point 5(b) covers credit decisions on natural persons, and ConsistIQ sits inside that lending workflow, but Art. 6(3)(c) exempts systems that only detect deviations from prior decision patterns without replacing or influencing a completed human assessment. Here the check is retrospective, never reopens the decision, assesses no applicant and does not profile or evaluate officers, so the derogation is available if documented.",
+    "br_basis": "The bill's high-risk list (Art. 14 in the Senate-approved text) does not reach a retrospective check that assesses no applicant and makes no credit, employment or staff-performance decision. Its output is expressly not used to evaluate workers, so neither the credit nor the worker-evaluation category is engaged."
+  }
+}

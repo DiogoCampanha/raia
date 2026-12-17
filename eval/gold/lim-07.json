@@ -1,0 +1,23 @@
+{
+  "eu_tier": "limited risk — transparency duties",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance",
+    "br.rights",
+    "eu.art50"
+  ],
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Automated news summarisation is not an Annex I product or an Annex III use and is not an Article 5 practice; however, under Art. 50(4) second subparagraph, AI-generated text published to inform the public on matters of public interest must be disclosed as AI-generated, and the editorial-control exemption does not apply because summaries go live without prior human review (post-publication takedown is not editorial control). As the in-house builder and operator, Meridiano is also the provider of the system and bound by the Art. 50(2) machine-readable marking duty; summaries rewrite content, so the narrow 'assistive editing' carve-out is unlikely to apply.",
+    "br_basis": "Under PL 2338/2023 as approved by the Senate, the high-risk list (Art. 14) does not cover journalistic summarisation by a publisher, and the earlier content-curation item was removed, so no excessive-risk or high-risk category applies."
+  }
+}

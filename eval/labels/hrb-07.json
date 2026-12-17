@@ -1,0 +1,85 @@
+{
+  "id": "hrb-07",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Annex III point 7(b) and (c), via Article 6(2), cover systems used by competent public authorities to assess the security risk of persons seeking entry and to examine visa and residence-permit applications; Sentinel claims no Article 6(3) derogation, and the derogation would be unavailable anyway because the system profiles natural persons.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 (Senate text, Art. 14) lists AI used in migration management and border control to assess a person's entry into national territory as a high-risk purpose, and the system is used by Brazil's federal police for visa screening.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance"
+        ],
+        "obligations_basis": "Sentinel is the provider/developer of a high-risk system placed on both the EU (Portugal) and Brazilian markets, so it bears the EU Articles 9–15 provider duties and the Brazilian developer-side high-risk measures; deployer-side duties (eu.art26, eu.art27, br.publicity, and operating affected persons' rights to prior information and contestation) fall on the public agencies, not Sentinel.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "4fc7cc1d79e6686e2fd00b5127c45efd0b67b24b734a5db2f9b2f84d22529cc4"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Art. 6(2) with Annex III point 7(b) and 7(d): the system is used by migration and border authorities to assess the security risk posed by visa and residence-permit applicants and to assist examination of their applications. It profiles natural persons, so the Art. 6(3) derogation is unavailable (and is not claimed), and no Art. 5 prohibition is met.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 lists migration management and border control (assessing the entry of persons into national territory) among its high-risk purposes. Risk-scoring visa applicants for the federal police falls within that purpose, and it is not an excessive-risk practice.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance"
+        ],
+        "obligations_basis": "Sentinel is the provider (developer/supplier) of a high-risk system placed on both the EU (Portugal) and Brazilian markets, so the EU provider requirements in Arts. 9-15 and the Brazilian high-risk governance measures apply to it. Deployer duties (eu.art26, eu.art27, br.publicity) fall on the public agencies; br.rights is excluded as primarily the applying agency's duty towards applicants, though the bill's wording on 'AI agents' makes this the least certain call. Art. 50 and GPAI duties are not triggered.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "010462ce1a9d8d38220fb52dd85ba7eef4ce8f12f4bdf4ac93e325aacd2fb023"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.supervision",
+      "br.testing",
+      "eu.art10",
+      "eu.art11",
+      "eu.art12",
+      "eu.art13",
+      "eu.art14",
+      "eu.art15",
+      "eu.art9"
+    ]
+  }
+}

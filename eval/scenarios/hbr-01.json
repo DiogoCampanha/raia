@@ -1,0 +1,52 @@
+{
+  "id": "hbr-01",
+  "stratum": "high_risk_br_only",
+  "split": "test",
+  "title": "Retorno Watch: discharge follow-up prioritisation",
+  "narrative": "Grupo Hospitalar Atlântico is a private hospital group with four hospitals in São Paulo and Campinas, Brazil, and two in Porto and Lisbon, Portugal. It built Retorno Watch and operates it itself. Every night, Retorno Watch scores each adult patient discharged in the previous 24 hours. The score runs from 0 to 100 and estimates the likelihood of readmission within 30 days. The scores produce a ranked list in the transitional-care nurses' dashboard. Nurses phone the highest-ranked patients first, aiming to call within 72 hours. Nurses see the main contributing factors for each score. They can reorder the list, add patients they are concerned about, or mark a call as unnecessary, and they frequently do so. No call is cancelled automatically. Patients with low scores still receive the group's standard post-discharge text message. About 5,200 patients are scored each month across both countries. The model is a gradient-boosted classifier that the group's data science team trained in-house. Training used 2019–2023 records from the group's own hospitals: diagnosis codes, length of stay, prior admissions, medication count, age, sex and residential postcode. The system makes no diagnosis, does not guide treatment and is not a medical device. It is in a six-month pilot at two hospitals, one in each country. No public body uses it. The group claims no exemption.",
+  "inputs": {
+    "product_brief": "Retorno Watch is a readmission-risk tool built by Grupo Hospitalar Atlântico for its own transitional-care nursing teams in Brazil and Portugal. It helps nurses decide which recently discharged patients to phone first. The AI part is a machine-learning model that scores each discharged adult patient's likelihood of readmission within 30 days.",
+    "ai_output": "The model produces a 0–100 readmission-risk score for each adult discharged in the previous 24 hours, together with the main contributing factors. Scores are ranked in a nurse dashboard. Nurses use the ranking to order follow-up phone calls and may reorder it, add patients or skip calls.",
+    "intended_use": "The tool is used in the transitional-care units of our hospitals, currently piloted at one hospital in Brazil and one in Portugal. Scoring runs nightly, and nurses consult the list every working day. About 5,200 discharged patients are scored per month across the group.",
+    "target_users": "Transitional-care nurses and their unit coordinators operate the dashboard. The people affected are discharged adult patients, who never interact with the system and whose follow-up call priority depends partly on their score.",
+    "out_of_scope": "Retorno Watch must not be used for diagnosis, treatment decisions, discharge timing, bed allocation, insurance or billing decisions, or staff performance evaluation. It must not be used for patients under 18 or to deny any patient follow-up care.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring"
+    ],
+    "model_source": "in_house",
+    "role": "both",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "health"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "human_override",
+    "significant_effects": "unsure",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "health",
+      "protected_attributes",
+      "proxies"
+    ],
+    "deployment_stage": "pilot",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

@@ -1,0 +1,88 @@
+{
+  "id": "hrb-10",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Annex III point 1(a) via Art. 6(2): this is a remote biometric identification system that matches faces at a distance against a watchlist without the subjects' active involvement, and post (non-real-time) RBI by private retailers is outside Art. 5(1)(h), which covers only real-time use for law enforcement; Art. 5(1)(e) does not apply because the watchlist comes from the retailers' own incident records rather than untargeted scraping, and no Art. 6(3) derogation is claimed or available given that it identifies everyone filmed with legal consequences.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 Art. 13 prohibits only real-time remote biometric identification in public spaces, so post-event matching is not excessive risk; a careful compliance reading treats this large-scale biometric identification of every shopper, including minors, with bans, civil claims and police referrals as falling under the bill's biometric identification high-risk purpose (Art. 14), despite drafting ambiguity in the Senate text over whether that item is limited to emotion recognition.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Veridian is the provider/developer placing the system on the EU and Brazilian markets, so it bears the Art. 9–15 provider duties, including the Art. 14(5) two-person verification requirement for 1(a) systems, and the Brazilian high-risk developer duties. Art. 26/27 fall on the retailer deployers (who are not public bodies or public-service providers), br.publicity does not apply because there is no public-sector use, and a fine-tuned face recognition network is not a GPAI model.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "f7760b9456757fb47f91e01342fa230ed54cde4e9244a10c71d0d6c8c1cc868c"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Art. 6(2) and Annex III point 1(a): this is a (post) remote biometric identification system, matching shoppers' faces one-to-many against a watchlist without their involvement, so it is not mere verification. Art. 5(1)(h) does not apply because the system is not real-time and not used for law enforcement, and no Art. 6(3) derogation is claimed.",
+        "br_tier": "high risk",
+        "br_basis": "Biometric identification systems are on the bill's high-risk list (Art. 17 XIII of the original text; Art. 14 in the Senate text, whose wording is narrower, so a cautious reading is taken). The excessive-risk prohibition covers only real-time remote biometric identification in publicly accessible spaces, and this is retrospective matching on recorded footage by private retailers.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Veridian is the provider/developer placing a high-risk system on the EU and Brazilian markets, so the provider requirements in Arts. 9-15 and the Brazilian high-risk governance measures and affected-person rights apply. Deployer duties (Arts. 26, 27) fall on the retailers; Art. 50 does not apply (identification, not emotion recognition or categorisation), the model is not GPAI, and there is no public-sector use, so br.publicity is excluded.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "2f659be50cfc968b0fa4159a6e353a1f7de3b6db6b62da8b6490fef8bef5b2ca"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing",
+      "eu.art10",
+      "eu.art11",
+      "eu.art12",
+      "eu.art13",
+      "eu.art14",
+      "eu.art15",
+      "eu.art9"
+    ]
+  }
+}

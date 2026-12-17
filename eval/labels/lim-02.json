@@ -1,0 +1,49 @@
+{
+  "id": "lim-02",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Art. 50(2): Lumivo is the provider of an AI system that generates synthetic photorealistic images, so the outputs must be marked in a machine-readable, detectable way. It is not an Art. 5 practice, not an Annex I safety component and not an Annex III use, so it is not high-risk. The Art. 111 transitional relief covers only high-risk systems, so the 2024 go-live does not exempt it.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Generating product lifestyle images for marketing involves no excessive-risk practice and none of the bill's listed high-risk purposes; no decisions about people follow and no personal data is processed beyond account details.",
+        "obligations": [
+          "eu.art50",
+          "br.governance"
+        ],
+        "obligations_basis": "In the EU, Lumivo as provider must apply machine-readable synthetic-content marking under Art. 50(2); any deep-fake disclosure under Art. 50(4) would fall on merchants as deployers. The fine-tuning is presumed not to make Lumivo a GPAI model provider, so eu.gpai is excluded. In Brazil, the bill's general governance duties for all AI agents apply, while the high-risk duties (AIA, logging, testing, etc.) do not.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "73e2a7287280cf7d21f3b2acab9d324a9d9a67b3073657d24328133fb59b9070"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Art. 50(2): ShopScene Studio generates synthetic photorealistic images, so Lumivo as provider must mark outputs as artificially generated in a machine-readable, detectable way; it falls under no Art. 5 practice, no Annex I safety component and no Annex III use.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Generating marketing images of products involves no listed high-risk purpose and no excessive-risk practice under PL 2338/2023; there are no decisions about persons, no biometrics and no public-sector use.",
+        "obligations": [
+          "eu.art50",
+          "br.governance"
+        ],
+        "obligations_basis": "Lumivo is the provider in both markets: in the EU it owes the Art. 50(2) marking duty for synthetic images, and in Brazil only the baseline governance duties that apply to every AI agent (internal processes for transparency and security, including synthetic-content identification). The high-risk codes do not apply, and eu.gpai is excluded because Lumivo sells an AI system built on a narrowly fine-tuned open-source model rather than placing a general-purpose model on the market. br.rights is excluded because the system makes no decision about any person.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "85b34447d5a88423e0a38728967488cc870cada699f9a4c6c960146950ee8e18"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance",
+      "eu.art50"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "min-05",
+  "stratum": "minimal_risk",
+  "brief": "A manufacturer in the EU and Brazil uses a model that predicts when factory machines need maintenance; it is not a safety component.",
+  "intent": {
+    "eu_tier": "minimal risk",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "title": "PredicaLine: predictive maintenance forecasting for stamping and CNC lines",
+  "narrative": "Valtrena Componentes, an automotive-parts manufacturer, built PredicaLine in-house and runs it at its own plants in Braga, Portugal, and Joinville, Brazil. PredicaLine does not sell the system to other companies. It reads vibration, temperature, spindle-load and cycle-count data from about 340 stamping presses and CNC machines. For each machine, its machine-learning model estimates the number of days until a component is likely to fail and assigns a failure-probability score. The model is a gradient-boosted model that Valtrena's data team trained on six years of the company's own sensor readings and maintenance history. Each morning, the forecasts appear on a dashboard used by maintenance planners. The planners decide whether to schedule work, order parts or ignore an alert, and they regularly reschedule against production plans. The system creates no work orders and does not stop or change any machine. It is not part of any machine's safety or control functions, which remain on separate certified systems. Before training, technician names and IDs were removed from the maintenance logs, and the system processes no personal data. Valtrena is a private company, and no public body is involved. PredicaLine has been in production at both plants since early 2024. Valtrena claims no exemption.",
+  "inputs": {
+    "product_brief": "PredicaLine is our internal predictive-maintenance tool for the stamping presses and CNC machines at our Braga and Joinville plants. It helps our maintenance planners avoid unplanned downtime by forecasting component failures. The machine-learning model that produces the failure forecasts is the AI part.",
+    "ai_output": "For each machine, the model produces an estimated number of days to likely component failure and a failure-probability score. These appear on a daily dashboard for maintenance planners, who decide whether to schedule maintenance, order parts or take no action. The system takes no action on machines and creates no work orders.",
+    "intended_use": "The system is used in our two factories, in Portugal and Brazil, and covers about 340 machines. Forecasts refresh daily, and around 12 maintenance planners review them each working day. Its outputs are about machines, not people.",
+    "target_users": "Our maintenance planners and maintenance managers operate and read the dashboard. The outputs concern machine condition only. Indirectly, production staff are affected by when maintenance gets scheduled, but no output is about any individual.",
+    "out_of_scope": "It must not be used to evaluate, rank or monitor technicians or operators, or for any personnel decisions. It must not control, stop or adjust machines, or serve as a safety function. It is not to be sold or provided to third parties.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring",
+      "monitoring"
+    ],
+    "model_source": "in_house",
+    "role": "both",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "informational",
+    "significant_effects": "no",
+    "human_oversight": "human_decides",
+    "data_categories": [
+      "none"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "attempts": 1,
+  "g2_pass": true,
+  "history": [
+    {
+      "attempt": 1,
+      "checks": [
+        {
+          "model": "claude-opus-5-5",
+          "consistent": true,
+          "issues": []
+        },
+        {
+          "model": "claude-fable-5-2",
+          "consistent": true,
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

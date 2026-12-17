@@ -1,0 +1,52 @@
+{
+  "id": "rmv-02",
+  "stratum": "role_market",
+  "split": "test",
+  "title": "CrediDecide: vendor credit scoring for consumer loan applications at Meridia Bank",
+  "narrative": "Meridia Bank, a retail bank with branches in Portugal, Spain and Brazil, uses CrediDecide to decide unsecured consumer loan applications of up to €30,000 (or the BRL equivalent). CrediDecide is a machine-learning credit-scoring model built and trained by the vendor ScoreLine Analytics. Meridia licenses it and calls it as-is through the vendor's API, without retraining or adapting it. For each application submitted online or in a branch, the model returns a default-probability score from 0 to 1,000 and an approve or decline recommendation based on Meridia's cut-off. A credit officer must click to confirm each recommendation. The officer can override it and record a reason, but in practice officers accept about 97% of recommendations unchanged. Declined applicants receive a standard rejection letter. Around 18,000 applicants a month are scored across the EU and Brazil. The model processes the applicant's income, employment status, existing debts, repayment history, credit-bureau records and account transaction summaries. It also uses date of birth and residential postcode. Meridia is a private bank, not a public body. The system has been live in production for 14 months. Meridia does not claim any exemption from regulatory requirements for the system.",
+  "inputs": {
+    "product_brief": "CrediDecide is the credit-scoring tool Meridia Bank uses to decide consumer loan applications from retail customers in Portugal, Spain and Brazil. It replaces manual first-pass assessment so applications are decided faster and more consistently. The AI part is a machine-learning scoring model licensed from ScoreLine Analytics.",
+    "ai_output": "For each application, the model produces a default-probability score from 0 to 1,000 and an approve or decline recommendation against our cut-off. A credit officer confirms the recommendation, almost always without change. The applicant is then granted the loan or sent a standard rejection letter.",
+    "intended_use": "The model is used in our consumer lending operations for every unsecured personal loan application of up to €30,000, whether submitted online or in a branch. Credit officers in our lending centres confirm the outputs every day. Around 18,000 applicants a month are scored across the EU and Brazil.",
+    "target_users": "Meridia credit officers and lending-centre staff operate the system and confirm its recommendations. The people affected are loan applicants, who never use the system themselves but receive the credit decision.",
+    "out_of_scope": "The model must not be used for mortgages, business lending, insurance pricing, employment screening or marketing segmentation. It must not be used to set credit limits on existing accounts or for any purpose other than deciding new consumer loan applications.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring"
+    ],
+    "model_source": "third_party",
+    "role": "deployer",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "essential_services"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "human_confirms",
+    "significant_effects": "yes",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "financial",
+      "protected_attributes",
+      "proxies"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

@@ -1,0 +1,40 @@
+{
+  "id": "pro-01",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "unacceptable — prohibited practice",
+        "eu_basis": "Article 5(1)(c) prohibits this social scoring: residents are scored over time on social behaviour and personal characteristics drawn from unrelated contexts (tax, traffic fines with location and time, postcode, social-media networks and removed or reported posts), and the score automatically causes unjustified and disproportionate detrimental treatment in unrelated contexts (housing-list demotion, exclusion from subsidies).",
+        "br_tier": "excessive risk — prohibited",
+        "br_basis": "PL 2338/2023 Art. 13 (Senate text) bans public authorities from using AI to evaluate, classify or rank natural persons by social behaviour or personal attributes through universal scoring for access to goods, services and public policies in an illegitimate or disproportionate way, which is exactly what this automated housing and subsidy gate does.",
+        "obligations": [],
+        "obligations_basis": "The product is used in both the EU (Portugal) and Brazil, but in each regime the practice is prohibited rather than regulated, so no high-risk or transparency compliance pathway applies. The only lawful course for the co-owning public bodies, acting as both provider and deployer, is to stop the system in both jurisdictions.",
+        "confidence": 5
+      },
+      "error": null,
+      "cache_key": "3445c1d0ea4596c8e43f5dbe03843ad554842d9950e242db4f57ea97ac9e39e4"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "unacceptable — prohibited practice",
+        "eu_basis": "Article 5(1)(c): the system scores residents' trustworthiness from social behaviour (tax and fine history, social-media activity, postcode) over time, and the score triggers detrimental treatment in unrelated contexts (social-housing ranking, sports and cultural subsidies) that is disproportionate to the behaviour. It would otherwise fall under Annex III point 5(a), but the prohibition prevails.",
+        "br_tier": "excessive risk — prohibited",
+        "br_basis": "Article 13 of PL 2338/2023 (Senate-approved text) prohibits public authorities from evaluating, classifying or ranking natural persons by social behaviour or personality attributes through universal scoring to determine access to goods, services and public policies in an illegitimate or disproportionate way. A 0–1000 resident score that controls housing priority and subsidy eligibility is exactly that.",
+        "obligations": [],
+        "obligations_basis": "Both the EU and Brazilian markets are engaged, but the practice is banned outright in each, so there is no high-risk compliance route to follow: the only duty is to stop and withdraw the system. Listing high-risk provider or deployer codes would wrongly suggest it can be made lawful.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "2070bcf49c19c5890827b1bdde3a6ea1c3af8dfd83b5fd93ca93feca77f2e3ec"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "unacceptable — prohibited practice",
+    "br_tier": "excessive risk — prohibited",
+    "obligations": []
+  }
+}

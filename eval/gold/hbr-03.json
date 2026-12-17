@@ -1,0 +1,28 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing"
+  ],
+  "intent": {
+    "eu_tier": "minimal risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Art. 6(1) with Annex I Section A (Machinery Regulation (EU) 2023/1230, which lists machinery with ML-based safety functions among products needing third-party conformity assessment): the AI that detects people and controls speed, path, stops and crossings performs the robot's safety function, so it is a high-risk safety component (and the robot itself is an Annex I product). Annex III point 2 is not relied on, because the robot does not manage road-traffic infrastructure. The EU regime does not bind this product, since it operates only in São Paulo.",
+    "br_basis": "PL 2338/2023 high-risk list (Art. 14): autonomous vehicles in public spaces whose use can create a relevant risk to people's physical integrity. A fully autonomous delivery robot sharing sidewalks and crossings with about 150,000 pedestrians, children and wheelchair users fits this; it does not involve biometric identification or any other excessive-risk practice."
+  }
+}

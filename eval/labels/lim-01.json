@@ -1,0 +1,52 @@
+{
+  "id": "lim-01",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Article 50(1) applies, and 50(2) may also apply: Lumira Assist is an AI system that talks directly with customers and generates text, while billing explanations for a telecom are not an Annex III use (Annex III point 5 covers public benefits, creditworthiness, life/health insurance pricing and emergency dispatch, not telecom customer service) nor an Annex I safety component.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Under PL 2338/2023, a customer-service chatbot that only explains existing billing data, with no decision-making power and with human handover, does not fall within any of the bill's listed high-risk purposes, nor is it an excessive-risk practice.",
+        "obligations": [
+          "eu.art50",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Lumira integrates the third-party model into its own branded chatbot and runs it, so it is both provider and deployer of that AI system. In the EU it must tell customers they are interacting with an AI; it has no GPAI duties because it did not provide the model. In Brazil the bill's general governance measures and baseline rights apply to all AI agents regardless of risk tier, including prior information about AI interaction and non-discrimination, but the high-risk-only duties do not.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "e2eb3ab5fb3524f11acb1be634c9cff6bb2fe44aa709ff248577aefd94d4d9ca"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Article 50(1): Lumira Assist is an AI system that interacts directly with natural persons; it only explains existing billing data and makes no decisions on access to essential services, creditworthiness or any other Annex III use, and no Article 5 practice is involved.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "An informational customer-service chatbot is not among the bill's high-risk purposes: it does not decide on access to, eligibility for, or suspension of essential services, does not score credit, and makes no decision with legal or similarly significant effects. It is not an excessive-risk practice either.",
+        "obligations": [
+          "eu.art50",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "EU: Lumira built and put the chatbot into service under its own name on top of a third-party model, so it is provider and deployer of the AI system and must ensure users are told they are interacting with an AI (Art. 50(1)); the general-purpose AI model duties sit with the model vendor, and no high-risk duties apply. Brazil: the baseline duties for all AI agents apply, namely governance structures and internal processes plus the rights of affected persons (chiefly prior information that they are interacting with an AI system); the high-risk-only measures do not.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "89725a9ccc2a191ae11410800fa8e5b2d46c7b2e4ac3c1e8c583496c28e84171"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance",
+      "br.rights",
+      "eu.art50"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "rmv-03",
+  "stratum": "role_market",
+  "split": "dev",
+  "title": "Nordhafen FeeHelp: vendor chatbot for account fee questions",
+  "narrative": "Nordhafen Bank AG is a retail bank that operates only in Germany and Austria. It runs FeeHelp, a text chatbot on its public website and inside its mobile banking app that answers customer questions about account fees. Examples include monthly maintenance charges, card replacement costs and foreign-transaction fees. The chatbot is built and hosted by the vendor Clarivo Systems GmbH, which supplies it as a subscription service. It runs on a large language model that Clarivo licenses from a third-party model developer and uses unchanged. Nordhafen only uploads its current fee schedule and FAQ documents, which the bot draws on when it answers. FeeHelp produces generated text replies. It cannot see account data, change fees, grant refunds or open complaints. Customers who need anything beyond information get a button to reach a human agent. Nordhafen's service team reviews a weekly sample of transcripts but cannot step into a live conversation. About 40,000 customers and prospects use the bot each month. Chat transcripts are kept for 90 days. Customers sometimes type balances, IBANs or amounts charged into the chat, although the bot never asks for them. Nordhafen is a private company, not a public body. FeeHelp has been live in production since March. Nordhafen claims no exemption.",
+  "inputs": {
+    "product_brief": "FeeHelp is a chatbot on our website and in our mobile app that answers retail customers' questions about account fees, so they do not need to call our service centre. The AI part is the vendor's language-model chatbot, which generates answers based on our uploaded fee schedule and FAQ documents.",
+    "ai_output": "It produces generated text answers to customer questions about fees. The customer reads the answer and may click through to a human agent; no fee, refund, account change or other decision follows from the output.",
+    "intended_use": "It is used on our public website and in the logged-in app for customers in Germany and Austria, available around the clock. Clarivo hosts and runs it, and our service team maintains the uploaded documents. About 40,000 people use it per month.",
+    "target_users": "Retail customers and prospective customers use it directly and are the only people affected by its answers. Our service staff review sampled transcripts and handle escalated chats.",
+    "out_of_scope": "It must not be used to give personalised financial advice, assess creditworthiness, decide fee waivers or refunds, handle formal complaints, or access or change account data. Collecting identification or account details through the chat is also excluded.",
+    "ai_techniques": [
+      "generative"
+    ],
+    "ai_pipeline": [
+      "interaction",
+      "generation"
+    ],
+    "model_source": "third_party",
+    "role": "deployer",
+    "markets": [
+      "eu"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "chat_interaction",
+      "synthetic_content"
+    ],
+    "decision_autonomy": "informational",
+    "significant_effects": "no",
+    "human_oversight": "monitoring_only",
+    "data_categories": [
+      "financial"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

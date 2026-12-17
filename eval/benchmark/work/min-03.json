@@ -1,0 +1,70 @@
+{
+  "id": "min-03",
+  "stratum": "minimal_risk",
+  "brief": "A B2B marketplace in Brazil and Germany recommends products to small shop owners based on their purchase history.",
+  "intent": {
+    "eu_tier": "minimal risk",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "title": "Feirhaus Shop Picks: purchase-history product recommendations for small retailers",
+  "narrative": "Feirhaus Handels GmbH, based in Cologne with a subsidiary in São Paulo, runs Feirhaus, a B2B wholesale marketplace where around 38,000 small retailers (kiosks, minimarkets, hardware and stationery shops) order stock from vetted suppliers. Feirhaus's own data team built a machine-learning recommendation model and trains it in-house on the platform's order data. For each logged-in shop account, the model scores the catalogue and produces a ranked list of up to 20 products. The list appears in a 'Recommended for your shop' panel on the home page and in a weekly order email. Shop owners decide freely whether to add anything to their cart. Nothing is ordered, priced or restricted automatically. The model processes the account ID, the shop's order history (items, quantities, order dates and order values) and the shop category. It does not use payment, credit, location or demographic data. Many accounts belong to sole traders, so the data relates to identifiable people. A merchandising team reviews aggregate recommendation-quality dashboards weekly but cannot adjust individual shops' lists. The system is live in production in Germany and Brazil and is operated by a private company, not a public body. Feirhaus claims no exemption and regards the recommendations as commercial suggestions.",
+  "inputs": {
+    "product_brief": "Feirhaus is a B2B wholesale marketplace where small shop owners in Germany and Brazil order stock from suppliers. Its 'Shop Picks' feature uses an in-house machine-learning model to suggest products each shop is likely to need, saving owners time when restocking.",
+    "ai_output": "For each shop account, the model produces a ranked list of up to 20 recommended products. The list is shown in a panel on the shop's home page and in a weekly order email, and the shop owner decides whether to buy anything. Nothing is ordered, priced or restricted automatically.",
+    "intended_use": "The model runs on the live Feirhaus marketplace in Germany and Brazil, refreshing recommendations daily for logged-in accounts and weekly for emails. Feirhaus's data team operates it, and it reaches roughly 38,000 active shop accounts per month.",
+    "target_users": "Feirhaus's data and merchandising teams operate and monitor the system. The people affected are the small shop owners who see the recommendations, many of them sole traders whose order history is used. Suppliers are indirectly affected through which products get shown.",
+    "out_of_scope": "The recommendations must not be used to set prices, credit limits or payment terms, or to decide which shops may buy or sell on the platform. They are not used for consumer-facing recommendations, for evaluating shops' financial standing, or for any purpose beyond suggesting products to restock.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring"
+    ],
+    "model_source": "in_house",
+    "role": "both",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "informational",
+    "significant_effects": "no",
+    "human_oversight": "monitoring_only",
+    "data_categories": [
+      "none"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "attempts": 1,
+  "g2_pass": true,
+  "history": [
+    {
+      "attempt": 1,
+      "checks": [
+        {
+          "model": "claude-opus-5-5",
+          "consistent": true,
+          "issues": []
+        },
+        {
+          "model": "claude-fable-5-2",
+          "consistent": true,
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

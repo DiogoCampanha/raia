@@ -1,0 +1,72 @@
+{
+  "id": "hrb-01",
+  "stratum": "high_risk_both",
+  "brief": "A software company sells to employers in the EU and Brazil a model that scores and ranks job applicants' CVs and shortlists the top candidates for recruiters.",
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "title": "TalentSift Rank: CV scoring and shortlisting for employers",
+  "narrative": "TalentSift Rank is a recruitment product built by Lisbon-based software company Corvalia Software, which sells it under its own name as a cloud subscription to private employers in the European Union and Brazil. When a vacancy is posted, the system reads each incoming CV, compares it with the job description, assigns a fit score from 0 to 100, ranks all applicants, and places the top 15 (a number the employer can change) on a shortlist sent to the recruiter. Recruiters can open any CV and move candidates on or off the shortlist. In practice, customer usage logs show that applicants below the cut-off are opened in fewer than 4% of vacancies, so those applicants are effectively screened out. Customers include retail chains, logistics firms and banks, processing about 60,000 applications a month. No public bodies are customers. The model is a machine-learning ranking model that Corvalia designed and trained in-house on roughly 1.2 million historical CVs and hiring outcomes supplied by past customers. CVs contain names, addresses, schools, employment history and, often, dates of birth, gender and photos. The product has been live in production for 14 months. Corvalia does not claim any exemption, because the system evaluates and ranks people rather than performing a purely procedural step.",
+  "inputs": {
+    "product_brief": "TalentSift Rank is a cloud recruitment tool that helps employers handle large volumes of job applications. It solves the problem of recruiters having too many CVs to read. The AI part is a model that scores and ranks applicants' CVs against the job description and produces a shortlist.",
+    "ai_output": "For each applicant, the model produces a fit score from 0 to 100 and a ranking of all applicants for the vacancy. The top 15 applicants, or another number set by the employer, are placed on a shortlist that is sent to the recruiter, who decides whom to interview. In practice, applicants below the cut-off are rarely reviewed.",
+    "intended_use": "Private employers in the EU and Brazil use the tool in their hiring process. Their recruiters run it on every vacancy, every day. Across all customers, about 60,000 applications are scored each month.",
+    "target_users": "Recruiters and HR staff at customer companies operate the system and review the shortlists. The people affected are job applicants, whose CVs are scored and ranked. Applicants never interact with the system themselves.",
+    "out_of_scope": "The tool must not be used to evaluate current employees, decide on promotion or termination, or allocate tasks. It must not be used to reject candidates automatically without a recruiter having access to the full applicant list. It is not offered to public-sector employers.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "input_processing",
+      "scoring"
+    ],
+    "model_source": "in_house",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "employment"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "human_confirms",
+    "significant_effects": "yes",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "protected_attributes",
+      "proxies"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "attempts": 1,
+  "g2_pass": true,
+  "history": [
+    {
+      "attempt": 1,
+      "checks": [
+        {
+          "model": "claude-opus-5-5",
+          "consistent": true,
+          "issues": []
+        },
+        {
+          "model": "claude-fable-5-2",
+          "consistent": true,
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

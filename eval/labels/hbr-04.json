@@ -1,0 +1,49 @@
+{
+  "id": "hbr-04",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "minimal risk",
+        "eu_basis": "A content-recommendation/feed-ranking system does not fall under Article 5, Annex I or any Annex III use, and does not trigger Article 50 because it neither interacts conversationally with users nor generates synthetic or deep-fake content and does no emotion recognition or biometric categorisation; its systemic-risk duties sit under the DSA rather than the AI Act.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Earlier drafts of PL 2338/2023 listed large-scale content curation, recommendation and distribution by digital platforms (including impacts on information integrity) as high-risk, but that item was removed from the high-risk list in the Senate-approved text (Dec 2024). On that text a careful lawyer would treat Lumo's feed ranking as unlisted, while monitoring any future designation by the SIA/competent authority, especially given its pending news-access assessment.",
+        "obligations": [
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "No EU AI Act obligations attach to a minimal-risk system built and operated in-house, and it is not a general-purpose AI model. In Brazil, Lumo as developer and operator remains subject to the bill's general duties applying to all AI agents regardless of risk tier: governance and internal transparency/security processes, and baseline rights of affected persons such as information, privacy and non-discrimination; the high-risk-only duties (AIA, logging, testing, etc.) do not apply.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "f6dfdc8f5dafed44cb349b53a6eedd0ba2be766c72ec2aae5881bd465c4f6cec"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "minimal risk",
+        "eu_basis": "Content recommender/feed-ranking systems are not an Annex III use under Art. 6(2), and nothing in the facts shows an Art. 5 practice (no subliminal or manipulative technique, no exploitation of minors' vulnerabilities causing significant harm). Art. 50 is not triggered because there is no chatbot interaction, synthetic content generation, deep fakes, emotion recognition or biometric categorisation; recommender duties sit under the DSA, not the AI Act.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "The high-risk list in the Senate-approved text of PL 2338/2023 (Art. 14) does not cover feed ranking; the earlier item on large-scale, engagement-maximising content curation and recommendation systems was removed before approval. No excessive-risk practice under Art. 13 is shown on the facts, though the 13–17 user share and the effect on news access mean the preliminary assessment should be kept under review in case the authority later extends the list.",
+        "obligations": [
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "In the EU, Lumo is provider and deployer of a non-high-risk system with no Art. 50 trigger, so no listed AI Act code applies. In Brazil, as developer and operator of a system affecting natural persons (including adolescents), it carries only the baseline duties owed for any AI system: governance structures and internal processes, and affected persons' rights (information, non-discrimination). The high-risk codes (AIA, logging, testing, etc.) do not apply.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "dba285519d2139102990fc54e04a8c5266ab94792fac752c66e716f5ba10a5a5"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "minimal risk",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance",
+      "br.rights"
+    ]
+  }
+}

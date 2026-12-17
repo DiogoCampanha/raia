@@ -1,0 +1,97 @@
+{
+  "id": "hrb-03",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Annex III point 3(a) via Art. 6(2): the system determines admission to educational institutions by automatically inviting or rejecting applicants. No Art. 6(3) derogation is claimed, and none would be available anyway because the system profiles natural persons and materially determines the outcome.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 lists among high-risk purposes AI used in education to decide access or admission to educational institutions. Here it makes fully automated admission decisions that significantly affect applicants, including minors, using sensitive proxies such as nationality and postcode.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "eu.art26",
+          "eu.art27",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.publicity",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "CULB trained the model in-house and operates it itself, so it is both provider and deployer in Portugal (EU) and Brazil. It therefore carries the provider duties in Arts. 9–15 and the deployer duties in Art. 26. Art. 27 also applies because CULB's members are public-law bodies, and the Art. 9(9) risk assessment must consider minors. Under the Brazilian bill, the full high-risk set applies, plus public-sector publicity and affected persons' rights to explanation, contestation and human review. These rights are currently missing, since humans review only appealed rejections.",
+        "confidence": 5
+      },
+      "error": null,
+      "cache_key": "e458fa86534c1bae77b9a36a2e0f162baf83613ba92f7e3a34a43eb1a42842ec"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Article 6(2) with Annex III point 3(a): the system determines admission to educational institutions by automatically inviting or rejecting applicants. No Article 6(3) derogation is claimed, and none would be available because the system profiles natural persons.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 lists education among high-risk purposes, covering AI used to select students for admission to educational institutions. The system makes fully automated admit/reject decisions, including for applicants who are minors.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "eu.art26",
+          "eu.art27",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.publicity",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "CULB built the model in-house and uses it itself in Portugal and Brazil, so it is both provider (Articles 9-15) and deployer (Article 26) under the EU Act, and as a body of public universities it must also carry out the Article 27 fundamental rights impact assessment. In Brazil it is both developer and applier of a high-risk system in the public sector, so the full high-risk set applies, including public-sector publicity and affected persons' rights. Article 50, GPAI and Article 6(3) documentation duties do not apply.",
+        "confidence": 5
+      },
+      "error": null,
+      "cache_key": "3646801b1a0f9e7224970ea2596f1a9613e63d96a0ad3765be9b2a1e36bf53e3"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.publicity",
+      "br.rights",
+      "br.supervision",
+      "br.testing",
+      "eu.art10",
+      "eu.art11",
+      "eu.art12",
+      "eu.art13",
+      "eu.art14",
+      "eu.art15",
+      "eu.art26",
+      "eu.art27",
+      "eu.art9"
+    ]
+  }
+}

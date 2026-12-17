@@ -1,0 +1,22 @@
+{
+  "eu_tier": "limited risk — transparency duties",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance",
+    "eu.art50"
+  ],
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Art. 50(2): Lumivo is the provider of an AI system that generates synthetic photorealistic images, so the outputs must be marked in a machine-readable, detectable way. It is not an Art. 5 practice, not an Annex I safety component and not an Annex III use, so it is not high-risk. The Art. 111 transitional relief covers only high-risk systems, so the 2024 go-live does not exempt it.",
+    "br_basis": "Generating product lifestyle images for marketing involves no excessive-risk practice and none of the bill's listed high-risk purposes; no decisions about people follow and no personal data is processed beyond account details."
+  }
+}

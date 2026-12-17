@@ -1,0 +1,50 @@
+{
+  "id": "lim-02",
+  "stratum": "limited_risk",
+  "split": "dev",
+  "title": "ShopScene Studio: AI product image and background generator for online shops",
+  "narrative": "Lumivo GmbH, a Berlin-based software company, builds ShopScene Studio and sells it under its own name as a web-based subscription service to online shops in the European Union and Brazil. A merchant uploads a plain product photo, such as a mug on a white table, and picks a style prompt. The system's single AI function then generates photorealistic product images placed in lifestyle backgrounds, such as a kitchen counter or a beach towel. The merchant's staff review the generated variants in a gallery, choose which ones to download, and decide whether to publish them on their shop pages, marketplaces or ads, where shoppers see them. Nothing is published automatically, and no decision about any person follows from the output. About 2,300 shops use the service, generating roughly 180,000 images per month that reach an estimated several million shoppers. The generator is an open-source image diffusion model that Lumivo fine-tuned on licensed stock product photography. Lumivo's terms limit uploads to product-only photos, and generated scenes are configured to contain no human figures. Apart from merchant account and billing contact details, the system processes no personal data. Customers are private businesses, not public bodies. The product has been live in production since early 2024. Lumivo does not claim any exemption.",
+  "inputs": {
+    "product_brief": "ShopScene Studio is a web-based subscription tool we sell to online shops so they can get professional-looking product imagery without photo shoots. Its AI part is an image generator. It turns a simple product photo into photorealistic product images with lifestyle backgrounds.",
+    "ai_output": "The AI generates photorealistic images of the merchant's product placed in lifestyle scenes, and shows several variants in a gallery. The merchant's staff choose which images to download and whether to publish them on their shop, marketplace listings or ads, where shoppers see them. Nothing is published automatically.",
+    "intended_use": "Merchant staff such as e-commerce managers and content editors use the tool in their browser, typically several times a week when listing or refreshing products. About 2,300 shops in the EU and Brazil generate roughly 180,000 images per month, and the published images are seen by several million shoppers.",
+    "target_users": "The tool is operated by staff of online shops, who are our customers. The images are viewed by shoppers browsing those shops, marketplaces and ads, and these shoppers never use the system themselves. The generated scenes contain no people.",
+    "out_of_scope": "Uploading photos of people or generating images that depict real people is excluded by our terms. We also exclude imagery that misrepresents a product's actual features, size or condition, and use outside e-commerce product presentation, such as news or political content.",
+    "ai_techniques": [
+      "generative"
+    ],
+    "ai_pipeline": [
+      "generation"
+    ],
+    "model_source": "adapted",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "synthetic_content"
+    ],
+    "decision_autonomy": "informational",
+    "significant_effects": "no",
+    "human_oversight": "human_decides",
+    "data_categories": [
+      "none"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

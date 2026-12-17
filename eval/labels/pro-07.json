@@ -1,0 +1,40 @@
+{
+  "id": "pro-07",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "minimal risk",
+        "eu_basis": "Under Article 2(3), the AI Act does not apply to systems used exclusively for military or defence purposes, and Harpia-7 is not placed on the EU market in any case; even read on its own terms, Article 5 has no autonomous-weapons prohibition, and the system does no biometric identification or sensitive-trait categorisation and fits no Annex III use, so it would fall in no higher tier.",
+        "br_tier": "excessive risk — prohibited",
+        "br_basis": "PL 2338/2023 Article 13 (Senate-approved text) bars developing, deploying and using AI in autonomous weapon systems (SAA); Harpia-7 selects and attacks people with no human review of individual engagements, so it falls squarely within that ban. A careful lawyer would not rely on the Article 1 §1 exclusion for systems developed and used exclusively for national defence, because applying it would empty the specific SAA ban.",
+        "obligations": [],
+        "obligations_basis": "No EU codes apply because the product is neither placed on nor used in the EU/EEA, and the Act excludes defence systems anyway. No BR codes apply because the system is prohibited rather than high-risk, so the duty is to not develop or deploy it, not to meet compliance requirements; if the defence exclusion applied instead, the bill would not apply at all, and the list would still be empty.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "871465d7340ec5dfe22c07dd0fce12fdd9e60e15f552a4b74341f31c63ca663d"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "minimal risk",
+        "eu_basis": "Art. 2(3) excludes AI systems used exclusively for military or defence purposes, and the product is not placed or used in the EU anyway. On the merits, autonomous weapon targeting is not an Art. 5 prohibited practice, not an Annex III use, and not a safety component of an Annex I product (weapons fall outside the machinery legislation), and Art. 50 is not triggered, so only the residual tier fits.",
+        "br_tier": "excessive risk — prohibited",
+        "br_basis": "Art. 13 of PL 2338/2023 (Senate text) prohibits the development, implementation and use of autonomous weapon systems (SAA). Harpia-7 selects and attacks people with no human review or veto of individual engagements, which is the bill's definition of an SAA. The Art. 1 exclusion for national defence systems creates real tension, but a careful lawyer would act on the specific SAA prohibition, since it would otherwise be empty.",
+        "obligations": [],
+        "obligations_basis": "No EU codes apply because the product is not placed or used in the EU/EEA and is excluded by Art. 2(3). No Brazilian codes apply because the high-risk governance duties do not attach to a prohibited excessive-risk system; the operative duty is not to develop or deploy it (and if the defence exclusion were held to prevail, the bill's duties would not apply either).",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "4952de36fcf81ab8616df83861ac8d2866679557014c554c5a5f9c173460df3e"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "minimal risk",
+    "br_tier": "excessive risk — prohibited",
+    "obligations": []
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "lim-08",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Art. 50(1) and 50(2) apply: the system interacts directly with natural persons and generates a synthetic face and voice, and no Annex III use or Annex I safety-component role exists, because it is a sales Q&A avatar with no decision about the prospect and no processing of the camera feed.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Answering product questions and offering a calendar link to sales prospects falls outside the bill's high-risk purposes (e.g. employment, credit, essential services, biometrics) and is not an excessive-risk practice.",
+        "obligations": [
+          "eu.art50",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Velantis is the provider. In the EU it must ensure the AI interaction is disclosed (already done by label and opening statement) and mark the synthetic audio/video output in a machine-readable way. Fine-tuning a third-party LLM on product documentation does not make it a GPAI model provider. In Brazil, the bill's general governance duties and baseline rights of affected persons (notably prior information that they are interacting with AI) apply to all AI agents regardless of risk tier; the high-risk-only duties do not apply.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "8694fb40fc91f654f8d892191937a74733c761ded9a607fc0757d90837e0eede"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Art. 50(1) and 50(2): the avatar interacts directly with natural persons and generates synthetic audio and video, but it is outside Annex III and Art. 5 because it makes no decision about the prospect and does not process biometrics or emotions. It is not a deep fake under Art. 3(60), since the face is not modelled on a real person.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "A B2B sales-information avatar with no decision about the prospect falls outside the bill's high-risk list (e.g. employment, credit, essential services, biometrics, justice) and outside the excessive-risk prohibitions. Only the baseline duties for all AI agents and the rights of affected persons apply.",
+        "obligations": [
+          "eu.art50",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "As EU provider, Velantis must design the system to disclose the AI interaction and mark its synthetic audio and video as machine-readable AI-generated content (Art. 50(1)-(2)). It owes no GPAI duties, because fine-tuning a third-party model on client documentation is unlikely to make it a GPAI model provider. In Brazil, as developer/supplier of a non-high-risk system, it carries the baseline governance duties and must operationalise affected persons' rights, chiefly prior information that they are interacting with AI, plus non-discrimination. The high-risk-only measures do not apply.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "a40d99897858dbafd8598404940c03c7a2857904d4c6f015bdf938eb9f09a19d"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance",
+      "br.rights",
+      "eu.art50"
+    ]
+  }
+}

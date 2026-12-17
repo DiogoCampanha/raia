@@ -1,0 +1,37 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing",
+    "eu.art10",
+    "eu.art11",
+    "eu.art12",
+    "eu.art13",
+    "eu.art14",
+    "eu.art15",
+    "eu.art26",
+    "eu.art27",
+    "eu.art9"
+  ],
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Art. 6(2) with Annex III point 5(b): the system evaluates the creditworthiness and credit score of natural persons, it is not a fraud-detection system, and no Art. 6(3) derogation is claimed (nor would one hold, since it profiles natural persons and drives decisions that officers confirm in more than 97% of cases).",
+    "br_basis": "PL 2338/2023's high-risk list covers assessing natural persons' debt capacity and credit classification, and eligibility for or granting of essential services. Personal-loan scoring that uses age and postcode falls within this list. Credit scoring's place in the Senate-approved list was contested, but a careful lawyer would treat it as high risk."
+  }
+}

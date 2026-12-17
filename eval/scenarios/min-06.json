@@ -1,0 +1,51 @@
+{
+  "id": "min-06",
+  "stratum": "minimal_risk",
+  "split": "test",
+  "title": "Mercavia StockSense – automated store replenishment forecasting",
+  "narrative": "Mercavia Retail Group, a supermarket chain with 410 stores in Portugal, Spain and Brazil, built StockSense in-house to replenish shelves. Mercavia's data science team trained a gradient-boosted forecasting model. Each night it predicts unit demand for every product in every store over the next seven days. It uses aggregated point-of-sale sales, current stock levels, promotion calendars, public holidays and regional weather forecasts. StockSense turns each forecast into an order quantity, and orders go automatically to suppliers and Mercavia's distribution centres at 05:00. Regional replenishment planners can view and amend any order line before that cutoff, and they change about 4% of lines, mostly for local events. Store managers can flag forecast errors afterwards for retraining. The system processes no customer identifiers, loyalty-card data or employee data, and it makes no decisions about individuals. Those most affected are planners, suppliers receiving orders, and shoppers indirectly through product availability. Mercavia operates the system itself, and no public body is involved. StockSense has been live in production across all three countries since early 2024. Mercavia claims no exemption.",
+  "inputs": {
+    "product_brief": "StockSense is Mercavia's internal replenishment tool for our 410 supermarkets in Portugal, Spain and Brazil. It reduces stock-outs and food waste by forecasting product demand per store. The AI part is an in-house demand-forecasting model that drives order quantities.",
+    "ai_output": "The model produces a seven-day unit-demand forecast per product per store, which is converted into an order quantity. Orders are sent automatically to suppliers and our distribution centres at 05:00 unless a replenishment planner amends them first.",
+    "intended_use": "It runs nightly in our central supply-chain systems and is overseen by about 30 regional replenishment planners. It covers roughly 410 stores and millions of order lines per month. It makes no decisions about individual people.",
+    "target_users": "Our regional replenishment planners and store managers operate and review it. Suppliers receive the resulting orders, and shoppers are affected only indirectly through product availability.",
+    "out_of_scope": "It must not be used to profile or target individual customers, to set personalised prices, or to evaluate or schedule employees. Using customer or staff personal data in the model is excluded.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring",
+      "decision"
+    ],
+    "model_source": "in_house",
+    "role": "both",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "fully_automated",
+    "significant_effects": "no",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "none"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

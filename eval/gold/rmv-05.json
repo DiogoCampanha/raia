@@ -1,0 +1,34 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.supervision",
+    "br.testing",
+    "eu.art10",
+    "eu.art11",
+    "eu.art12",
+    "eu.art13",
+    "eu.art14",
+    "eu.art15",
+    "eu.art9"
+  ],
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Art. 6(2) with Annex III point 3(a): the system is intended to determine access or admission to, or assign natural persons to, educational institutions, and no Art. 6(3) derogation is claimed. A derogation would not be available anyway, since the proposed list is materially determinative (over 98% approved unchanged) and the system involves profiling of the children.",
+    "br_basis": "PL 2338/2023 lists education and vocational training among the high-risk purposes, including systems that determine access to educational institutions. VagaCerta allocates children to public schools in Minas Gerais."
+  }
+}

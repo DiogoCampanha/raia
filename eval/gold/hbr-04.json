@@ -1,0 +1,22 @@
+{
+  "eu_tier": "minimal risk",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance",
+    "br.rights"
+  ],
+  "intent": {
+    "eu_tier": "minimal risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "A content-recommendation/feed-ranking system does not fall under Article 5, Annex I or any Annex III use, and does not trigger Article 50 because it neither interacts conversationally with users nor generates synthetic or deep-fake content and does no emotion recognition or biometric categorisation; its systemic-risk duties sit under the DSA rather than the AI Act.",
+    "br_basis": "Earlier drafts of PL 2338/2023 listed large-scale content curation, recommendation and distribution by digital platforms (including impacts on information integrity) as high-risk, but that item was removed from the high-risk list in the Senate-approved text (Dec 2024). On that text a careful lawyer would treat Lumo's feed ranking as unlisted, while monitoring any future designation by the SIA/competent authority, especially given its pending news-access assessment."
+  }
+}

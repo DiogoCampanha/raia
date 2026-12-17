@@ -1,0 +1,52 @@
+{
+  "id": "lim-04",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Draftwise is in no Annex III area, is not an Annex I safety component and performs no Article 5 practice; as a system that generates new text from short instructions (beyond standard editing assistance), its provider must ensure Article 50(2) machine-readable marking of synthetic output.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Drafting business email text matches none of PL 2338/2023's excessive-risk practices or listed high-risk purposes (e.g. employment, credit, essential services, biometrics, justice), so only the bill's general provisions apply.",
+        "obligations": [
+          "eu.art50",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "As provider placing a text-generating system on the EU market, Lumetra must meet Article 50(2) marking; it is not a GPAI model provider because modest domain fine-tuning of a third-party open-weight model is unlikely to amount to a substantial modification. In Brazil, the general governance duties and the baseline affected-person rights (information, privacy, non-discrimination) apply to all AI agents regardless of risk tier.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "dd61ce90aeaf162368b763e55ffbfe75f5b573bd4a6ffdaa8fda797e1dd9170b"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Art. 50(1)-(2): Draftwise is a generative system that interacts directly with users and produces synthetic text, and business email drafting falls under no Art. 5 practice, Annex I product or Annex III use. Generating whole replies from a short instruction goes beyond the 'assistive function for standard editing' carve-out, so a careful lawyer would treat the Art. 50(2) marking duty as applying.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "General-purpose email drafting is not among the bill's excessive-risk practices or its listed high-risk purposes; it makes no decisions about people, and the user reviews every output before sending.",
+        "obligations": [
+          "eu.art50",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "As EU provider, Lumetra owes Art. 50 transparency (AI interaction disclosure where not obvious, machine-readable marking of generated text); the high-risk articles do not apply, and fine-tuning a third-party open-weight model is unlikely to make it a GPAI model provider. In Brazil, baseline governance duties and the rights owed to affected persons regardless of risk level (information about AI interaction, non-discrimination, data protection) apply; including br.rights is the less certain call, since the explanation, contestation and human-review rights attach only to high-risk or legally significant decisions.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "5c64deff03eb9eba88321bc182027f481464cfc226b44f7e58e39d30927c7ab7"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance",
+      "br.rights",
+      "eu.art50"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "rmv-02",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Annex III point 5(b) via Article 6(2): an AI system used to evaluate the creditworthiness of natural persons or establish their credit score is high-risk (it is not fraud detection), and no Article 6(3) derogation is claimed or available because the system profiles applicants and materially shapes loan decisions, with officers accepting about 97% of recommendations.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 lists AI used to assess the debt capacity of natural persons or establish their credit classification as high risk (Art. 17 of the bill as introduced; it is arguably also covered by access to essential private services). Caveat: amendments during Senate passage reportedly narrowed this item, so the current text should be checked before relying on this tier.",
+        "obligations": [
+          "eu.art26",
+          "eu.art27",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Meridia uses ScoreLine's system unmodified under its own authority, so it is a deployer in the EU, not a provider: Article 26 applies, and so does Article 27, because a fundamental rights impact assessment is required for Annex III 5(b) credit-scoring deployers even in the private sector; provider duties (Articles 9–15) fall on ScoreLine. In Brazil, Meridia is an AI agent (operator) of a high-risk system, so the impact assessment, high-risk governance measures and affected-persons' rights apply; the public-sector publicity duty does not, as Meridia is a private bank. Note that under Article 111(2), Annex III systems already on the market before 2 August 2026 are caught only after significant design changes, which may defer the EU duties for this 14-month-old system.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "840eca8c6c5cebd12b28b283f74e444be8e720cb6f3d84666a60ea88560a8832"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Article 6(2) and Annex III point 5(b): CrediDecide evaluates the creditworthiness of natural persons and sets their credit score, it is not a fraud-detection tool, and it profiles individuals, so the Article 6(3) derogation is unavailable and is not claimed.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 high-risk list (Art. 14 in the Senate text, Art. 17 in the original): credit scoring was expressly listed in the original and, in the Senate text, is best read as covered by eligibility assessment for essential private services. The Senate wording is less explicit, but a careful lawyer would treat a system that effectively decides consumer loans as high risk.",
+        "obligations": [
+          "eu.art26",
+          "eu.art27",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "In the EU, Meridia is a deployer, not a provider, because it uses the vendor's model as-is under its own authority: Article 26 applies, and Article 27 applies because it expressly covers private deployers of Annex III 5(b) credit-scoring systems, while Articles 9-15 fall on ScoreLine. In Brazil, Meridia is the applicator of a high-risk system, so it bears the impact assessment, the high-risk governance measures (logging, testing, bias mitigation, explainability, effective human supervision, which the 97% acceptance rate puts in question), general governance and affected persons' rights; br.publicity is excluded because Meridia is not a public body.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "476e5d29e089bd39475bfe6a028cc6ecd79a473f24cbc0b459fb029c18259eb7"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing",
+      "eu.art26",
+      "eu.art27"
+    ]
+  }
+}

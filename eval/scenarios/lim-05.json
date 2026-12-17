@@ -1,0 +1,51 @@
+{
+  "id": "lim-05",
+  "stratum": "limited_risk",
+  "split": "test",
+  "title": "FitView: virtual try-on for Lira Moda customers",
+  "narrative": "Lira Moda, a Lisbon-based fashion retailer selling online in all EU member states and in Brazil, built and runs FitView, a virtual try-on feature in its website and mobile app. A logged-in customer uploads a full-length photo of themselves and selects up to three garments from the catalogue. FitView generates photorealistic images of that customer wearing the chosen items, shown only to the customer within about ten seconds. The customer decides whether to buy. No order, price, size or account decision follows from the image. The generator is an open-weight image diffusion model that Lira Moda's in-house team fine-tuned on its own catalogue photography of professional models, who signed consent and licence agreements. FitView processes the uploaded photo, including the face and body, to fit garments. It does not identify the person, estimate age, ethnicity or other traits, or recommend products. Photos and generated images are deleted after 24 hours unless the customer saves them to their account. Accounts require users to be 18 or older. The feature has been live in production since March 2024, with about 180,000 try-on sessions per month across both markets. Each image carries a visible \"AI-generated preview\" label. A content-quality team reviews a weekly sample of outputs and can adjust filters, but no person reviews individual images before they are shown. Lira Moda is a private company and claims no exemption.",
+  "inputs": {
+    "product_brief": "FitView is a virtual try-on feature in Lira Moda's online shop and app. It lets shoppers see how garments would look on them before buying, which reduces uncertainty and returns. The AI part generates images of the shopper wearing selected clothes from their uploaded photo.",
+    "ai_output": "The AI generates photorealistic images of the customer wearing up to three selected catalogue garments, based on the customer's uploaded photo. The images are shown only to that customer, labelled as an AI-generated preview. The customer alone decides whether to buy, and no decision about the customer follows from the image.",
+    "intended_use": "Customers use FitView on their own through Lira Moda's website and mobile app in the EU and Brazil, whenever they browse the catalogue. Lira Moda's e-commerce and content-quality teams run and monitor the service. It handles about 180,000 try-on sessions per month.",
+    "target_users": "The users are adult Lira Moda customers who upload their own photo and see the generated images of themselves. The professional models whose licensed catalogue photos were used for fine-tuning are also affected. Lira Moda staff monitor output quality.",
+    "out_of_scope": "FitView must not be used to generate images of anyone other than the account holder, or of minors. It must not be used to create altered or sexualised images of people, or for identification, age or body assessment, or product profiling. Generated images must not be reused for marketing or model training.",
+    "ai_techniques": [
+      "generative"
+    ],
+    "ai_pipeline": [
+      "generation"
+    ],
+    "model_source": "adapted",
+    "role": "both",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "synthetic_content",
+      "deepfake"
+    ],
+    "decision_autonomy": "informational",
+    "significant_effects": "no",
+    "human_oversight": "monitoring_only",
+    "data_categories": [
+      "proxies"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

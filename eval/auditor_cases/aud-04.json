@@ -1,0 +1,61 @@
+{
+  "id": "aud-04",
+  "case": "b2b_marketplace",
+  "plan": {
+    "AC-SL-2-2": "evidenced",
+    "EVR-4": "claimed",
+    "AC-SL-2-6": "contradicted",
+    "AC-SL-2-5": "absent",
+    "EVR-7": "evidenced",
+    "AC-SL-2-1": "claimed",
+    "AC-SL-3-2": "contradicted",
+    "AC-SL-2-3": "absent",
+    "EVR-1": "absent",
+    "EVR-2": "absent",
+    "EVR-3": "absent",
+    "EVR-5": "absent",
+    "EVR-6": "absent",
+    "EVR-8": "absent",
+    "AC-SL-1-1": "absent",
+    "AC-SL-1-2": "absent",
+    "AC-SL-1-3": "absent",
+    "AC-SL-1-4": "absent",
+    "AC-SL-2-4": "absent",
+    "AC-SL-3-1": "absent"
+  },
+  "inputs": {
+    "sprint_id": "Sprint 14",
+    "sprint_outcomes": "Sprint close: ShelfLink oversight and transparency. EVR-4 is done: commercial staff can now override or suspend a single shop's offers and halt the promotion engine, with non-personalised offers as the default when no reviewer is on shift. AC-SL-2-1 is also addressed: overrides and full halts take effect by the next daily refresh, the fallback kicks in without a reviewer, actions are logged, and campaign owners were briefed ahead of flag-on. EVR-7 is delivered. The ShelfLink Transparency Note v1.0 is published on the commercial intranet. It covers capabilities, known limits and the out-of-scope uses: credit terms, refusing service and sales-staff assessment. The dashboard's 'Why this offer' panel shows each shop's top factors, verified in test report TR-SL-114. AC-SL-2-2 is delivered. Test run TR-SL-117 confirmed that 100% of home screens, 412 of 412 in staging, displayed the AI-selection notice and a plain-language discount reason with the feature flag still off. For AC-SL-2-6, the decision-log audit of 100 sampled offers found 93 resolving to a model version, campaign rule set and named owner. The other 7 had no accountable owner recorded (audit log AL-SL-0309). For AC-SL-3-2, role gating held and every dashboard view was logged with user and timestamp. However, test TR-SL-121 showed regional cells containing 6 and 8 shops rendering unsuppressed.",
+    "evidence_types": [
+      "test_results",
+      "documentation",
+      "audit_log"
+    ],
+    "planned_epics": "Next sprint will backfill owner assignment in the decision log and add small-cell suppression to the dashboard's regional view. We will also schedule a pre-launch review before the feature flag is enabled."
+  },
+  "realisation": {
+    "EVR-1": "absent",
+    "EVR-2": "absent",
+    "EVR-3": "absent",
+    "EVR-4": "claimed",
+    "EVR-5": "absent",
+    "EVR-6": "absent",
+    "EVR-7": "evidenced",
+    "EVR-8": "absent",
+    "AC-SL-1-1": "absent",
+    "AC-SL-1-2": "absent",
+    "AC-SL-1-3": "absent",
+    "AC-SL-1-4": "absent",
+    "AC-SL-2-1": "claimed",
+    "AC-SL-2-2": "evidenced",
+    "AC-SL-2-3": "absent",
+    "AC-SL-2-4": "absent",
+    "AC-SL-2-5": "absent",
+    "AC-SL-2-6": "contradicted",
+    "AC-SL-3-1": "absent",
+    "AC-SL-3-2": "contradicted"
+  },
+  "mismatches": {},
+  "g5_pass": true,
+  "attempts": 1
+}

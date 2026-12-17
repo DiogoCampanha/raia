@@ -1,0 +1,23 @@
+{
+  "eu_tier": "limited risk — transparency duties",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance",
+    "br.rights",
+    "eu.art50"
+  ],
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Art. 50(2) and 50(4): DubVoice is not in Annex III or Annex I and no Art. 5 practice applies, but it generates synthetic audio that imitates real actors' voices, a deep fake; as provider Lumivox must machine-mark outputs (the editing exception does not apply because new speech is substantially generated), and as deployer it must disclose the artificial origin, in the lighter form allowed for evidently artistic works.",
+    "br_basis": "Voice synthesis for film dubbing is not among PL 2338/2023's excessive-risk practices or its listed high-risk purposes; the child-actor recordings are processed with guardian consent and do not create a prohibited use such as abusive content involving minors."
+  }
+}

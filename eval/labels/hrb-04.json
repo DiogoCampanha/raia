@@ -1,0 +1,88 @@
+{
+  "id": "hrb-04",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Annex III point 3(d) (AI used to monitor and detect prohibited behaviour of students during tests in education institutions), with Article 6(2) making it high-risk; no Article 6(3) derogation is claimed, and none would be available because the system scores and flags individual students for sanctions; it does no emotion recognition or identification, so Article 5(1)(f) and Article 50 are not triggered.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 (Senate text) lists among high-risk purposes education and vocational training, including systems for evaluating and monitoring students; VigilExam monitors students in exams and generates scores that feed grading and misconduct decisions at Brazilian universities.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Lumora designs, trains and sells VigilExam under its own name, so it is the EU provider (Articles 9–15) and the Brazilian developer/supplier of a high-risk system. Deployer duties (eu.art26, eu.art27 FRIA for public bodies, br.publicity for public-sector use) fall on the universities, not Lumora. The over-90% rubber-stamping of flags makes the Article 14 and br.supervision design duties especially pressing. Article 111(2) legacy treatment for the 2022 launch is not relied on, because an ongoing SaaS service that is retrained or has its thresholds changed is likely to undergo significant design changes.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "06e6f9cda2f14ebf7b336038d56616afe93d62d500126658e8d0338553c3abce"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Art. 6(2) with Annex III point 3(d): the system is intended to monitor and detect prohibited behaviour of students during tests at educational institutions. No Art. 6(3) derogation is claimed, and none would hold because the system profiles individual students and materially influences fail or misconduct decisions. It is not an Art. 5(1)(f) practice because it infers no emotions, and it does no biometric identification or categorisation.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 high-risk list (Art. 14, education): AI used for monitoring students and for assessments that determine academic progress. The cheating score effectively drives fail grades and misconduct procedures. It is not an excessive-risk practice.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Lumora is the provider (EU) and developer (Brazil) placing the system on both markets under its own name, so the high-risk provider requirements in Arts. 9-15 apply, as do Brazil's high-risk developer measures, governance and support for affected persons' rights; the >90% rubber-stamped flags make the oversight and explainability duties especially pertinent. Deployer duties (eu.art26, eu.art27) and public-sector publicity (br.publicity) fall on the universities, and eu.art50, eu.gpai and eu.art6_3_doc are not triggered. One caveat: because the system has been live since 2022, Art. 111(2) may delay when the EU duties bite (on significant design change, or by 2 August 2030 for public-authority deployers), but a careful lawyer would treat Arts. 9-15 as the applicable set.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "81da951f9103b90b179716565a3b515aa5008fa3ab2997437cda11c030b82065"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing",
+      "eu.art10",
+      "eu.art11",
+      "eu.art12",
+      "eu.art13",
+      "eu.art14",
+      "eu.art15",
+      "eu.art9"
+    ]
+  }
+}

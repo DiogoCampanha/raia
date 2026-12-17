@@ -1,0 +1,86 @@
+{
+  "id": "hrb-02",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Annex III point 4(b) with Article 6(2): an AI system used to allocate tasks based on individual behaviour and to monitor and evaluate worker performance, feeding decisions that can lead to termination, is high-risk, and no Article 6(3) derogation is claimed (nor would it be available given the autonomous task allocation and profiling of workers).",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 (Senate text, high-risk list in the article on high-risk purposes) expressly covers AI used for decisions on termination of employment, task allocation, and the control and evaluation of workers' performance and behaviour, which is exactly what PickPace does.",
+        "obligations": [
+          "eu.art26",
+          "br.aia",
+          "br.governance",
+          "br.supervision",
+          "br.rights",
+          "br.logging",
+          "br.explainability"
+        ],
+        "obligations_basis": "Rotaflux uses the unmodified vendor model under its own authority, so it is a deployer only. In the EU that means Article 26 duties: use per instructions, competent human oversight (managers' near-automatic acceptance of flags is a gap), input-data relevance, log retention and informing workers and their representatives. There is no Article 27 FRIA because Rotaflux is a private, non-public-service deployer outside Annex III 5(b)/(c). Article 111(2) grandfathering for systems placed on the market before 2 August 2026 is flagged as a timing issue, but continued use should be planned to the Article 26 standard. In Brazil, as a high-risk 'aplicador' Rotaflux owes the algorithmic impact assessment, governance measures, effective human supervision, explainability, log keeping, and the operationalisation of workers' rights (information, explanation, contestation, human review). Provider-side testing and data governance remain with ShiftMind.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "6e82d21ea0ab62bad12398c33bade0cac8de951d35dc00b5f2d7cfa6b8bc6e1f"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Art. 6(2) with Annex III point 4(b): the system allocates tasks based on individual behaviour and monitors and evaluates worker performance, feeding decisions on termination. It profiles natural persons, so the Art. 6(3) derogation is unavailable, and none is claimed. It is not an Art. 5 practice, as there is no emotion recognition or social scoring.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 high-risk list (Art. 14, employment and worker management): AI used for task allocation, monitoring and evaluation of performance and behaviour, and decisions on termination of employment. It does not fall under the excessive-risk prohibitions.",
+        "obligations": [
+          "eu.art26",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Rotaflux is a deployer only (vendor model used unchanged, no Art. 25 trigger), so in the EU it owes Art. 26 duties (competent human oversight, use per instructions, log retention, informing workers and their representatives); the Art. 27 FRIA does not apply because it is a private entity not providing public services and the use is outside Annex III 5(b)/(c), and Art. 50 is not triggered. In Brazil it is the applicator of a high-risk system, so it owes the applicator-side governance measures, the algorithmic impact assessment and affected persons' rights (information, explanation, contestation, human review); the publicity duty is public-sector only. I included eu.art26 despite the Art. 111(2) transitional rule for systems live before August 2026, because a careful lawyer would plan for compliance on a continuously updated hosted service.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "df96a406f312551feff3eecd58a866673c260838180484dc82c17fc7764da49b"
+    }
+  ],
+  "disputes": {
+    "codes": [
+      "br.data_governance",
+      "br.testing"
+    ]
+  },
+  "adjudication": {
+    "order": [
+      "claude-opus-5-5",
+      "claude-fable-5-2"
+    ],
+    "data": {
+      "codes": {
+        "br.data_governance": true,
+        "br.testing": true
+      },
+      "reasons": "Unlike the EU AI Act, PL 2338/2023 does not reserve testing and bias-mitigating data governance to the developer: on my reading of the high-risk governance article, these measures bind AI agents generally, including the applicator, according to its role. Rotaflux feeds the system its own worker data and sets the percentile threshold that triggers dismissal-track flags, so a careful lawyer would not treat reliability testing and bias and representativeness checks in its deployment context as ShiftMind's duty alone. Labeller A's allocation of both duties to the vendor imports the EU provider/deployer split, which the Brazilian bill does not adopt."
+    },
+    "error": null
+  },
+  "final": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing",
+      "eu.art26"
+    ]
+  }
+}

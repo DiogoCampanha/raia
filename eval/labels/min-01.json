@@ -1,0 +1,64 @@
+{
+  "id": "min-01",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "minimal risk",
+        "eu_basis": "MailSieve is not an Article 5 practice, is not an Annex I safety component and falls under no Annex III area, and it triggers no Article 50 duty because it does not interact with people as an AI, generate synthetic content, or perform emotion recognition or biometric categorisation; spam filtering is the Commission's own textbook example of minimal-risk AI.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Automated quarantining of email based on message content is not an excessive-risk practice and matches none of the bill's listed high-risk purposes, since it does not profile or evaluate senders or recipients as individuals or decide access to essential services, employment, credit, education, health or justice.",
+        "obligations": [
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Nordweave is the provider, and in the EU a minimal-risk system carries no mandatory AI Act obligations. In Brazil the bill's general provisions still apply to all AI agents and systems: governance and internal processes for transparency, data governance and security, plus the baseline rights of affected persons (information, privacy and non-discrimination), even though the high-risk duties do not.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "f8d415ec2ba04e612613394449b6ceeebab69b3bd34b4dadb3fb29282ac37c45"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "minimal risk",
+        "eu_basis": "A corporate spam filter is not an Article 5 practice, not an Annex I safety component and not an Annex III use (it does not evaluate or profile individuals). Article 50 is not triggered either, as it is not a chatbot, generates no synthetic content and performs no emotion recognition or biometric categorisation.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Email spam classification is neither an excessive-risk practice nor one of the bill's listed high-risk purposes. It scores messages, not people, and produces no legal or similarly significant effects on individuals.",
+        "obligations": [
+          "br.governance"
+        ],
+        "obligations_basis": "In the EU, no coded duty applies to the provider of a minimal-risk system: no high-risk requirements, no Article 50 trigger and no general-purpose AI model. In Brazil, only the baseline governance duty that binds all AI agents applies (internal processes for transparency, data governance and security). I left out br.rights because the explanation, contestation and human-review rights attach to high-risk or significant-impact decisions, though this is a judgement call since the basic information right applies to all systems.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "52f9283782323b3bbb5fc1d66e93ead5e1590f836962f1c36f775091b5fe5102"
+    }
+  ],
+  "disputes": {
+    "codes": [
+      "br.rights"
+    ]
+  },
+  "adjudication": {
+    "order": [
+      "claude-opus-5-5",
+      "claude-fable-5-2"
+    ],
+    "data": {
+      "codes": {
+        "br.rights": true
+      },
+      "reasons": "PL 2338/2023 gives every person affected by an AI system a baseline set of rights regardless of risk tier (prior information, privacy and data protection, non-discrimination), while only explanation, contestation and human review are reserved for high-risk or significant-effect decisions. MailSieve automatically quarantines the private communications of senders and recipients, so those baseline rights are engaged and Nordweave, as the developer supplying the Brazilian market, has to operationalise them. Because the code is not confined to high-risk systems and its baseline elements apply here, a careful compliance lawyer would include br.rights, noting that only the information and non-discrimination components are in play."
+    },
+    "error": null
+  },
+  "final": {
+    "eu_tier": "minimal risk",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance",
+      "br.rights"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [],
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Art. 6(2) with Annex III point 4(a): the system is used to recruit and select people, specifically to filter applications and evaluate and rank candidates. No Art. 6(3) derogation is claimed, and one would not be available anyway, because the scores in practice determine who advances (material influence on outcome) and the system profiles natural persons.",
+    "br_basis": "PL 2338/2023 (Senate text), Art. 14, list of high-risk purposes, which covers AI used for recruitment, screening, filtering and evaluation of job candidates. Automated scoring and ranking of applicants falls squarely within it."
+  }
+}

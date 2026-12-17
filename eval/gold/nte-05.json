@@ -1,0 +1,22 @@
+{
+  "eu_tier": "limited risk — transparency duties",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance",
+    "eu.art50"
+  ],
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Drafting advertising copy for private clients falls under no Annex III area and is no Annex I safety component, so Article 6 does not apply and the Article 6(3) claim is unnecessary. As the provider putting a text-generating system into service, the agency is caught by Article 50(2) machine-readable marking of synthetic text, because the tool generates new copy rather than merely assisting standard editing.",
+    "br_basis": "Generating marketing copy from product briefs, with no personal data and no decisions about individuals, is not among PL 2338/2023's high-risk purposes (Art. 14 list) or excessive-risk practices."
+  }
+}

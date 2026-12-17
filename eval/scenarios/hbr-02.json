@@ -1,0 +1,52 @@
+{
+  "id": "hbr-02",
+  "stratum": "high_risk_br_only",
+  "split": "dev",
+  "title": "DermaLens Pro: lesion photo diagnosis support for dermatologists",
+  "narrative": "DermaLens Pro is a smartphone app built by Lumacura Health GmbH, a Berlin-based health-tech company that sells it under its own name to private dermatology clinics in the EU and Brazil. It is certified as a class IIa medical device under the EU MDR and is registered with ANVISA in Brazil. A dermatologist photographs a patient's skin lesion through a clip-on dermatoscope and can add the patient's age, sex and Fitzpatrick skin type. A convolutional neural network returns a ranked list of three likely diagnoses, for example melanoma, seborrhoeic keratosis or benign naevus, each with a confidence percentage. The dermatologist reviews the suggestion alongside their own examination and decides on the diagnosis, biopsy or referral. The app never communicates results to patients and triggers no action itself. Clinicians can disregard or overrule any suggestion. About 1,400 dermatologists use it, covering roughly 60,000 adult patients a month. Lumacura trained the model in-house on 410,000 de-identified, biopsy-confirmed dermatoscopic images licensed from university hospitals. Images and metadata are processed on Lumacura's EU-hosted servers. The app has been live in production since 2023. No public body deploys it, and Lumacura claims no exemption for the product.",
+  "inputs": {
+    "product_brief": "DermaLens Pro is a smartphone app for dermatologists that analyses dermatoscopic photos of skin lesions to help them reach a diagnosis faster and more consistently. The AI component is an image classifier that suggests likely diagnoses. It is certified as a class IIa medical device under the EU MDR.",
+    "ai_output": "For each lesion photo, the model produces a ranked list of the three most likely diagnoses, each with a confidence percentage. The dermatologist reviews this alongside their clinical examination and decides on the diagnosis and next steps, such as biopsy, excision, monitoring or referral. Results are never shown to patients directly.",
+    "intended_use": "The app is used in private dermatology clinics in the EU and Brazil, operated by dermatologists during routine consultations with a dermatoscope attached to their phone. About 1,400 dermatologists use it several times a day. It covers roughly 60,000 adult patients a month.",
+    "target_users": "The users are licensed dermatologists working in clinics. The people affected are their adult patients, whose lesions are analysed and whose diagnosis and treatment are informed by the output. These patients never use the app themselves.",
+    "out_of_scope": "We do not support use by patients or non-physicians, self-diagnosis, use on patients under 18, or analysis of photos taken without a dermatoscope. The app must not be used as a stand-alone diagnosis or to replace biopsy or histopathology. Screening of populations outside a clinical consultation is also excluded.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring"
+    ],
+    "model_source": "in_house",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "health"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "human_override",
+    "significant_effects": "yes",
+    "human_oversight": "human_decides",
+    "data_categories": [
+      "health",
+      "protected_attributes",
+      "proxies"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "yes",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

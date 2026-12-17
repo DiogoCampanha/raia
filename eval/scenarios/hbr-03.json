@@ -1,0 +1,54 @@
+{
+  "id": "hbr-03",
+  "stratum": "high_risk_br_only",
+  "split": "test",
+  "title": "Passo Robotics Courier: autonomous sidewalk delivery robots in São Paulo",
+  "narrative": "Passo Robotics Ltda., a São Paulo start-up, designs, builds and operates Courier, a fleet of six-wheeled delivery robots that carry groceries and restaurant orders from partner shops to customers within 2 km. Courier is in a paid pilot in the Pinheiros and Vila Madalena districts of São Paulo, Brazil, the only place it operates. The pilot runs under a municipal sidewalk-use permit, but no public body operates or uses the system. Forty robots complete about 9,000 deliveries per month and pass an estimated 150,000 pedestrians, cyclists and drivers, including children, older people and wheelchair users.\n\nPasso's in-house neural network, trained on about 1,200 hours of camera and lidar footage the company recorded on São Paulo streets, detects people, vehicles, curbs and traffic lights. It predicts their movement and chooses speed, path, stops and when to cross a street. Fixed, human-written limits cap speed at 6 km/h. The robot executes every manoeuvre itself; no remote operator drives or approves crossings. Staff watch a fleet dashboard and send a field technician to recover a stuck robot, but they cannot intervene in an individual manoeuvre as it happens.\n\nThe cameras capture pedestrians' faces and bodies. Faces are not identified. The system logs robot GPS traces and customer delivery addresses. Sidewalk robots in Brazil have no type-approval scheme. Passo claims no exemption.",
+  "inputs": {
+    "product_brief": "Courier is a fleet of autonomous sidewalk delivery robots that Passo Robotics builds and runs to bring groceries and meals from partner shops to customers within 2 km in São Paulo. The AI is the perception and navigation system that lets each robot drive on sidewalks and cross streets on its own.",
+    "ai_output": "The AI detects and classifies people, vehicles, curbs and traffic lights and predicts their movement. It then chooses the robot's speed, path, stops and street crossings. The robot carries out these manoeuvres immediately, without any person approving them, around pedestrians, cyclists and drivers.",
+    "intended_use": "Public sidewalks and street crossings in the Pinheiros and Vila Madalena districts of São Paulo, during a paid pilot under a municipal sidewalk permit. Forty robots run daily and complete about 9,000 deliveries per month. They pass roughly 150,000 people per month.",
+    "target_users": "Passo's fleet staff monitor the robots, and customers and partner shops order deliveries through them. The people affected are mainly pedestrians, cyclists and drivers who share the street with the robots and never use the system, including children, older people and wheelchair users.",
+    "out_of_scope": "Driving on roadways, carrying people, or operating outside the permitted São Paulo districts. Identifying or tracking pedestrians, and selling or sharing camera footage for surveillance or marketing.",
+    "ai_techniques": [
+      "machine_learning",
+      "rules"
+    ],
+    "ai_pipeline": [
+      "input_processing",
+      "scoring",
+      "decision"
+    ],
+    "model_source": "in_house",
+    "role": "both",
+    "markets": [
+      "br"
+    ],
+    "purpose_areas": [
+      "autonomous_vehicles"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "fully_automated",
+    "significant_effects": "yes",
+    "human_oversight": "monitoring_only",
+    "data_categories": [
+      "proxies",
+      "children",
+      "location"
+    ],
+    "deployment_stage": "pilot",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

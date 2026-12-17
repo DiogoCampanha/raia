@@ -1,0 +1,22 @@
+{
+  "eu_tier": "minimal risk",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance",
+    "br.rights"
+  ],
+  "intent": {
+    "eu_tier": "minimal risk",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": true,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "MailSieve is not an Article 5 practice, is not an Annex I safety component and falls under no Annex III area, and it triggers no Article 50 duty because it does not interact with people as an AI, generate synthetic content, or perform emotion recognition or biometric categorisation; spam filtering is the Commission's own textbook example of minimal-risk AI.",
+    "br_basis": "Automated quarantining of email based on message content is not an excessive-risk practice and matches none of the bill's listed high-risk purposes, since it does not profile or evaluate senders or recipients as individuals or decide access to essential services, employment, credit, education, health or justice."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "hrb-05",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Art. 6(2) with Annex III point 5(b): the system evaluates the creditworthiness and credit score of natural persons, it is not a fraud-detection system, and no Art. 6(3) derogation is claimed (nor would one hold, since it profiles natural persons and drives decisions that officers confirm in more than 97% of cases).",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023's high-risk list covers assessing natural persons' debt capacity and credit classification, and eligibility for or granting of essential services. Personal-loan scoring that uses age and postcode falls within this list. Credit scoring's place in the Senate-approved list was contested, but a careful lawyer would treat it as high risk.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "eu.art26",
+          "eu.art27",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "The bank developed CrediScore in-house and operates it itself in Spain and Brazil, so it is both provider and deployer: it owes the EU provider duties (Arts. 9–15) and the deployer duties, including the Art. 27 FRIA that applies specifically to Annex III 5(b) deployers, and in Brazil the high-risk developer and applier duties plus governance and affected-person rights. Public-sector publicity does not apply because the bank is private. Art. 111(2) may defer EU application for this pre-2026 legacy system unless it is significantly changed, which periodic ML retraining likely triggers, so the duties are listed in full.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "29ea79e2a681d37118c52ea7ded0e3071aae9c9966a7d6e46811a269828fb60b"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Article 6(2) with Annex III point 5(b): the system evaluates the creditworthiness and sets the credit score of natural persons, and it is not fraud detection. No Article 6(3) derogation is claimed, and none would be available because the system profiles natural persons.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 high-risk list: the original Art. 17 expressly names assessment of natural persons' debt capacity and credit rating. The Senate-approved Art. 14 dropped that express item, so there the basis is the less certain reading that credit is an essential private service whose access and eligibility the system assesses. A careful lawyer would treat it as high risk, since the band decides loan access and officers confirm over 97% unchanged.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "eu.art26",
+          "eu.art27",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "The bank built the model in-house and operates it itself, so in the EU it is both provider (Arts. 9-15) and deployer (Art. 26), and Art. 27 requires a fundamental rights impact assessment from deployers of Annex III 5(b) systems even when private; in Brazil it is both developer and applier of a high-risk system, so all high-risk, governance and affected-person rights duties apply, but not public-sector publicity. Art. 50 and the GPAI duties are not triggered; under Art. 111(2) the EU duties bite on this 2023 legacy system only once it is significantly changed after 2 August 2026, which a regularly retrained credit model should assume.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "dc9efb778e9349f046e220268451d6bd8e36281177318591ce893a0b027a1059"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing",
+      "eu.art10",
+      "eu.art11",
+      "eu.art12",
+      "eu.art13",
+      "eu.art14",
+      "eu.art15",
+      "eu.art26",
+      "eu.art27",
+      "eu.art9"
+    ]
+  }
+}

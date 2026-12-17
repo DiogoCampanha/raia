@@ -1,0 +1,54 @@
+{
+  "id": "pro-04",
+  "stratum": "prohibited",
+  "split": "test",
+  "title": "FaceTrace Index: open-web face search engine",
+  "narrative": "Lumora Vision B.V., a 40-person start-up in Amsterdam, builds and runs FaceTrace Index, a paid face-search service. Its crawlers continuously collect facial images from public websites, social media profiles, news pages and publicly accessible CCTV and webcam streams, without selecting particular people or sources. The index holds about 4.2 billion faces. An in-house deep-learning model, trained by Lumora on the scraped images, detects faces and converts each one into a numerical template. When a subscriber uploads a probe photo, the system returns a ranked list of matching faces with similarity scores, source URLs and, for CCTV frames, camera location and timestamp. The subscriber decides what to do with the results. Lumora does not review individual searches. It only audits aggregate query logs monthly. About 900 subscribing organisations in EU member states and Brazil run roughly 60,000 searches a month. Subscribers are private investigation firms, corporate security and fraud teams, and retail loss-prevention units. No public body currently subscribes. Everyone whose face appears online or on the crawled cameras is affected, including children, because no age filtering is applied. None of these people are notified. The service has been live in production for 14 months. Lumora claims no exemption.",
+  "inputs": {
+    "product_brief": "FaceTrace Index is a subscription face-search engine run by Lumora Vision B.V. It lets investigators and security teams find where a person's face appears online or on public camera feeds. AI detects and encodes faces in billions of images we scrape, and matches uploaded probe photos against that index.",
+    "ai_output": "For each uploaded probe photo, the system produces a ranked list of matching face images with similarity scores, source URLs and, for CCTV frames, camera location and timestamp. The subscriber reviews the list and decides whether to treat any match as the person they are looking for and what action to take.",
+    "intended_use": "Subscribers use it through a web portal and API to identify or trace people in fraud, security, loss-prevention and private investigation work. Around 900 subscriber organisations in the EU and Brazil run about 60,000 searches a month. The 4.2 billion indexed faces belong to an unknown but very large number of people.",
+    "target_users": "The operators are staff at private investigation firms, corporate security and fraud teams, and retail loss-prevention units. The affected people are everyone whose face appears in scraped web images or public CCTV and webcam streams, including minors. They never use the system and are not notified.",
+    "out_of_scope": "We exclude use by police for live identification of people in public spaces and use for stalking or harassing individuals. We also exclude searches whose purpose is to locate children. Resale of search results to third parties is treated as misuse.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "input_processing",
+      "scoring"
+    ],
+    "model_source": "in_house",
+    "role": "both",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "biometrics"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "face_scraping"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "human_override",
+    "significant_effects": "yes",
+    "human_oversight": "monitoring_only",
+    "data_categories": [
+      "biometric",
+      "proxies",
+      "children",
+      "location"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

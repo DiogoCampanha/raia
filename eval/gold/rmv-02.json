@@ -1,0 +1,30 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing",
+    "eu.art26",
+    "eu.art27"
+  ],
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Annex III point 5(b) via Article 6(2): an AI system used to evaluate the creditworthiness of natural persons or establish their credit score is high-risk (it is not fraud detection), and no Article 6(3) derogation is claimed or available because the system profiles applicants and materially shapes loan decisions, with officers accepting about 97% of recommendations.",
+    "br_basis": "PL 2338/2023 lists AI used to assess the debt capacity of natural persons or establish their credit classification as high risk (Art. 17 of the bill as introduced; it is arguably also covered by access to essential private services). Caveat: amendments during Senate passage reportedly narrowed this item, so the current text should be checked before relying on this tier."
+  }
+}

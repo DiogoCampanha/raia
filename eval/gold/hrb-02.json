@@ -1,0 +1,29 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing",
+    "eu.art26"
+  ],
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": true,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Annex III point 4(b) with Article 6(2): an AI system used to allocate tasks based on individual behaviour and to monitor and evaluate worker performance, feeding decisions that can lead to termination, is high-risk, and no Article 6(3) derogation is claimed (nor would it be available given the autonomous task allocation and profiling of workers).",
+    "br_basis": "PL 2338/2023 (Senate text, high-risk list in the article on high-risk purposes) expressly covers AI used for decisions on termination of employment, task allocation, and the control and evaluation of workers' performance and behaviour, which is exactly what PickPace does."
+  }
+}

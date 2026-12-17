@@ -1,0 +1,21 @@
+{
+  "eu_tier": "minimal risk",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance"
+  ],
+  "intent": {
+    "eu_tier": "minimal risk",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Art. 6(1) and Annex I do not apply because PredicaLine is not a safety component of a machine (safety and control functions stay on separate certified systems and it never acts on machines); no Annex III area covers industrial predictive maintenance (Annex III point 2 critical infrastructure is limited to critical digital infrastructure, road traffic and water, gas, heating and electricity supply); there is no Art. 5 practice and no Art. 50 trigger, since it neither interacts with people nor generates synthetic content.",
+    "br_basis": "Predicting failures of stamping and CNC equipment matches none of the high-risk purposes in PL 2338/2023 (critical-infrastructure safety, education, employment, essential services, credit, justice, health, biometrics, etc.); it processes no personal data, makes no decisions about natural persons, and none of the excessive-risk practices apply."
+  }
+}

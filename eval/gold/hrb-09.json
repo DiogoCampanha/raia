@@ -1,0 +1,35 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing",
+    "eu.art10",
+    "eu.art11",
+    "eu.art12",
+    "eu.art13",
+    "eu.art14",
+    "eu.art15",
+    "eu.art9"
+  ],
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Annex III point 6(c) with Art. 6(2): the system is intended for use by law enforcement authorities to evaluate the reliability of evidence during criminal investigation or prosecution, and Kestrel claims no Art. 6(3) derogation, which in any case would not fit because the scores materially influence what evidence reaches prosecutors.",
+    "br_basis": "PL 2338/2023 (Senate text) high-risk list, criminal investigation and public security: AI used by competent authorities to assess the reliability or credibility of evidence in the investigation or prosecution of offences falls squarely within this purpose."
+  }
+}

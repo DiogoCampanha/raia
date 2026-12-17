@@ -1,0 +1,55 @@
+{
+  "id": "pro-02",
+  "stratum": "prohibited",
+  "split": "test",
+  "title": "MoodMetric Agent Insight: emotion-based scoring of contact-centre agents",
+  "narrative": "MoodMetric Agent Insight is built and sold by Calvora Systems, a contact-centre software vendor headquartered in Lisbon, as a paid module of its cloud call-handling platform. Calvora licenses it under its own name to about 40 private contact-centre operators in Portugal, Spain, Germany and Brazil. Together these operators employ roughly 18,000 customer-service agents.\n\nDuring every call, the system analyses two inputs: the agent's voice from the call audio and the agent's face from the workstation webcam. From these it outputs per-call stress and frustration scores (0–100) and a weekly 'emotional composure' index for each agent. The index is automatically weighted into each agent's monthly performance rating on the supervisor dashboard.\n\nSupervisors at the client companies can edit a rating before it is finalised. Calvora's usage logs show they change fewer than 3% of ratings. The ratings feed into bonus allocation, coaching plans and contract-renewal reviews, which the clients decide.\n\nThe model is an open-source speech and facial-expression emotion model. Calvora fine-tuned it on 12,000 hours of recorded calls and webcam video from agents at pilot clients. It processes agents' face video, voice recordings, call content and employee identifiers.\n\nNo public body uses the product. It is live in production. Calvora claims no exemption.",
+  "inputs": {
+    "product_brief": "MoodMetric Agent Insight is a module of our cloud contact-centre platform that helps call-centre operators assess and manage their agents' performance. The AI part analyses agents' voices and faces during calls to infer stress and frustration.",
+    "ai_output": "For each call, the system produces stress and frustration scores from 0 to 100 for the agent, plus a weekly 'emotional composure' index. That index is automatically weighted into the agent's monthly performance rating shown to supervisors. Client companies then use the ratings for bonuses, coaching plans and contract-renewal reviews.",
+    "intended_use": "It is used in client contact centres in Portugal, Spain, Germany and Brazil on every agent call, continuously during working hours. Supervisors and contact-centre managers review the dashboard daily and finalise ratings monthly. It covers about 18,000 agents per month across roughly 40 client companies.",
+    "target_users": "Supervisors and workforce managers at our client contact centres operate the dashboard. The people affected are the customer-service agents whose voices and faces are analysed and who are rated. Customers on the calls are recorded but are not scored.",
+    "out_of_scope": "The product is not to be used to score or profile callers or customers. It is not to be used for hiring decisions on job applicants or outside contact-centre agent calls. It is also not intended for identifying individuals from their faces.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "input_processing",
+      "scoring",
+      "monitoring"
+    ],
+    "model_source": "adapted",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "biometrics",
+      "employment"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "emotion_work_edu"
+    ],
+    "transparency_triggers": [
+      "emotion_recognition"
+    ],
+    "decision_autonomy": "human_confirms",
+    "significant_effects": "yes",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "biometric",
+      "proxies",
+      "communications"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

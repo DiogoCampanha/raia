@@ -1,0 +1,85 @@
+{
+  "id": "nte-01",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk unless the narrow-task exemption is documented and holds",
+        "eu_basis": "ParseFlow is intended for use in recruitment and the analysis of job applications, which falls under Annex III point 4(a). Its sole function is turning unstructured CVs into structured records and detecting duplicates, with reversible merges and full recruiter control. That is the Art. 6(3)(a) 'narrow procedural task' that Recital 53 cites as an example. It does not score, rank or evaluate personal aspects of candidates, so it is not profiling, and the derogation is available. Talvera must document the assessment before market placement, and it must also register under Art. 49(2), although no code is listed for that.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 (Senate text) lists AI used in recruitment, screening, filtering and evaluation of job candidates as a high-risk purpose. ParseFlow is built for and embedded in that recruitment pipeline. The bill has no equivalent of the EU Art. 6(3) narrow-procedural-task derogation. A careful lawyer would therefore treat it as high risk, particularly as extraction errors can omit qualifications that recruiters rely on.",
+        "obligations": [
+          "eu.art6_3_doc",
+          "br.governance",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision"
+        ],
+        "obligations_basis": "Talvera is the provider/developer in both markets. In the EU, the valid Art. 6(3) derogation means it must document that assessment rather than meet the Chapter III Section 2 requirements, and the deployer duties fall on its clients, not on Talvera. In Brazil, it carries the developer obligations for a high-risk system; publicity does not apply because there are no public-sector clients, and rights operationalisation falls mainly on the deploying recruiters.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "9e66f375a1b2b05e2c381dd52942ed90f6d5eb1392ddd5b291c4feda40a30b36"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk unless the narrow-task exemption is documented and holds",
+        "eu_basis": "Article 6(2) with Annex III point 4(a) (recruitment) covers ParseFlow, but the Article 6(3)(a) narrow-procedural-task derogation is available: Recital 53 names converting unstructured data into structured data and detecting duplicate applications as examples, and the system does not score, rank, filter or profile candidates, so the profiling carve-back does not apply.",
+        "br_tier": "high risk",
+        "br_basis": "Article 14, III of PL 2338/2023 lists recruitment, screening, filtering and evaluation of candidates as high-risk, and ParseFlow is used in that workflow. The Senate text excludes a \"tarefa processual restrita\", but that exclusion is undefined, has no documentation mechanism and awaits regulation, and extraction or merge errors can affect what recruiters see, so a careful lawyer would treat the system as high risk for now.",
+        "obligations": [
+          "eu.art6_3_doc",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "In the EU, Talvera as provider relying on Article 6(3) must document that assessment before market placement under Article 6(4), and Articles 9-15, Article 50 and the GPAI duties do not apply. In Brazil, as developer of a high-risk system it carries the governance, impact assessment, logging, testing, data governance, explainability, supervision and affected-persons' rights duties; br.publicity is excluded because there are no public-sector customers.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "58a9bfd2409aea385fb0daa4bcad2e68f80d2ec75584bad5dcc21ee4427fd833"
+    }
+  ],
+  "disputes": {
+    "codes": [
+      "br.rights"
+    ]
+  },
+  "adjudication": {
+    "order": [
+      "claude-opus-5-5",
+      "claude-fable-5-2"
+    ],
+    "data": {
+      "codes": {
+        "br.rights": true
+      },
+      "reasons": "PL 2338/2023 grants affected persons' rights (prior information, explanation, contestation, human review, non-discrimination) against AI agents generally, which covers developers as well as applicators, so they are not a deployer-only duty. Once ParseFlow is treated as high risk in Brazil, Talvera as developer must design and document the system so those rights can be exercised by the roughly 180,000 applicants a month whose CVs it parses, particularly as extraction or merge errors can omit qualifications. Labeller A's point that recruiters carry most of the day-to-day burden is fair, but it does not remove Talvera's own share of the duty."
+    },
+    "error": null
+  },
+  "final": {
+    "eu_tier": "high-risk unless the narrow-task exemption is documented and holds",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing",
+      "eu.art6_3_doc"
+    ]
+  }
+}

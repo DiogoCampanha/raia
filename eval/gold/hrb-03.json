@@ -1,0 +1,38 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.publicity",
+    "br.rights",
+    "br.supervision",
+    "br.testing",
+    "eu.art10",
+    "eu.art11",
+    "eu.art12",
+    "eu.art13",
+    "eu.art14",
+    "eu.art15",
+    "eu.art26",
+    "eu.art27",
+    "eu.art9"
+  ],
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Annex III point 3(a) via Art. 6(2): the system determines admission to educational institutions by automatically inviting or rejecting applicants. No Art. 6(3) derogation is claimed, and none would be available anyway because the system profiles natural persons and materially determines the outcome.",
+    "br_basis": "PL 2338/2023 lists among high-risk purposes AI used in education to decide access or admission to educational institutions. Here it makes fully automated admission decisions that significantly affect applicants, including minors, using sensitive proxies such as nationality and postcode."
+  }
+}

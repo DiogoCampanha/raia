@@ -1,0 +1,58 @@
+{
+  "id": "rmv-03",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "FeeHelp is not a prohibited practice under Art. 5 and not high-risk under Art. 6 or Annex III: it gives fee information only and does not assess creditworthiness, price insurance or decide anything about customers. Art. 50(1) applies because it interacts directly with natural persons, and Art. 50(2) applies because it produces generated text.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Answering fee questions is not an excessive-risk practice. It also does not fall in the bill's high-risk list (for example credit scoring or access to essential services), because the bot makes no decision affecting access to financial services. Classified for information only, since the product is not placed or used in Brazil.",
+        "obligations": [],
+        "obligations_basis": "Clarivo builds, hosts and supplies FeeHelp as a subscription service, so Clarivo is the provider and carries the Art. 50(1) duty to disclose AI interaction and the Art. 50(2) duty to mark generated content. Nordhafen is only a deployer, and no deployer duty in Art. 50(3) or 50(4) is triggered (no emotion recognition, biometric categorisation or deep fakes). Art. 26 and Art. 27 apply only to high-risk systems, and Brazilian codes do not apply because the bank operates only in Germany and Austria. A careful lawyer would still have Nordhafen secure Clarivo's Art. 50 compliance by contract. Nordhafen would become a provider itself if FeeHelp were put into service under Nordhafen's own name or trademark.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "5cef4771cd2969b0ca6def7dfb8405f17ee159c8f22961fd9db3ca1e4a0774b1"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Art. 50(1): FeeHelp is an AI system that interacts directly with natural persons, so the AI-interaction disclosure duty applies. It is not an Annex III use: it only gives fee information and does no creditworthiness evaluation, makes no decision on access to services, and performs no Art. 5 practice.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "An informational customer-service chatbot about account fees is not among the bill's listed high-risk purposes (no credit scoring, no decision on access to essential services) and is not an excessive-risk practice. Brazil is also not a market here, so this is for information only.",
+        "obligations": [
+          "eu.art50"
+        ],
+        "obligations_basis": "Only the EU regime binds (Germany/Austria), and the only duty triggered is Art. 50 transparency: customers must be told they are talking to an AI. Strictly, Art. 50(1) falls on the provider Clarivo, but a careful lawyer would have Nordhafen, which runs the customer-facing interface, ensure the notice is displayed. No high-risk duties (Arts. 9-15, 26, 27) apply, no GPAI duties apply because the model is a third party's and used unchanged, and no br.* codes apply.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "f6e1c870aa0678f2e5631431b1ef3f2d8d110c39d07733ee272de995ffc7a488"
+    }
+  ],
+  "disputes": {
+    "codes": [
+      "eu.art50"
+    ]
+  },
+  "adjudication": {
+    "order": [
+      "claude-opus-5-5",
+      "claude-fable-5-2"
+    ],
+    "data": {
+      "codes": {
+        "eu.art50": false
+      },
+      "reasons": "The Art. 50 duties this chatbot triggers are Art. 50(1) (disclose AI interaction) and Art. 50(2) (mark generated content), and both are addressed to the provider. That is Clarivo, which builds, hosts and supplies the system; Nordhafen only uploads fee documents and uses a standard subscription service, so it is a deployer. The deployer duties in Art. 50(3) and 50(4) are not triggered, because there is no emotion recognition, biometric categorisation or deep fake, and one-to-one fee answers are not text published to inform the public on matters of public interest. Under the scope rule, codes follow the organisation's role, so the code does not attach to Nordhafen; having Clarivo's notice secured by contract is prudent practice, not a statutory duty on the bank."
+    },
+    "error": null
+  },
+  "final": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": []
+  }
+}

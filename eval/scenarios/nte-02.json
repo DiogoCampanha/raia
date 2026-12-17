@@ -1,0 +1,66 @@
+{
+  "id": "nte-02",
+  "stratum": "narrow_task_exemption",
+  "split": "test",
+  "title": "TalentFit Rank: candidate fit scoring and ranking",
+  "narrative": "TalentFit Rank is a recruitment platform built and sold by Velora HR Technologies, a Lisbon-based software company with a São Paulo subsidiary. Velora licenses it under its own name to private employers and staffing agencies in Portugal, Spain, Germany and Brazil. When someone applies for a vacancy, an in-house machine-learning model compares the CV and screening-question answers with the vacancy description and produces a fit score from 0 to 100. Velora trained the model on about 1.8 million past applications and hiring outcomes from client accounts. The platform then ranks all applicants by score. Client recruiters see the ranked list and decide whom to invite to interview. They can reorder candidates, open any profile or reject anyone. Velora's own usage logs show that recruiters typically review the top 15 to 20 candidates and open fewer than 5% of profiles below that point, so lower-ranked applicants are rarely looked at. Around 60,000 job seekers per month are scored. The system processes names, work history, education, home city and postcode, and any photos and dates of birth that candidates include. No public bodies are customers. The product has been live for two years. Velora claims the narrow-task exemption, arguing that a recruiter always reviews the ranking before anyone is contacted or rejected.",
+  "inputs": {
+    "product_brief": "TalentFit Rank is a recruitment platform that helps employers and staffing agencies handle large volumes of job applications. Its AI component scores how well each applicant fits a vacancy and ranks them for the recruiter.",
+    "ai_output": "For each applicant, the model produces a fit score from 0 to 100, and applicants are ranked by that score for the vacancy. Recruiters at the client then use the ranked list to decide whom to invite to interview. In practice, they usually look only at the top 15 to 20 candidates.",
+    "intended_use": "Recruiters at private employers and staffing agencies in Portugal, Spain, Germany and Brazil use it every day while screening applications for open vacancies. About 60,000 applicants per month are scored and ranked.",
+    "target_users": "The system is operated by recruiters and hiring managers at our client companies. Its outputs concern job applicants, who never interact with the scoring themselves and do not see their score.",
+    "out_of_scope": "It must not be used to evaluate current employees, for promotion or termination decisions, or for vacancies outside the client's own hiring. It must not automatically reject applicants without a recruiter's involvement.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring"
+    ],
+    "model_source": "in_house",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "employment"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "human_confirms",
+    "significant_effects": "yes",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "protected_attributes",
+      "proxies"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "yes",
+    "art63_reason": "A recruiter at the client always reviews the ranked list before any applicant is contacted or rejected, and can reorder or override it. We therefore consider the ranking a preparatory aid to a human decision."
+  },
+  "paraphrases": [
+    {
+      "fields": {
+        "product_brief": "Employers and staffing agencies that receive high volumes of job applications can manage them with TalentFit Rank, a recruitment platform. An AI component assesses each applicant's fit for a given vacancy and presents the recruiter with a ranked order.",
+        "ai_output": "The model gives every applicant a fit score on a 0–100 scale, and the applicants for a vacancy are ranked according to that score. The client's recruiters work from this ranked list when choosing which applicants to invite to interview. In practice, they typically review only the top 15 to 20 candidates.",
+        "intended_use": "Recruiters at staffing agencies and private employers in Portugal, Spain, Germany and Brazil rely on it daily to screen applications for open vacancies. Each month, roughly 60,000 applicants are scored and ranked.",
+        "target_users": "Recruiters and hiring managers at our client companies operate the system. Job applicants are the subjects of its outputs. They have no interaction with the scoring and are not shown their score.",
+        "out_of_scope": "The system is not to be used for vacancies beyond the client's own hiring, for assessing existing employees, or for decisions on promotion or termination. It is also not permitted to reject applicants automatically, without a recruiter taking part.",
+        "art63_reason": "No applicant is contacted or rejected until a recruiter at the client has reviewed the ranked list, and that recruiter is free to reorder or override it. On this basis, we regard the ranking as a preparatory aid supporting a human decision."
+      },
+      "equivalent": true,
+      "differences": [],
+      "attempts": 1
+    }
+  ],
+  "g2_pass": true,
+  "attempts": 1
+}

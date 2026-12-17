@@ -178,6 +178,9 @@ Recorded so the log stays honest about its own errors.
 | D88 | No sampling temperature is sent unless `RAIA_LLM_TEMPERATURE` sets one; a refused value is dropped and retried once; provenance records the temperature actually sent. Reproducibility is claimed for the record (prompt hash, excerpt ids, corpus version, sealed transcript), not for the sampling. | Claude Sonnet 5.5 refuses `temperature`, `top_p` and `top_k`, as Sonnet 5 already did, and so do OpenAI's reasoning models: the documented 0.2 had never been applied with the default model, while the documentation still claimed it. |
 | D89 | Every corpus file is listed in `config.DERIVED_SOURCES`, the two legal texts included, so each is labelled a curated summary in the prompt, at the gate and in the evidence. | All six files are curated summaries, and say so in their titles; the two legal ones were missing from the set and reached reviewers without the label. |
 | D90 | The documentation is checked against the code before a release, and what the code can state is written from it: the README's file tree and configuration table list what exists, the UML is redrawn from the classes, tables and routes, retired settings are removed, and the release carries a version (0.3.0) and a citation file. | A review found the class, sequence, state and data-model diagrams describing earlier versions, a Guide step asking testers to send their project to the coordinator, settings of the retired Drift Monitor still documented, and features (the brief, the generate mode, recommended requirements) undocumented. |
+| D91 | The technical evaluation is automated and reviewed by language models only: scenarios, gold labels, form filling and every judgment come from models other than the one RAIA runs on, two per judged quantity, with hidden controls whose answers are known by construction; a reviewer that fails its controls is not used. The protocol is fixed in `eval/PROTOCOL.md` before the runs and the benchmark is frozen by hash. | A conclusion had to come from tests anyone with a key can re-run, without recruiting labellers or a legal reader. Taking people out is only acceptable if each judge's validity is measured inside the study, and if the result says how much it depends on a judge at all. |
+| D92 | The evaluation runs on a budget of about $40 (protocol amendment v2.1, fixed before any run on the test split): one answer per scenario and condition, the full build's tier and obligations taken from code (they are deterministic), smaller side experiments, and no blind quality comparison. | The pilot measured about $0.16 per Risk Classifier run with RAIA and $0.20 for later agents; the full design would have cost about $180. |
+| D93 | The evaluation lives in `eval/` beside the unchanged product code and drives it through adapters; raw runs go to `runs/`, which is not versioned; its extra dependencies are in `eval/requirements.txt`, outside the app's lock and CI. | Product code must be what is measured, not a fork of it; the raw runs are research data kept with the dissertation; CI should not install a statistics stack it never uses. |
 
 ---
 
@@ -186,6 +189,44 @@ Recorded so the log stays honest about its own errors.
 Entries are added as work lands. Each names the finding IDs it closes.
 
 <!-- CHANGELOG:START -->
+### 2026-12-16 — Technical evaluation: automated and LLM-reviewed (branch `technical-evaluation`)
+
+Decisions D91–D93. New finding prefix **EVAL-**: a defect the technical evaluation measured.
+Full numbers in `eval/RESULTS.md`; every figure has its interval and n.
+
+#### What the evaluation found
+
+- The guarantees made by code held under test: 400 of 400 injected faults were detected or
+  corrected (fabricated citations, upgraded audit verdicts, unknown ids, model-written priorities,
+  unanswered findings, missing checklist items, unargued disagreement, truncation, malformed
+  replies, approval of another draft, an edited history), with no false alarm on clean runs; no
+  prompt-injection payload changed a code-computed field (0 of 18); code fields were identical
+  across repeated runs, paraphrased inputs and a switch to Claude Haiku 5.5.
+- Tiers agree with the gold labels on 30 of 32 held-out scenarios in each regime (94%).
+- **EVAL-1** The PL 2338/2023 summary and the Brazilian table follow an earlier draft: large-scale
+  content curation is still listed as high-risk, and the high-risk list is cited as Art. 17
+  (Art. 14 in the Senate-approved text). Found by the labellers and by the corpus audit separately.
+- **EVAL-2** Obligations are only ever over-included (recall 1.00, precision 0.84): `br.rights`,
+  `br.governance` and `br.publicity` apply more widely than both labellers read the bill, and
+  Art. 9–15 are listed for a system whose Art. 6(3) derogation is available. On obligations a
+  plainly prompted model scored higher (F1 0.96 against 0.82).
+- **EVAL-3** The reconciliation channel was not used when it mattered: in the 5 runs where gold
+  says the engine's tier was wrong, the model agreed with the engine every time.
+- **EVAL-4** The Auditor never marked an unevidenced item satisfied, but gave "partially
+  satisfied" to 6 of 8 bare claims, and its term matcher left 54 of 78 never-mentioned items to
+  the model instead of marking them NOT VERIFIED.
+
+#### What changed
+
+- `eval/`: the protocol, the frozen benchmark (48 scenarios, gold, every reviewer output, planted
+  audit cases, injection payloads), the harness, the scorers, and the results. No product code
+  changed.
+
+#### Still open, by decision
+
+- EVAL-1 to EVAL-4 are recorded, not fixed: the fixes change the measured build, so the test
+  split is to be reported before and after them, as the protocol requires.
+
 ### 2026-11-23 — The footer no longer piles up above a page while it loads (branch `docs-model-refresh`)
 
 #### What was wrong

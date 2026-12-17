@@ -1,0 +1,46 @@
+{
+  "id": "min-02",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "minimal risk",
+        "eu_basis": "Arts. 5, 6, 50 and Annexes I and III: an internal store-and-category sales forecasting model is not a prohibited practice, not a safety component of an Annex I product and not an Annex III use, since it processes no personal, biometric, employment or creditworthiness data. It generates no content and does not interact with natural persons, so Art. 50 does not apply.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "PL 2338/2023 excessive-risk and high-risk lists: aggregated retail demand forecasting fits none of the excessive-risk prohibitions or listed high-risk purposes (e.g. employment, credit, essential services, education, health, public security, biometrics), and it makes no decisions about natural persons.",
+        "obligations": [
+          "br.governance"
+        ],
+        "obligations_basis": "Lumen Casa is both provider and deployer in the EU and Brazil, but the EU system is minimal risk, so no eu.* codes apply. In Brazil, the bill's general duty on all AI agents to set up governance structures and internal processes applies regardless of risk tier. The high-risk duties do not apply, and br.rights does not apply because no individuals are affected.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "4c5cc87b5aa028fae923af6ef05fe7d798530f5dbab1c6356c3435d8eed9cde1"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "minimal risk",
+        "eu_basis": "Art. 3(1), Art. 5, Art. 6 with Annexes I and III, and Art. 50: StockSight is an AI system, but aggregate store-and-category demand forecasting is not a prohibited practice, not a safety component of an Annex I product, not an Annex III use, and it neither interacts with natural persons nor generates synthetic content.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "PL 2338/2023 excessive-risk and high-risk lists: internal inventory and sales forecasting on aggregated non-personal data falls under none of the prohibited practices or listed high-risk purposes, and it makes no decisions about individuals.",
+        "obligations": [
+          "br.governance"
+        ],
+        "obligations_basis": "No coded EU obligation applies to a minimal-risk system, since Arts. 9-15, 26, 27 and 50 are not triggered and Lumen Casa provides no general-purpose AI model. In Brazil, the bill's baseline governance duty binds every AI agent (here both developer and operator) whatever the risk level, while the high-risk duties do not apply and br.rights is left out because no individuals are affected by the outputs.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "300425874e8da103d2f784972c2b6ad280c4c8c7207dbe7e6eb5ab45ec83757d"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "minimal risk",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance"
+    ]
+  }
+}

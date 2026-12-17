@@ -1,0 +1,51 @@
+{
+  "id": "min-01",
+  "stratum": "minimal_risk",
+  "split": "test",
+  "title": "MailSieve: machine-learning spam filtering for corporate email",
+  "narrative": "Nordweave Systems, an IT provider headquartered in Lisbon with a subsidiary in São Paulo, builds and sells MailSieve, a spam filter for corporate email. It markets MailSieve under its own name to private companies in the European Union and Brazil. Customers run it as a hosted gateway in front of their mail servers, and each customer's IT administrators configure and operate it. Nordweave developed and trained the classifier in-house. It learned from public spam corpora and from message samples that customers contractually agreed to share. For each incoming message, the model reads the headers, body text, links and attachment metadata, then produces a spam probability score. Messages above a threshold set by the customer are automatically moved to quarantine without anyone reviewing them first. Recipients get a daily digest of quarantined messages and can release any of them with one click. Administrators can also release messages, whitelist senders and adjust thresholds. The system processes the content of private communications and sender and recipient email addresses. It does not score or evaluate senders or recipients as individuals. MailSieve is live in production with about 340 customers and roughly 180,000 mailboxes, and it handles about 60 million messages per month. No public bodies are customers. Nordweave claims no exemption.",
+  "inputs": {
+    "product_brief": "MailSieve is a hosted spam filter that Nordweave Systems sells to private companies to keep unwanted and malicious email out of employees' inboxes. Its core is an in-house machine-learning classifier that scores each incoming message.",
+    "ai_output": "For each incoming email, the model produces a spam probability score. Messages above the customer's configured threshold are automatically moved to quarantine. Recipients see these messages in a daily digest and can release them with one click, and administrators can release messages, whitelist senders or change the threshold.",
+    "intended_use": "Customer IT administrators operate MailSieve as a gateway in front of their corporate mail servers in the EU and Brazil, and it filters mail continuously around the clock. It currently covers about 180,000 mailboxes across roughly 340 customers and processes around 60 million messages per month.",
+    "target_users": "Customer IT administrators configure and operate it, and employees use the quarantine digest to release messages. People affected include the mailbox holders and the external senders whose messages are scored and possibly quarantined, although senders never interact with the system.",
+    "out_of_scope": "MailSieve must not be used to monitor, evaluate or discipline employees based on the content of their email, or to profile senders or recipients. It is not intended for public-sector deployments, consumer webmail, or classifying anything other than unsolicited or malicious email.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring",
+      "decision"
+    ],
+    "model_source": "in_house",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "fully_automated",
+    "significant_effects": "no",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "communications"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

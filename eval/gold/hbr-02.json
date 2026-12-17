@@ -1,0 +1,35 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing",
+    "eu.art10",
+    "eu.art11",
+    "eu.art12",
+    "eu.art13",
+    "eu.art14",
+    "eu.art15",
+    "eu.art9"
+  ],
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": true,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Art. 6(1) with Annex I Section A (Regulation (EU) 2017/745 MDR): the AI software is itself a class IIa medical device that requires third-party notified-body conformity assessment, so it is high-risk regardless of Annex III or any Art. 6(3) derogation (none claimed, and Art. 6(3) does not apply to the Art. 6(1) route).",
+    "br_basis": "PL 2338/2023 (Senate text) high-risk list (Art. 14) covers health applications that assist medical diagnosis where there is relevant risk to physical or mental integrity, and a missed or wrong melanoma suggestion carries such risk even with clinician review."
+  }
+}

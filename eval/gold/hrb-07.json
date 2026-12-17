@@ -1,0 +1,34 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.supervision",
+    "br.testing",
+    "eu.art10",
+    "eu.art11",
+    "eu.art12",
+    "eu.art13",
+    "eu.art14",
+    "eu.art15",
+    "eu.art9"
+  ],
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Annex III point 7(b) and (c), via Article 6(2), cover systems used by competent public authorities to assess the security risk of persons seeking entry and to examine visa and residence-permit applications; Sentinel claims no Article 6(3) derogation, and the derogation would be unavailable anyway because the system profiles natural persons.",
+    "br_basis": "PL 2338/2023 (Senate text, Art. 14) lists AI used in migration management and border control to assess a person's entry into national territory as a high-risk purpose, and the system is used by Brazil's federal police for visa screening."
+  }
+}

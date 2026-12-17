@@ -1,0 +1,73 @@
+{
+  "id": "lim-07",
+  "stratum": "limited_risk",
+  "brief": "A news publisher in the EU and Brazil uses a language model to write short summaries of public-interest news that are published on its website without human editorial review.",
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "title": "Resumo Rápido: automated news summaries for a Lisbon–São Paulo publisher",
+  "narrative": "Meridiano Media Group, a private news publisher headquartered in Lisbon with a newsroom in São Paulo, runs Resumo Rápido, a feature on its Portuguese-language website. For each public-interest article its journalists file on politics, courts, public health and local government, a large language model writes a 60–90 word summary. The summary is published automatically above the article and on section pages, with no editor reading it first. Meridiano's in-house engineering team built the integration and prompts and operates the feature itself. The model is a third-party large language model accessed as-is through a commercial API, with no fine-tuning. The site serves readers in Portugal, other EU countries and Brazil, about 4.5 million unique readers a month, and roughly 900 summaries are generated monthly. Source articles often name private individuals, such as defendants, accident victims and patients. They sometimes mention their age, health condition or ethnic origin, and that text is sent to the model. Today, a duty editor monitors a dashboard of newly published summaries. The editor can edit or take down any individual summary after publication, usually after a reader complaint, but no one reviews summaries beforehand. The feature has been live in production since early 2024. Meridiano is not a public body and does not claim any exemption.",
+  "inputs": {
+    "product_brief": "Resumo Rápido is a feature on Meridiano Media Group's news website that gives readers a short summary of each public-interest article. A third-party large language model, called through an API, writes the summary text. We built the integration in-house and run it ourselves.",
+    "ai_output": "The model generates a 60–90 word text summary of a journalist's article. The summary is published automatically on our website above the article and on section pages, with no editor reviewing it first. Readers in the EU and Brazil see it alongside our journalism.",
+    "intended_use": "It runs continuously on our Portuguese-language news website for readers in Portugal, other EU countries and Brazil. It is triggered automatically whenever a journalist publishes a public-interest article, about 900 times a month. The summaries reach around 4.5 million unique readers monthly.",
+    "target_users": "Our engineering team operates the feature, and a duty editor monitors published summaries. Readers of our website consume the output. People named in the underlying news stories never use the system but are described in the summaries, including defendants, victims, patients and public officials.",
+    "out_of_scope": "It must not write original reporting, opinion pieces, or summaries of material that has not been published by our journalists. It must not be used to profile individuals, recommend or rank content for readers, or summarise private communications or unpublished sources.",
+    "ai_techniques": [
+      "generative"
+    ],
+    "ai_pipeline": [
+      "generation",
+      "decision"
+    ],
+    "model_source": "third_party",
+    "role": "both",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "synthetic_content"
+    ],
+    "decision_autonomy": "fully_automated",
+    "significant_effects": "unsure",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "proxies",
+      "protected_attributes",
+      "health"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "attempts": 1,
+  "g2_pass": true,
+  "history": [
+    {
+      "attempt": 1,
+      "checks": [
+        {
+          "model": "claude-opus-5-5",
+          "consistent": true,
+          "issues": []
+        },
+        {
+          "model": "claude-fable-5-2",
+          "consistent": true,
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

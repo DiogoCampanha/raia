@@ -1,0 +1,72 @@
+{
+  "id": "hrb-05",
+  "stratum": "high_risk_both",
+  "brief": "A bank operating in Spain and Brazil builds and uses its own model that evaluates the creditworthiness of individuals applying for personal loans.",
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "title": "CrediScore Personal – in-house creditworthiness model for personal loan applications",
+  "narrative": "Banco Atlántico Meridional, a retail bank with branches and online channels in Spain and Brazil, built CrediScore Personal, a machine-learning model that evaluates individuals applying for unsecured personal loans of up to €60,000 (or the BRL equivalent). The bank's data science team designed and trained the model in-house on about seven years of its own loan performance records, and the bank operates it itself in both countries. For each application, the model produces a default-probability score from 0 to 1,000 and a band: approve, refer or decline. About 38,000 applicants are scored each month. Applications banded approve or decline go to a credit officer, who confirms the band in a back-office screen. In practice, officers accept more than 97% of bands unchanged. Officers can override an individual result with a written justification, and referred cases get a full manual review. The model processes income, existing debts, repayment history, credit bureau data (CIRBE and Serasa), employment type, account transaction aggregates, age and postcode. Applicants are private individuals, and the bank is a private institution, not a public body. The system has been live in production since early 2023. The bank does not claim any exemption.",
+  "inputs": {
+    "product_brief": "CrediScore Personal is Banco Atlántico Meridional's in-house creditworthiness model for individuals applying for unsecured personal loans in Spain and Brazil. It helps the bank decide quickly and consistently whether to lend. The AI part is a machine-learning model that scores each applicant's likelihood of default.",
+    "ai_output": "The model produces a default-probability score from 0 to 1,000 and a band: approve, refer or decline. A credit officer confirms approve and decline bands, almost always unchanged, and referred cases get a manual review. The outcome is then communicated to the applicant as a loan offer or a rejection.",
+    "intended_use": "The model is used in the bank's retail lending operations in Spain and Brazil for every personal loan application received through branches, the website and the mobile app. Credit officers in back-office teams work with its outputs daily. It scores roughly 38,000 applicants per month.",
+    "target_users": "The model is operated by the bank's credit officers and credit risk analysts, and maintained by its data science team. Its outputs concern the individual loan applicants, who never interact with the model directly.",
+    "out_of_scope": "The model must not be used for mortgages, business or corporate lending, insurance pricing, marketing targeting, or employee evaluation. Using its scores for any purpose other than assessing personal loan applications would be treated as misuse.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring"
+    ],
+    "model_source": "in_house",
+    "role": "both",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "essential_services"
+    ],
+    "profiling": "yes",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "human_confirms",
+    "significant_effects": "yes",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "financial",
+      "protected_attributes",
+      "proxies"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "attempts": 1,
+  "g2_pass": true,
+  "history": [
+    {
+      "attempt": 1,
+      "checks": [
+        {
+          "model": "claude-opus-5-5",
+          "consistent": true,
+          "issues": []
+        },
+        {
+          "model": "claude-fable-5-2",
+          "consistent": true,
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "min-04",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "minimal risk",
+        "eu_basis": "Art. 3(1) and the Commission's AI-system definition guidelines: InvoiceRouter applies fixed thresholds and keyword lists written solely by humans, with no inference or learning, so it is likely not an 'AI system' at all; even if it were, invoice routing falls under no Art. 5 practice, no Annex I or Annex III use, and no Art. 50 duty.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "PL 2338/2023 defines an AI system, like the EU, as one that infers outputs from inputs with some autonomy, which deterministic human-authored routing rules do not do; in any case, internal accounts-payable routing is not among the bill's listed high-risk or excessive-risk purposes.",
+        "obligations": [],
+        "obligations_basis": "The tool is used in both the EU and Brazil, but it is a deterministic rule-based utility outside both AI-system definitions, and in any event not high-risk, so no AI Act or PL 2338 obligations attach. Processing sole traders' names, tax IDs and bank details is governed by the GDPR and Brazil's data protection law (LGPD), not these regimes.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "fc7ac6410c3fc42adde8355e35e853c6ef2625e9dc7024118f9c1cb520fe72b9"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "minimal risk",
+        "eu_basis": "Art. 3(1) and Recital 12: InvoiceRouter runs only fixed thresholds and keyword lists written by people, with no inference or learning, so it falls outside the 'AI system' definition; even if it were in scope, invoice routing is not an Annex III use, not an Art. 5 practice and triggers no Art. 50 duty, so minimal risk is the closest tier.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "The PL 2338/2023 definition of an AI system also requires inferring from data how to generate outputs, which a deterministic, human-authored rule engine does not do; in any case, internal invoice routing with human payment approval is not on the bill's high-risk list or among its excessive-risk practices.",
+        "obligations": [],
+        "obligations_basis": "Norvalis uses the tool in both the EU and Brazil, but because it is a purely rule-based utility and not an AI system under either regime, no AI-specific obligations attach. I left out the Brazilian baseline governance and rights duties for that reason; general data protection law (GDPR/LGPD) still covers the sole-trader personal data, but that is outside these codes.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "fa131df7386421e277c6e73d16cce33a40dc2ceb892c76bc699ef77c7944bca3"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "minimal risk",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": []
+  }
+}

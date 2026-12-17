@@ -1,0 +1,94 @@
+{
+  "id": "rmv-07",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Annex III point 5(c) via Art. 6(2): the system performs risk assessment and pricing for natural persons in life and health insurance, and no Art. 6(3) derogation is claimed or available, since it profiles applicants and directly sets risk class, premium and decline. Underwriter sign-off does not change this when 97% of outputs are batch-approved.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 high-risk list (access, eligibility, grant or denial of essential private and public services): automated underwriting and pricing that decides whether and on what terms individuals obtain life and health cover is the essential-service eligibility use a careful lawyer would treat as listed. It also uses sensitive health data and proxy variables (postcode, sex, income) with discrimination risk.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "eu.art26",
+          "eu.art27",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Veridia built RiscoVida in-house and uses it in the EU and Brazil, so it is both provider (Arts. 9-15) and deployer (Art. 26), and Art. 27 FRIA expressly covers deployers of Annex III 5(c) systems even when private. The Art. 111(2) legacy carve-out for pre-August-2026 systems is not relied on: Veridia claims no exemption, and periodic retraining of an ML pricing model is likely to count as a significant change. In Brazil all high-risk duties apply except br.publicity, since there is no public-sector use.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "9833fbc619997fb12a103a9ace973e43883d39698136605314a9cac8b92ffb8b"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Article 6(2) with Annex III point 5(c): the system performs risk assessment and pricing of natural persons for life and health insurance. No Article 6(3) derogation is claimed, and none would be available because the system profiles natural persons.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 high-risk list (Art. 14 of the Senate-approved text), item on assessing criteria for access, eligibility, grant or revocation of essential private and public services. Insurance is not named expressly, so this is a judgement call: a careful lawyer would treat automated accept/decline and pricing of health and life cover, based on sensitive health data, as falling within that item.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "eu.art26",
+          "eu.art27",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Veridia built RiscoVida in-house and uses it itself in Portugal, Spain and Brazil, so it is both provider (Arts. 9-15) and deployer (Art. 26, plus the Art. 27 FRIA, which expressly covers Annex III 5(c) deployers), and both developer and applier of a high-risk system under the Brazilian bill; Art. 50, GPAI and public-sector publicity duties do not apply. Caveat: because the system has been live since 2023, Art. 111(2) may defer the EU duties until a significant design change, but a prudent insurer would plan to comply, especially as 97% batch approval is weak human oversight.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "8d67d7373e88ee2c9ffac32748e49ef511f22d93d0bf49455c441ab6c331972d"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing",
+      "eu.art10",
+      "eu.art11",
+      "eu.art12",
+      "eu.art13",
+      "eu.art14",
+      "eu.art15",
+      "eu.art26",
+      "eu.art27",
+      "eu.art9"
+    ]
+  }
+}

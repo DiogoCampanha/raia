@@ -1,0 +1,23 @@
+{
+  "eu_tier": "high-risk unless the narrow-task exemption is documented and holds",
+  "br_tier": "not in the listed high-risk areas",
+  "obligations": [
+    "br.governance",
+    "br.rights",
+    "eu.art6_3_doc"
+  ],
+  "intent": {
+    "eu_tier": "high-risk unless the narrow-task exemption is documented and holds",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": true,
+  "unanimous_tiers": false,
+  "legal_basis": {
+    "eu_basis": "Annex III point 3(b) covers AI used to evaluate learning outcomes, and flagging citation and formatting errors in essays assists that evaluation. However, the tool only performs a narrow procedural, preparatory check under Art. 6(3)(a) and (d): it gives no grade or score, does not replace or influence the teacher's own assessment beyond surfacing dismissible flags, and does no profiling, since it keeps no cross-essay record. The derogation is therefore available, but it must be documented under Art. 6(4) and the system registered under Art. 49(2).",
+    "br_basis": "Art. 14 of PL 2338/2023 (Senate text) lists education systems used for the evaluation and monitoring of students as high risk. The bill has no equivalent of the EU narrow-task or preparatory-task derogation. A careful lawyer would therefore treat an essay-evaluation aid used on minors in Brazilian schools as high risk, and support that view with the developer's preliminary assessment."
+  }
+}

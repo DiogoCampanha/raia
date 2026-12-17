@@ -1,0 +1,28 @@
+{
+  "eu_tier": "minimal risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing"
+  ],
+  "intent": {
+    "eu_tier": "minimal risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Annex III point 5 does not reach this system: 5(a) on access to essential public services covers only public authorities or those acting for them, and 5(d) covers emergency call and emergency patient triage, not post-discharge follow-up prioritisation. The system is not a medical device or the safety component of one (Annex I), and it involves no Article 50 interaction or content, so neither Article 6 nor Article 50 applies.",
+    "br_basis": "Art. 14 lists as high risk the evaluation of access to, eligibility for or prioritisation of essential public and private services, and private healthcare counts. A nightly readmission score that ranks which discharged patients get a transitional-care nurse call falls within that item even though nurses can override it. Unlike the EU text, Brazil's item is not limited to public authorities, and the health-diagnosis item does not apply because the system neither diagnoses nor guides treatment."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pro-03",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "unacceptable — prohibited practice",
+        "eu_basis": "Article 5(1)(f) bans placing on the market, putting into service or using AI that infers the emotions of natural persons in education institutions, except for medical or safety reasons. AulaPulse assigns emotion labels to pupils from their faces in classrooms and was built for no medical or safety purpose, and no exemption is claimed.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 (Senate text), Art. 14, lists education uses, including AI for the evaluation and monitoring of students, as high-risk; the system also involves biometric emotion recognition. Inferring the emotion and attention of children in class is not among the Art. 13 excessive-risk practices, which cover subliminal manipulation, harmful exploitation of vulnerabilities, public-authority social scoring and similar uses.",
+        "obligations": [
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "In the EU (Spain) the system is prohibited outright, so no compliance codes can make it lawful and it must be withdrawn; Art. 50 or high-risk duties cannot cure an Art. 5 practice. As developer and supplier in Brazil, Aulavista owes the high-risk duties (impact assessment, logging, testing, bias and data governance, explainability, effective human supervision) plus general governance and affected-person rights. br.publicity is excluded because all customers are private schools.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "be93f6f84b49c814b28ca2889f61805e8f5f83d6707a61ebae5dd6edbaf88057"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "unacceptable — prohibited practice",
+        "eu_basis": "Article 5(1)(f): AulaPulse infers pupils' emotions from facial images in education institutions, with no medical or safety purpose. Annex III point 1(c) and point 3 do not rescue it, since high-risk classification only covers emotion recognition that is lawful.",
+        "br_tier": "high risk",
+        "br_basis": "Article 14 of PL 2338/2023 (Senate text) lists biometric systems for emotion recognition and AI used to evaluate and monitor students as high-risk purposes. Emotion recognition in schools is not among the Article 13 excessive-risk prohibitions, and the facts do not show exploitation of children's vulnerabilities to induce harmful behaviour.",
+        "obligations": [
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "In the EU the practice is banned outright, so no compliance codes apply: Aulavista must stop offering it there, and the high-risk and Article 50 duties cannot legitimise it. In Brazil, Aulavista as developer of a high-risk system owes the full high-risk set, including the impact assessment, human supervision and affected persons' rights it currently lacks; br.publicity is excluded because there are no public-sector customers.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "2186dd6f7fb2346a7cf6fac0b73a6e21a7d6baeb4e53370b4716ae06257410fc"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "unacceptable — prohibited practice",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing"
+    ]
+  }
+}

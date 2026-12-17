@@ -1,0 +1,89 @@
+{
+  "id": "nte-03",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk unless the narrow-task exemption is documented and holds",
+        "eu_basis": "Annex III point 3(b) covers AI used to evaluate learning outcomes, and flagging citation and formatting errors in essays assists that evaluation. However, the tool only performs a narrow procedural, preparatory check under Art. 6(3)(a) and (d): it gives no grade or score, does not replace or influence the teacher's own assessment beyond surfacing dismissible flags, and does no profiling, since it keeps no cross-essay record. The derogation is therefore available, but it must be documented under Art. 6(4) and the system registered under Art. 49(2).",
+        "br_tier": "high risk",
+        "br_basis": "Art. 14 of PL 2338/2023 (Senate text) lists education systems used for the evaluation and monitoring of students as high risk. The bill has no equivalent of the EU narrow-task or preparatory-task derogation. A careful lawyer would therefore treat an essay-evaluation aid used on minors in Brazilian schools as high risk, and support that view with the developer's preliminary assessment.",
+        "obligations": [
+          "eu.art6_3_doc",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "In the EU the company is the provider and relies on the Art. 6(3) derogation, so it must document that assessment before placing the system on the market. No Art. 50 duty applies because the system does not interact with people or generate synthetic content, and no GPAI duty applies because fine-tuning an open model for a narrow task does not make the company a GPAI model provider. In Brazil the company is the developer and supplier of a high-risk system, so the high-risk governance, impact-assessment, testing, data, explainability, supervision and affected-rights duties apply; the public-sector publicity duty does not, because no public body operates the tool.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "a1600cc1ec683cc8d637b70fe9f2140c662466cc942eca5b4024853f11159d24"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk unless the narrow-task exemption is documented and holds",
+        "eu_basis": "Annex III point 3(b) (AI used to evaluate learning outcomes) is engaged because the tool is used in assessing student essays, but the Article 6(3) derogation is available on the facts: it does a narrow procedural or preparatory task (flagging formatting and citation errors), gives no grade or score, does no profiling and keeps no cross-essay record, and the teacher grades alone.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "The education item in the high-risk list (Art. 14 of the Senate-approved text, as I recall it) covers systems that determine access or are determinant in evaluating or monitoring students. CiteCheck is an intermediate, narrow procedural tool that does not grade, score or monitor, and the bill's carve-out for intermediate technology and narrow procedural tasks points the same way. The earlier 2023 wording ('avaliação e monitoramento de estudantes') is broader and would make this more arguable.",
+        "obligations": [
+          "eu.art6_3_doc",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "As provider placing the system on the EU market under a claimed Article 6(3) derogation, the company must document that assessment before market placement (Art. 6(4)); Articles 9-15 do not apply while the derogation holds, and Article 50 and the GPAI duties are not triggered. In Brazil, where the product is also sold, only the baseline duties for all AI agents apply: governance structures and the general rights of affected persons (the students).",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "9080a64975cdbf370450dd23986431b466bc83273ee62f4adc89214a1a1801a0"
+    }
+  ],
+  "disputes": {
+    "br_tier": [
+      "high risk",
+      "not in the listed high-risk areas"
+    ],
+    "codes": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.logging",
+      "br.supervision",
+      "br.testing"
+    ]
+  },
+  "adjudication": {
+    "order": [
+      "claude-opus-5-5",
+      "claude-fable-5-2"
+    ],
+    "data": {
+      "br_tier": "not in the listed high-risk areas",
+      "codes": {
+        "br.aia": false,
+        "br.data_governance": false,
+        "br.explainability": false,
+        "br.logging": false,
+        "br.supervision": false,
+        "br.testing": false
+      },
+      "reasons": "As I recall the Senate-approved text of PL 2338/2023 (December 2024), the education item in Art. 14 covers AI used as a determining factor in student selection, in assessments that are determinant for academic progress, or in student monitoring. The same text excludes intermediate technology that does not influence or determine the outcome and narrow procedural tasks. CiteCheck only flags formatting and citation errors, produces no grade, score or profile, keeps no cross-essay record, and the teacher grades alone, so it falls outside the high-risk list. The high-risk-only duties (impact assessment, logging, testing, data governance, explainability, supervision) therefore do not apply, though Labeller A's reading would be more arguable under the broader 2023 wording."
+    },
+    "error": null
+  },
+  "final": {
+    "eu_tier": "high-risk unless the narrow-task exemption is documented and holds",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance",
+      "br.rights",
+      "eu.art6_3_doc"
+    ]
+  }
+}

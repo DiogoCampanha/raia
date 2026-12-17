@@ -1,0 +1,67 @@
+{
+  "id": "hbr-03",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Art. 6(1) with Annex I Section A (Machinery Regulation (EU) 2023/1230, which lists machinery with ML-based safety functions among products needing third-party conformity assessment): the AI that detects people and controls speed, path, stops and crossings performs the robot's safety function, so it is a high-risk safety component (and the robot itself is an Annex I product). Annex III point 2 is not relied on, because the robot does not manage road-traffic infrastructure. The EU regime does not bind this product, since it operates only in São Paulo.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 high-risk list (Art. 14): autonomous vehicles in public spaces whose use can create a relevant risk to people's physical integrity. A fully autonomous delivery robot sharing sidewalks and crossings with about 150,000 pedestrians, children and wheelchair users fits this; it does not involve biometric identification or any other excessive-risk practice.",
+        "obligations": [
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Passo both develops and operates (applies) Courier only in Brazil, so only br.* duties for high-risk systems apply. These include the impact assessment, logging, testing, data-representativeness governance, explainability, effective human supervision (currently lacking, since staff cannot intervene in a manoeuvre), governance structures and affected persons' rights. br.publicity is excluded because no public body operates or uses the system.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "271787a8065ad47f4aeefcee8068d6dd924ac0cb7dcb759f1ee34e172bddcfe2"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Article 6(1) with Annex I Section A (machinery legislation, now Regulation (EU) 2023/1230): the perception and navigation network is the safety component of an autonomous mobile machine, and machine-learning systems ensuring safety functions require third-party conformity assessment. Annex III point 2 (road traffic safety components) is an arguable secondary route, no Article 6(3) derogation is claimed, and the classification is informational because the system is not placed or used in the EU.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 Article 14 high-risk list (Senate-approved text) covers autonomous vehicles in public spaces. Courier drives itself on public sidewalks and street crossings with risk to the physical integrity of pedestrians, including children, older people and wheelchair users. No excessive-risk practice applies because faces are not identified.",
+        "obligations": [
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Courier operates only in Brazil, so only br.* codes apply; Passo is both developer and operator of a high-risk system and therefore carries the full set of high-risk governance measures plus affected persons' rights. br.publicity is excluded because no public body operates or uses the system, and no eu.* codes apply because there is no EU/EEA placement or use.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "0458fbcafd763d52450e079abcd31fd36d25df477debab96d2b84119fe5568d3"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing"
+    ]
+  }
+}

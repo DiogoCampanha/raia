@@ -1,0 +1,46 @@
+{
+  "id": "min-05",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "minimal risk",
+        "eu_basis": "Art. 6(1) and Annex I do not apply because PredicaLine is not a safety component of a machine (safety and control functions stay on separate certified systems and it never acts on machines); no Annex III area covers industrial predictive maintenance (Annex III point 2 critical infrastructure is limited to critical digital infrastructure, road traffic and water, gas, heating and electricity supply); there is no Art. 5 practice and no Art. 50 trigger, since it neither interacts with people nor generates synthetic content.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Predicting failures of stamping and CNC equipment matches none of the high-risk purposes in PL 2338/2023 (critical-infrastructure safety, education, employment, essential services, credit, justice, health, biometrics, etc.); it processes no personal data, makes no decisions about natural persons, and none of the excessive-risk practices apply.",
+        "obligations": [
+          "br.governance"
+        ],
+        "obligations_basis": "Valtrena is both provider and deployer and uses the system in the EU (Braga) and Brazil (Joinville). As a minimal-risk system it carries no listed EU obligations (only the general Art. 4 AI-literacy duty, which has no code here). In Brazil, a careful lawyer would treat the bill's general duty on all AI agents to keep governance structures and internal processes for security and transparency as applicable; the high-risk duties do not apply, and br.rights is not triggered because no natural persons are affected.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "cb4f6d3a981b9a64c51d27dbd926c1e878200f7554b90ef9aeefad649d85d8f5"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "minimal risk",
+        "eu_basis": "Art. 6(1)/Annex I and Art. 6(2)/Annex III are not met: PredicaLine is an advisory predictive-maintenance tool, not a safety component of machinery (safety and control functions sit on separate certified systems), an auto-parts plant is not Annex III(2) critical infrastructure, and Art. 5 and Art. 50 are not triggered because it does not interact with people, generate content or process personal data.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Industrial predictive maintenance on a private company's own machines is not among the bill's listed high-risk purposes (it is not a critical-infrastructure safety function, employment, credit, or similar use) and is not an excessive-risk practice; it affects no natural persons' rights.",
+        "obligations": [
+          "br.governance"
+        ],
+        "obligations_basis": "In the EU, a minimal-risk system carries none of the listed duties for Valtrena as provider and deployer (only general AI literacy under Art. 4, which has no code here). In Brazil, only the baseline governance duty that binds all AI agents applies; I excluded br.rights because the system processes no personal data and makes no decisions affecting individuals.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "e6ec1e2d62c710befb03ceb791b100963f5163bfd3bf77d04ff54e39dd8a1858"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "minimal risk",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance"
+    ]
+  }
+}

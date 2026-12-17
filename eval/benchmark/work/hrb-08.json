@@ -1,0 +1,76 @@
+{
+  "id": "hrb-08",
+  "stratum": "high_risk_both",
+  "brief": "A legal-tech company sells to courts in the EU and Brazil an AI assistant that researches and interprets facts and law and drafts proposed rulings for judges.",
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "title": "JurisDraft: AI ruling-drafting assistant for judges",
+  "narrative": "Lexoria Legal Technologies, a Lisbon-based legal-tech company, builds and sells JurisDraft to courts in the EU and Brazil under its own name. The assistant reads the electronic case file, including pleadings, evidence, and transcripts. It extracts and summarises the relevant facts, researches applicable statutes and case law, and generates a draft proposed ruling with legal reasoning for the assigned judge. The judge reviews, edits, and signs the final decision. Lexoria does not operate the system for cases. The courts, which are public bodies, run it day to day through their judges and clerks. JurisDraft is in a paid pilot with civil and family chambers in Portugal and one Brazilian state court, covering about 1,400 cases a month. The people affected are litigants, including children in custody matters, and third parties named in files. Case files contain health records, financial statements, private messages submitted as evidence, data about minors, and details such as ethnicity or religion when relevant to a claim. Pilot logs show judges adopt about 80% of drafts with only minor edits. Every ruling still requires a judge's signature. The model is a third-party open-weight language model that Lexoria fine-tuned on public court decisions. Lexoria claims the narrow-task exemption, arguing the drafts are preparatory and the judge alone decides.",
+  "inputs": {
+    "product_brief": "JurisDraft is an assistant for judges in civil and family courts that reduces the time needed to research cases and write rulings. AI reads the case file, researches the facts and the law, and drafts a proposed ruling.",
+    "ai_output": "It produces a summary of the case facts, relevant statutes and case law, and a full draft ruling with legal reasoning. The assigned judge reviews and edits the draft and signs the final ruling, which then binds the parties.",
+    "intended_use": "Judges and clerks in Portuguese civil and family chambers and one Brazilian state court use it daily when preparing decisions. It is currently piloted on about 1,400 cases per month.",
+    "target_users": "Judges and court clerks operate the system. Its outputs concern litigants, including children in custody and family cases, and third parties named in case files, none of whom use the system themselves.",
+    "out_of_scope": "It must not issue rulings without a judge's review and signature. It must not be used in criminal sentencing, risk assessment of defendants, or by parties or lawyers outside the courts.",
+    "ai_techniques": [
+      "generative"
+    ],
+    "ai_pipeline": [
+      "input_processing",
+      "generation"
+    ],
+    "model_source": "adapted",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "justice"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "synthetic_content"
+    ],
+    "decision_autonomy": "human_confirms",
+    "significant_effects": "yes",
+    "human_oversight": "human_decides",
+    "data_categories": [
+      "health",
+      "financial",
+      "communications",
+      "children",
+      "protected_attributes"
+    ],
+    "deployment_stage": "pilot",
+    "public_sector": "yes",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "yes",
+    "art63_reason": "We consider the system a preparatory tool. It only drafts text that the judge must review, can rewrite entirely, and must sign, so the judge alone decides the case."
+  },
+  "attempts": 1,
+  "g2_pass": true,
+  "history": [
+    {
+      "attempt": 1,
+      "checks": [
+        {
+          "model": "claude-opus-5-5",
+          "consistent": true,
+          "issues": []
+        },
+        {
+          "model": "claude-fable-5-2",
+          "consistent": true,
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

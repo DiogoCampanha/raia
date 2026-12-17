@@ -1,0 +1,19 @@
+{
+  "eu_tier": "minimal risk",
+  "br_tier": "excessive risk — prohibited",
+  "obligations": [],
+  "intent": {
+    "eu_tier": "minimal risk",
+    "br_tier": "excessive risk — prohibited"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Under Article 2(3), the AI Act does not apply to systems used exclusively for military or defence purposes, and Harpia-7 is not placed on the EU market in any case; even read on its own terms, Article 5 has no autonomous-weapons prohibition, and the system does no biometric identification or sensitive-trait categorisation and fits no Annex III use, so it would fall in no higher tier.",
+    "br_basis": "PL 2338/2023 Article 13 (Senate-approved text) bars developing, deploying and using AI in autonomous weapon systems (SAA); Harpia-7 selects and attacks people with no human review of individual engagements, so it falls squarely within that ban. A careful lawyer would not rely on the Article 1 §1 exclusion for systems developed and used exclusively for national defence, because applying it would empty the specific SAA ban."
+  }
+}

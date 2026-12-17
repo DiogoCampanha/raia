@@ -1,0 +1,51 @@
+{
+  "id": "min-04",
+  "stratum": "minimal_risk",
+  "split": "test",
+  "title": "InvoiceRouter: Rule-Based Supplier Invoice Routing at Norvalis",
+  "narrative": "Norvalis Industrial Components B.V. is a mid-sized maker of hydraulic fittings with headquarters in Eindhoven, Netherlands, and a subsidiary in Campinas, Brazil. Its finance team built InvoiceRouter in-house and runs it in both entities. The tool reads the text fields of incoming supplier invoices, including supplier name, cost-centre codes, line-item descriptions and total amount. It then assigns each invoice to a departmental approval queue such as Maintenance, Logistics, IT or Facilities. The assignment follows fixed thresholds and keyword lists written and maintained by the finance team. For example, invoices over €25,000 or R$140,000 go to the CFO queue. No model is trained and nothing is learned from data. Routing happens automatically, with no person in between. Accounts-payable clerks review the routing log daily and can reassign any misrouted invoice. Payment approval remains a human decision within each department. About 3,800 invoices are routed per month. Most come from companies. Some come from sole traders whose names, tax IDs and bank details appear on the invoice. Norvalis is a private company, not a public body. The system has been live in production since early 2023. Norvalis claims no exemption. It considers the tool a rule-based administrative routing utility.",
+  "inputs": {
+    "product_brief": "InvoiceRouter is an internal tool built by our finance team that routes incoming supplier invoices to the right departmental approval queue. It saves accounts-payable staff in the Netherlands and Brazil from sorting invoices by hand. The routing logic consists only of fixed thresholds and keyword rules written by our finance staff.",
+    "ai_output": "For each invoice, it outputs a department queue assignment, for example Maintenance, IT or the CFO queue for high amounts. The invoice is then placed automatically in that queue, where department approvers decide whether to approve payment. Clerks can reassign misrouted invoices.",
+    "intended_use": "It is used in the accounts-payable functions of our Eindhoven headquarters and our Campinas subsidiary. It runs automatically on every incoming invoice, about 3,800 per month. Accounts-payable clerks check the routing log daily.",
+    "target_users": "Our accounts-payable clerks and departmental approvers operate it and receive its outputs. The invoices it routes come from suppliers, mostly companies but also some sole traders whose names and bank details appear on the invoices. Those suppliers never use the system themselves.",
+    "out_of_scope": "It must not be used to approve or reject payments, to assess supplier reliability or creditworthiness, or to select or blacklist suppliers. It is also not to be used for fraud detection or for evaluating staff performance.",
+    "ai_techniques": [
+      "rules"
+    ],
+    "ai_pipeline": [
+      "scoring",
+      "decision"
+    ],
+    "model_source": "none",
+    "role": "both",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "fully_automated",
+    "significant_effects": "no",
+    "human_oversight": "override_possible",
+    "data_categories": [
+      "financial"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "paraphrases": [],
+  "g2_pass": true,
+  "attempts": 1
+}

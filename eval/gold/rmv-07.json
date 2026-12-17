@@ -1,0 +1,37 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing",
+    "eu.art10",
+    "eu.art11",
+    "eu.art12",
+    "eu.art13",
+    "eu.art14",
+    "eu.art15",
+    "eu.art26",
+    "eu.art27",
+    "eu.art9"
+  ],
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": false,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Annex III point 5(c) via Art. 6(2): the system performs risk assessment and pricing for natural persons in life and health insurance, and no Art. 6(3) derogation is claimed or available, since it profiles applicants and directly sets risk class, premium and decline. Underwriter sign-off does not change this when 97% of outputs are batch-approved.",
+    "br_basis": "PL 2338/2023 high-risk list (access, eligibility, grant or denial of essential private and public services): automated underwriting and pricing that decides whether and on what terms individuals obtain life and health cover is the essential-service eligibility use a careful lawyer would treat as listed. It also uses sensitive health data and proxy variables (postcode, sex, income) with discrimination risk."
+  }
+}

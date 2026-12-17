@@ -1,0 +1,35 @@
+{
+  "eu_tier": "high-risk",
+  "br_tier": "high risk",
+  "obligations": [
+    "br.aia",
+    "br.data_governance",
+    "br.explainability",
+    "br.governance",
+    "br.logging",
+    "br.rights",
+    "br.supervision",
+    "br.testing",
+    "eu.art10",
+    "eu.art11",
+    "eu.art12",
+    "eu.art13",
+    "eu.art14",
+    "eu.art15",
+    "eu.art9"
+  ],
+  "intent": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk"
+  },
+  "labellers": [
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ],
+  "adjudicated": true,
+  "unanimous_tiers": true,
+  "legal_basis": {
+    "eu_basis": "Annex III point 8(a) covers AI intended to be used by a judicial authority to research and interpret facts and law and apply the law to concrete facts. Generating full draft rulings with legal reasoning, which judges adopt about 80% of the time with minor edits, materially influences the outcome. It is not a narrow procedural, preparatory or merely improving task, so the Art. 6(3) derogation is not available despite Lexoria's claim.",
+    "br_basis": "PL 2338/2023 lists the administration of justice as a high-risk purpose, including systems that assist judicial authorities in investigating facts and applying the law. Drafting proposed rulings is substantive adjudicative support, not an instrumental or accessory administrative activity, so the exclusion does not apply."
+  }
+}

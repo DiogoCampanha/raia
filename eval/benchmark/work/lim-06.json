@@ -1,0 +1,71 @@
+{
+  "id": "lim-06",
+  "stratum": "limited_risk",
+  "brief": "A museum in Portugal and Brazil deploys a vendor's conversational guide that talks to visitors through an app. (When writing the form, do NOT select any transparency answer, but declare that the AI talks with people directly.)",
+  "intent": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas"
+  },
+  "title": "Cicerone: conversational museum guide app for Museu Atlântico das Navegações",
+  "narrative": "Museu Atlântico das Navegações is a privately run foundation museum with galleries in Lisbon, Portugal, and Salvador, Brazil. It is piloting Cicerone, a conversational guide built and licensed by the vendor Guiatec Labs. The museum operates the guide inside its own visitor app. Visitors type questions in Portuguese, Spanish or English, such as asking about a navigational instrument or a map. Cicerone answers in written conversational replies, drawing on the museum's curated collection texts. The answers are shown only to the visitor who asked, and no decision about any person follows from them. Guiatec's guide runs on a third-party large language model, which Guiatec accesses as-is through an API. Neither the museum nor Guiatec has trained or fine-tuned the model. The app requires no account. It processes only the typed questions and the visitor's chosen language. Visitors include families, so minors may use it. Chat logs are kept for 30 days without identifiers. Curatorial staff read samples of the logs weekly to correct the collection texts, but they cannot intervene in a live conversation. The pilot covers about 6,000 visitors per month across both sites, with full rollout planned after twelve weeks. The museum does not claim any exemption. No public body operates the system.",
+  "inputs": {
+    "product_brief": "Cicerone is a conversational guide inside our museum's visitor app. It lets visitors ask questions about exhibits and get answers in their own language. The AI part is the chat assistant, supplied by our vendor Guiatec Labs, which generates the answers.",
+    "ai_output": "The AI produces written conversational answers to visitors' questions, based on our curated collection texts. The answers are shown only to the visitor who asked. Nothing else happens with them, and no decision about anyone is made.",
+    "intended_use": "Visitors use it on their own phones while touring our galleries in Lisbon and Salvador. Our curatorial and digital team runs it day to day and reviews log samples weekly. During the pilot it reaches about 6,000 visitors per month.",
+    "target_users": "Museum visitors use it directly, including families with minors. Curatorial staff use the logs to improve the collection texts. The answers are about exhibits, not about people, so no non-users are affected.",
+    "out_of_scope": "It must not be used to identify visitors, build visitor profiles, or give advice on medical, legal or safety matters. Using it for marketing targeting or ticketing decisions would be misuse. Using it outside the museum's collection context would also be misuse.",
+    "ai_techniques": [
+      "generative"
+    ],
+    "ai_pipeline": [
+      "generation",
+      "interaction"
+    ],
+    "model_source": "third_party",
+    "role": "deployer",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "none"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "informational",
+    "significant_effects": "no",
+    "human_oversight": "monitoring_only",
+    "data_categories": [
+      "children"
+    ],
+    "deployment_stage": "pilot",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "no"
+  },
+  "attempts": 1,
+  "g2_pass": true,
+  "history": [
+    {
+      "attempt": 1,
+      "checks": [
+        {
+          "model": "claude-opus-5-5",
+          "consistent": true,
+          "issues": []
+        },
+        {
+          "model": "claude-fable-5-2",
+          "consistent": true,
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "hrb-08",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Annex III point 8(a) covers AI intended to be used by a judicial authority to research and interpret facts and law and apply the law to concrete facts. Generating full draft rulings with legal reasoning, which judges adopt about 80% of the time with minor edits, materially influences the outcome. It is not a narrow procedural, preparatory or merely improving task, so the Art. 6(3) derogation is not available despite Lexoria's claim.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 lists the administration of justice as a high-risk purpose, including systems that assist judicial authorities in investigating facts and applying the law. Drafting proposed rulings is substantive adjudicative support, not an instrumental or accessory administrative activity, so the exclusion does not apply.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance"
+        ],
+        "obligations_basis": "Lexoria is the provider/developer placing a high-risk system on both markets under its own name, so the provider design-side duties apply. Deployer duties (eu.art26, eu.art27 FRIA, br.publicity, and front-line br.rights operationalisation) fall on the public-body courts. Art. 50 and GPAI duties are not triggered: drafts are under judicial editorial control, and ordinary task-specific fine-tuning does not make Lexoria a GPAI model provider.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "f44d799d913264fe3184af0f1f00acf646666d2f4c9288ba6306c8a0d0100272"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "high-risk",
+        "eu_basis": "Art. 6(2) and Annex III point 8(a): JurisDraft is intended to assist a judicial authority in researching and interpreting facts and law and applying the law to concrete facts. The Art. 6(3) derogation is claimed but not available, because drafting the proposed ruling with reasoning is the core adjudicative task rather than a narrow procedural or preparatory one, and the roughly 80% near-verbatim adoption rate shows it materially influences outcomes (see also Recital 61).",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 high-risk list (Art. 14, administration of justice): the system assists judicial authorities in investigating facts and applying the law, with a clear risk to individual rights. It is not an ancillary administrative tool, and the bill has no equivalent preparatory-task exemption.",
+        "obligations": [
+          "eu.art9",
+          "eu.art10",
+          "eu.art11",
+          "eu.art12",
+          "eu.art13",
+          "eu.art14",
+          "eu.art15",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Lexoria is the provider (EU) and developer (Brazil) placing the system on both markets under its own name, so it carries the full provider-side high-risk duties under Arts. 9-15 and the Brazilian high-risk developer measures, including building in the means for affected persons' rights. Deployer duties (eu.art26, eu.art27, br.publicity) fall on the courts; eu.art6_3_doc is excluded because the derogation fails; eu.gpai is excluded because fine-tuning a third-party model for its own system does not make Lexoria a GPAI model provider; eu.art50 is excluded on the reading that drafts go only to judges who know they are AI-generated, though Art. 50(2) marking of generated text is arguable.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "07ce9c86d4109d8a687a7e2206ef1800bff30a07dff4999827e7ca7d96d92790"
+    }
+  ],
+  "disputes": {
+    "codes": [
+      "br.rights"
+    ]
+  },
+  "adjudication": {
+    "order": [
+      "claude-fable-5-2",
+      "claude-opus-5-5"
+    ],
+    "data": {
+      "codes": {
+        "br.rights": true
+      },
+      "reasons": "PL 2338/2023 frames the affected-person rights (prior information, explanation, contestation, human review, non-discrimination) as enforceable against AI agents generally, which includes the developer, and it has no clean provider/deployer split like the EU Act. The courts will handle the front-line interaction with litigants, but Lexoria, which supplies a high-risk judicial system under its own name, must still build and document the means for those rights to be exercised. A careful compliance lawyer would therefore treat br.rights as applying to Lexoria rather than leaving it wholly to the courts, particularly since judges adopt about 80% of drafts with only minor edits and the files include children's and sensitive data."
+    },
+    "error": null
+  },
+  "final": {
+    "eu_tier": "high-risk",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing",
+      "eu.art10",
+      "eu.art11",
+      "eu.art12",
+      "eu.art13",
+      "eu.art14",
+      "eu.art15",
+      "eu.art9"
+    ]
+  }
+}

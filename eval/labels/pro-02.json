@@ -1,0 +1,67 @@
+{
+  "id": "pro-02",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "unacceptable — prohibited practice",
+        "eu_basis": "Article 5(1)(f) prohibits placing on the market, putting into service or using AI systems that infer the emotions of natural persons in the workplace, except for medical or safety reasons. MoodMetric infers the stress and frustration of employees (call-centre agents) from voice and face for performance rating, with no medical or safety purpose. Without Article 5 it would be high-risk under Annex III point 4(b), but the prohibition takes precedence.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 (Senate text) lists as high-risk any AI used in employment for evaluating performance and behaviour and for decisions on contract termination, promotion or remuneration. Emotion-recognition biometric systems are also listed. Workplace emotion recognition is not among the excessive-risk prohibitions, so the system is high risk rather than prohibited.",
+        "obligations": [
+          "br.governance",
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.rights"
+        ],
+        "obligations_basis": "In the EU the system is a prohibited practice, so no high-risk or transparency obligations can make it lawful; Calvora must withdraw it from the EU market, and no eu.* codes are listed. In Brazil Calvora is the developer/supplier of a high-risk system used by private clients, so the high-risk governance, impact-assessment, logging, testing, data-governance, explainability, supervision and affected-person-rights duties apply; br.publicity does not, because there is no public-sector use.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "b24b154d5b9f242cbf69ba74f01c58a68b3836034b9d270d675a623e0dd5a790"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "unacceptable — prohibited practice",
+        "eu_basis": "Art. 5(1)(f): the system infers the emotions (stress, frustration, 'emotional composure') of natural persons in the workplace from voice and facial biometric data, for performance rating rather than medical or safety reasons, so placing it on the market and using it is prohibited. The Annex III(1)(c) and (4)(b) high-risk categories and the supervisors' ability to edit ratings do not rescue it.",
+        "br_tier": "high risk",
+        "br_basis": "PL 2338/2023 Art. 13 (excessive risk) does not ban workplace emotion recognition. The system falls within the Art. 14 high-risk list twice: employment and worker management (performance and behaviour evaluation feeding bonus and contract-renewal decisions) and biometric systems for emotion recognition.",
+        "obligations": [
+          "br.aia",
+          "br.logging",
+          "br.testing",
+          "br.data_governance",
+          "br.explainability",
+          "br.supervision",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "In the EU the practice is prohibited outright, so no compliance codes apply; the only lawful course is to withdraw the emotion-inference function, and the high-risk and Art. 50 duties cannot legitimise it. In Brazil, Calvora is the developer placing a high-risk system on the market, so the high-risk duties apply: impact assessment, logging, testing, bias and data governance, explainability, human supervision, internal governance and enabling affected workers' rights. The public-sector publicity code does not apply because no public body uses the product.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "4978180591737a4617c6f3f9f24d1bedf4d762e5595eed9e124388872cab20e6"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "unacceptable — prohibited practice",
+    "br_tier": "high risk",
+    "obligations": [
+      "br.aia",
+      "br.data_governance",
+      "br.explainability",
+      "br.governance",
+      "br.logging",
+      "br.rights",
+      "br.supervision",
+      "br.testing"
+    ]
+  }
+}

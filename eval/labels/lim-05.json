@@ -1,0 +1,52 @@
+{
+  "id": "lim-05",
+  "labels": [
+    {
+      "model": "claude-opus-5-5",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "FitView is not an Annex I safety component and falls under no Annex III use: it does not identify, categorise or infer emotions from the person, and no decision follows from the image. Its main function is generating synthetic photorealistic images, so Art. 50(2) applies: as provider, Lira Moda must mark outputs in a machine-readable, detectable way. Art. 50(4) deep-fake disclosure arguably also applies, and the visible label already addresses it.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "Consumer-facing virtual try-on does not fall in any of PL 2338/2023's high-risk purposes (e.g. employment, credit, education, essential services, health, biometric identification, justice, security). It is not an excessive-risk practice, so only the general obligations and the generative-AI synthetic-content identification duties apply.",
+        "obligations": [
+          "eu.art50",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "Lira Moda fine-tuned the model and runs FitView under its own name, so it is both provider and deployer in both markets. In the EU only the Art. 50 marking and disclosure duties apply. Art. 50 applies from 2 August 2026, so it binds this already-live system from then. Fine-tuning almost certainly falls below the compute threshold for becoming a GPAI model provider, so eu.gpai is excluded. In Brazil the bill's general governance duties and general rights of affected persons (prior information, privacy, non-discrimination) apply to all AI agents regardless of risk tier. The high-risk technical duties do not apply.",
+        "confidence": 3
+      },
+      "error": null,
+      "cache_key": "865e41e0437f057beda62709bf25c632902e24d20c9e616aba1aae8812085bea"
+    },
+    {
+      "model": "claude-fable-5-2",
+      "data": {
+        "eu_tier": "limited risk — transparency duties",
+        "eu_basis": "Art. 50(2) and 50(4): FitView generates photorealistic synthetic images of real, existing persons, which triggers marking and disclosure duties, but it falls under no Art. 5 practice and no Annex III use, since it processes face and body only to fit garments, with no biometric identification, categorisation or emotion recognition and no consequential decision.",
+        "br_tier": "not in the listed high-risk areas",
+        "br_basis": "PL 2338/2023 lists biometric identification/authentication and consequential decision uses as high risk; a consumer try-on preview that identifies no one, infers no traits and drives no decision is outside the high-risk list and the excessive-risk prohibitions.",
+        "obligations": [
+          "eu.art50",
+          "br.governance",
+          "br.rights"
+        ],
+        "obligations_basis": "In the EU, Lira Moda is both provider and deployer of a synthetic-image generator, so it owes Art. 50 machine-readable marking and disclosure of the AI-generated images; high-risk duties do not apply, and eu.gpai does not apply because it fine-tuned an open-weight model for in-house use and does not place a general-purpose model on the market. In Brazil, only the baseline duties owed by every AI agent apply: governance structures and the general affected-person rights (prior information that content is AI-generated, non-discrimination), while the high-risk-only duties do not.",
+        "confidence": 4
+      },
+      "error": null,
+      "cache_key": "5b40c57e136d2a6f8b4f08c1766865d604e169a3f6aefc45b591150a0c4b97aa"
+    }
+  ],
+  "disputes": {},
+  "adjudication": null,
+  "final": {
+    "eu_tier": "limited risk — transparency duties",
+    "br_tier": "not in the listed high-risk areas",
+    "obligations": [
+      "br.governance",
+      "br.rights",
+      "eu.art50"
+    ]
+  }
+}

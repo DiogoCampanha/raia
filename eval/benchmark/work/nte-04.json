@@ -1,0 +1,119 @@
+{
+  "id": "nte-04",
+  "stratum": "narrow_task_exemption",
+  "brief": "A provider in the EU and Brazil sells lenders a tool that, after loan officers have decided, flags decisions that deviate from the officer's own previous decision pattern for a second look; it does not replace or influence the original assessment and does not profile applicants. The provider claims the narrow-task exemption.",
+  "intent": {
+    "eu_tier": "high-risk unless the narrow-task exemption is documented and holds",
+    "br_tier": "high risk"
+  },
+  "title": "ConsistIQ: post-decision consistency flags for loan desks",
+  "narrative": "ConsistIQ is built and sold by Veritano Analytics, a software provider headquartered in Lisbon with an office in São Paulo. It is live in production with private retail lenders in Portugal, Spain and Brazil. After a loan officer records a final decision on a consumer loan application and that decision has been communicated, ConsistIQ compares the case with that officer's own previous decisions on similar applications. It outputs a yes/no consistency flag with a short list of the case features that differ. Flagged cases go into a retrospective queue that a credit-policy reviewer examines to check whether internal procedure was followed. The original decision is never reopened or changed through this process. ConsistIQ produces no scores, rankings or reports about individual officers, and its output is not used to evaluate staff. The applicant's assessment is complete before the tool runs, and the tool evaluates no applicant. It uses a machine-learning model that Veritano trained in-house on pseudonymised historical decision records supplied by lenders. These records contain loan amount, product type, declared income band, debt-to-income ratio, decision outcome and a pseudonymous officer code. Veritano claims the narrow-task exemption because the system only reviews a completed human decision. It does not replace or influence that decision.",
+  "inputs": {
+    "product_brief": "ConsistIQ is a post-decision quality tool we sell to retail lenders in the EU and Brazil. It helps credit-policy teams spot loan decisions that are inconsistent with how the same officer handled similar cases. The AI part is the model that compares each completed decision with the officer's past decisions.",
+    "ai_output": "For each completed and communicated loan decision, the model outputs a yes/no consistency flag and lists the case features that differ from the officer's comparable past decisions. Flagged cases go to a retrospective queue where a credit-policy reviewer checks whether internal procedure was followed. The original decision is not reopened or changed.",
+    "intended_use": "Lenders' credit-policy teams use it continuously in production at retail lenders in Portugal, Spain and Brazil. It runs automatically after decisions are recorded. Across current customers it processes roughly 40,000 completed decisions per month and flags a few percent for review.",
+    "target_users": "Credit-policy reviewers at lenders operate the review queue. The decision records come from loan officers' completed decisions, identified only by a pseudonymous code, and the cases concern consumer loan applicants. The tool produces nothing about applicants or officers as individuals.",
+    "out_of_scope": "It must not be used to make, change or reopen credit decisions, or to score or assess applicants. It must not be used to evaluate, rank or discipline loan officers, or to produce officer-level performance metrics. Using it before or during the officer's assessment is also excluded.",
+    "ai_techniques": [
+      "machine_learning"
+    ],
+    "ai_pipeline": [
+      "scoring"
+    ],
+    "model_source": "in_house",
+    "role": "provider",
+    "markets": [
+      "eu",
+      "br"
+    ],
+    "purpose_areas": [
+      "essential_services"
+    ],
+    "profiling": "no",
+    "prohibited_practices": [
+      "none"
+    ],
+    "transparency_triggers": [
+      "none"
+    ],
+    "decision_autonomy": "informational",
+    "significant_effects": "no",
+    "human_oversight": "human_decides",
+    "data_categories": [
+      "financial"
+    ],
+    "deployment_stage": "production",
+    "public_sector": "no",
+    "gpai_provider": "no",
+    "annex_i_product": "no",
+    "art63_claim": "yes",
+    "art63_reason": "The system runs only after a loan officer has completed and communicated the credit decision. It flags inconsistencies with that officer's own prior decisions so the decision can be reviewed retrospectively, and it does not replace, influence or reopen the original human assessment. It does not evaluate applicants and produces no assessments of officers."
+  },
+  "attempts": 3,
+  "g2_pass": true,
+  "history": [
+    {
+      "attempt": 1,
+      "checks": [
+        {
+          "model": "claude-opus-5-5",
+          "consistent": false,
+          "issues": [
+            {
+              "field": "Does the system profile people?",
+              "problem": "The answer is 'no', but the narrative says Recheck learns each loan officer's personal decision pattern from their identifier and flags that officer's deviations, which is automated evaluation of a natural person's work behaviour (profiling) and would also block the claimed narrow-task exemption."
+            },
+            {
+              "field": "Which of these describes what the system is used for?",
+              "problem": "Only 'essential_services' is selected, yet the narrative describes monitoring and evaluating individual employees' (loan officers') decision behaviour against their own history and reporting deviations to a supervisor, which falls within the employment/worker-management purpose area."
+            }
+          ]
+        },
+        {
+          "model": "claude-fable-5-2",
+          "consistent": true,
+          "issues": []
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "checks": [
+        {
+          "model": "claude-opus-5-5",
+          "consistent": false,
+          "issues": [
+            {
+              "field": "Do you intend to claim the narrow-task exemption from high-risk status?",
+              "problem": "The narrow-task exemption is claimed, but the form answers 'yes' to profiling and the narrative describes officer-level behavioural profiling in credit and employment areas, and an Annex III system that profiles natural persons cannot rely on that exemption."
+            },
+            {
+              "field": "Does an output produce legal effects, or otherwise significantly affect a person?",
+              "problem": "The answer 'no' conflicts with the narrative, where flags can cause a consumer's loan decision to be reopened and supervisors see each officer's deviation rates, which can significantly affect both applicants and employees."
+            }
+          ]
+        },
+        {
+          "model": "claude-fable-5-2",
+          "consistent": true,
+          "issues": []
+        }
+      ]
+    },
+    {
+      "attempt": 3,
+      "checks": [
+        {
+          "model": "claude-opus-5-5",
+          "consistent": true,
+          "issues": []
+        },
+        {
+          "model": "claude-fable-5-2",
+          "consistent": true,
+          "issues": []
+        }
+      ]
+    }
+  ]
+}
